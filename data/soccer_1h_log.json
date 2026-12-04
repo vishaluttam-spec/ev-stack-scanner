@@ -88,14 +88,14 @@
   "size": 601.36
  },
  "KXALEAGUE1HTOTAL-26DEC05WESPER-1": {
-  "ask": 0.81,
-  "bid": 0.75,
+  "ask": 0.8,
+  "bid": 0.77,
   "game": "Western Sydney Wanderers vs Perth",
   "kick": "2026-12-05T08:40:00+00:00",
   "league": "ALEAGUE",
-  "mins_to_kick": 1363,
-  "priced_at": "2026-12-04T09:57:24+00:00",
-  "size": 731.26
+  "mins_to_kick": 808,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 902.87
  },
  "KXALEAGUE1HTOTAL-26NOV27MACMEL-1": {
   "ask": 0.74,
@@ -362,14 +362,23 @@
   "size": 1777.66
  },
  "KXBUNDESLIGA1HTOTAL-26DEC04BMUPAD-1": {
-  "ask": 0.87,
-  "bid": 0.86,
+  "ask": 0.86,
+  "bid": 0.85,
+  "edge_ask": 0.15000000000000002,
+  "edge_c": -0.4,
+  "edge_side": "NO",
+  "fair_yes": 0.8438,
   "game": "Bayern Munich vs Paderborn",
   "kick": "2026-12-04T19:30:00+00:00",
+  "lam": 1.856,
   "league": "BUNDESLIGA",
-  "mins_to_kick": 573,
-  "priced_at": "2026-12-04T09:57:24+00:00",
-  "size": 523.02
+  "mins_to_kick": 18,
+  "odds_event": "soccer_germany_bundesliga/4535d59d6670cc8342d5e6b40ce76fb4",
+  "pin_line": 1.75,
+  "pin_over": 1.97,
+  "pin_under": 1.85,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 24984.98
  },
  "KXBUNDESLIGA1HTOTAL-26DEC05FCAKOE-1": {
   "ask": 0.8,
@@ -377,9 +386,9 @@
   "game": "Augsburg vs FC K\u00f6ln",
   "kick": "2026-12-05T14:30:00+00:00",
   "league": "BUNDESLIGA",
-  "mins_to_kick": 1713,
-  "priced_at": "2026-12-04T09:57:24+00:00",
-  "size": 205.08
+  "mins_to_kick": 1158,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 6024.56
  },
  "KXBUNDESLIGA1HTOTAL-26DEC05LEVBMG-1": {
   "ask": 0.84,
@@ -387,49 +396,69 @@
   "game": "Leverkusen vs M\u00b4gladbach",
   "kick": "2026-12-05T14:30:00+00:00",
   "league": "BUNDESLIGA",
-  "mins_to_kick": 1713,
-  "priced_at": "2026-12-04T09:57:24+00:00",
-  "size": 472.08
+  "mins_to_kick": 1158,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 1847.53
  },
  "KXBUNDESLIGA1HTOTAL-26DEC05RBLM05-1": {
-  "ask": 0.84,
-  "bid": 0.82,
+  "ask": 0.83,
+  "bid": 0.81,
   "game": "Leipzig vs Mainz",
   "kick": "2026-12-05T14:30:00+00:00",
   "league": "BUNDESLIGA",
-  "mins_to_kick": 1713,
-  "priced_at": "2026-12-04T09:57:24+00:00",
-  "size": 5475.13
+  "mins_to_kick": 1158,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 1524.37
  },
  "KXBUNDESLIGA1HTOTAL-26DEC05SCFTSG-1": {
-  "ask": 0.79,
+  "ask": 0.77,
   "bid": 0.76,
   "game": "Freiburg vs Hoffenheim",
   "kick": "2026-12-05T14:30:00+00:00",
   "league": "BUNDESLIGA",
-  "mins_to_kick": 1713,
-  "priced_at": "2026-12-04T09:57:24+00:00",
-  "size": 8842.18
+  "mins_to_kick": 1158,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 318.26
  },
  "KXBUNDESLIGA1HTOTAL-26DEC05SGESVW-1": {
-  "ask": 0.81,
+  "ask": 0.8,
   "bid": 0.78,
   "game": "Frankfurt vs Bremen",
   "kick": "2026-12-05T17:30:00+00:00",
   "league": "BUNDESLIGA",
-  "mins_to_kick": 1893,
-  "priced_at": "2026-12-04T09:57:24+00:00",
-  "size": 433.35
+  "mins_to_kick": 1338,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 1556.25
  },
  "KXBUNDESLIGA1HTOTAL-26DEC05UNIHSV-1": {
-  "ask": 0.73,
+  "ask": 0.72,
   "bid": 0.7,
   "game": "Union Berlin vs Hamburg",
   "kick": "2026-12-05T14:30:00+00:00",
   "league": "BUNDESLIGA",
-  "mins_to_kick": 1713,
-  "priced_at": "2026-12-04T09:57:24+00:00",
-  "size": 7195.67
+  "mins_to_kick": 1158,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 2828.52
+ },
+ "KXBUNDESLIGA1HTOTAL-26DEC06SCHBVB-1": {
+  "ask": 0.77,
+  "bid": 0.75,
+  "game": "Schalke vs Dortmund",
+  "kick": "2026-12-06T14:30:00+00:00",
+  "league": "BUNDESLIGA",
+  "mins_to_kick": 2598,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 8184.07
+ },
+ "KXBUNDESLIGA1HTOTAL-26DEC06SVEVFB-1": {
+  "ask": 0.83,
+  "bid": 0.77,
+  "game": "Elversberg vs Stuttgart",
+  "kick": "2026-12-06T16:30:00+00:00",
+  "league": "BUNDESLIGA",
+  "mins_to_kick": 2718,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 908.61
  },
  "KXBUNDESLIGA1HTOTAL-26NOV27SVWBMG-1": {
   "ask": 0.77,
@@ -665,13 +694,122 @@
  },
  "KXEFLCHAMPIONSHIP1HTOTAL-26DEC04SHUWHU-1": {
   "ask": 0.71,
-  "bid": 0.69,
+  "bid": 0.7,
+  "edge_ask": 0.30000000000000004,
+  "edge_c": -1.8,
+  "edge_side": "NO",
+  "fair_yes": 0.6975,
   "game": "Sheffield United vs West Ham",
   "kick": "2026-12-04T20:00:00+00:00",
+  "lam": 1.196,
   "league": "EFLCHAMPIONSHIP",
-  "mins_to_kick": 603,
-  "priced_at": "2026-12-04T09:57:24+00:00",
-  "size": 4309.06
+  "mins_to_kick": 48,
+  "odds_event": "soccer_efl_champ/bb7e0cbeb7030e0c954aa0aeb5d1e8ee",
+  "pin_line": 1.0,
+  "pin_over": 1.82,
+  "pin_under": 2.02,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 6155.77
+ },
+ "KXEFLCHAMPIONSHIP1HTOTAL-26DEC05BOLBLA-1": {
+  "ask": 0.74,
+  "bid": 0.7,
+  "game": "Bolton vs Blackburn",
+  "kick": "2026-12-05T12:30:00+00:00",
+  "league": "EFLCHAMPIONSHIP",
+  "mins_to_kick": 1038,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 255.03
+ },
+ "KXEFLCHAMPIONSHIP1HTOTAL-26DEC05BRCSWA-1": {
+  "ask": 0.72,
+  "bid": 0.7,
+  "game": "Bristol City vs Swansea",
+  "kick": "2026-12-05T12:30:00+00:00",
+  "league": "EFLCHAMPIONSHIP",
+  "mins_to_kick": 1038,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 253.67
+ },
+ "KXEFLCHAMPIONSHIP1HTOTAL-26DEC05CARLIC-1": {
+  "ask": 0.78,
+  "bid": 0.76,
+  "game": "Cardiff vs Lincoln",
+  "kick": "2026-12-05T15:00:00+00:00",
+  "league": "EFLCHAMPIONSHIP",
+  "mins_to_kick": 1188,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 1506.4
+ },
+ "KXEFLCHAMPIONSHIP1HTOTAL-26DEC05CHABC-1": {
+  "ask": 0.7,
+  "bid": 0.68,
+  "game": "Charlton vs Birmingham",
+  "kick": "2026-12-05T15:00:00+00:00",
+  "league": "EFLCHAMPIONSHIP",
+  "mins_to_kick": 1188,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 259.5
+ },
+ "KXEFLCHAMPIONSHIP1HTOTAL-26DEC05MIDDER-1": {
+  "ask": 0.81,
+  "bid": 0.78,
+  "game": "Middlesbrough vs Derby",
+  "kick": "2026-12-05T12:30:00+00:00",
+  "league": "EFLCHAMPIONSHIP",
+  "mins_to_kick": 1038,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 1928.85
+ },
+ "KXEFLCHAMPIONSHIP1HTOTAL-26DEC05NORWRE-1": {
+  "ask": 0.72,
+  "bid": 0.7,
+  "game": "Norwich vs Wrexham",
+  "kick": "2026-12-05T15:00:00+00:00",
+  "league": "EFLCHAMPIONSHIP",
+  "mins_to_kick": 1188,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 2760.54
+ },
+ "KXEFLCHAMPIONSHIP1HTOTAL-26DEC05PORWBA-1": {
+  "ask": 0.67,
+  "bid": 0.65,
+  "game": "Portsmouth vs West Bromwich",
+  "kick": "2026-12-05T15:00:00+00:00",
+  "league": "EFLCHAMPIONSHIP",
+  "mins_to_kick": 1188,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 266.35
+ },
+ "KXEFLCHAMPIONSHIP1HTOTAL-26DEC05STKQPR-1": {
+  "ask": 0.67,
+  "bid": 0.65,
+  "game": "Stoke vs QPR",
+  "kick": "2026-12-05T15:00:00+00:00",
+  "league": "EFLCHAMPIONSHIP",
+  "mins_to_kick": 1188,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 2759.37
+ },
+ "KXEFLCHAMPIONSHIP1HTOTAL-26DEC05WATMIL-1": {
+  "ask": 0.73,
+  "bid": 0.7,
+  "game": "Watford vs Millwall",
+  "kick": "2026-12-05T12:30:00+00:00",
+  "league": "EFLCHAMPIONSHIP",
+  "mins_to_kick": 1038,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 259.03
+ },
+ "KXEFLCHAMPIONSHIP1HTOTAL-26DEC05WOLSOU-1": {
+  "ask": 0.74,
+  "bid": 0.71,
+  "game": "Wolverhampton vs Southampton",
+  "kick": "2026-12-05T15:00:00+00:00",
+  "league": "EFLCHAMPIONSHIP",
+  "mins_to_kick": 1188,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 256.79
  },
  "KXEFLCHAMPIONSHIP1HTOTAL-26NOV27SOUMID-1": {
   "ask": 0.76,
@@ -937,6 +1075,16 @@
   "result": "no",
   "size": 7746.62
  },
+ "KXEFLL11HTOTAL-26DEC05PETOXU-1": {
+  "ask": 0.77,
+  "bid": 0.75,
+  "game": "Peterborough vs Oxford United",
+  "kick": "2026-12-05T15:00:00+00:00",
+  "league": "EFLL1",
+  "mins_to_kick": 1188,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 107.41
+ },
  "KXEFLL11HTOTAL-26NOV26DRHUD-1": {
   "ask": 0.75,
   "bid": 0.73,
@@ -1199,23 +1347,23 @@
  },
  "KXEPL1HTOTAL-26DEC05AVLCRY-1": {
   "ask": 0.77,
-  "bid": 0.75,
+  "bid": 0.74,
   "game": "Aston Villa vs Crystal Palace",
   "kick": "2026-12-05T15:00:00+00:00",
   "league": "EPL",
-  "mins_to_kick": 1743,
-  "priced_at": "2026-12-04T09:57:24+00:00",
-  "size": 953.97
+  "mins_to_kick": 1188,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 11403.76
  },
  "KXEPL1HTOTAL-26DEC05BOUHUL-1": {
-  "ask": 0.76,
+  "ask": 0.75,
   "bid": 0.74,
   "game": "Bournemouth vs Hull City",
   "kick": "2026-12-05T15:00:00+00:00",
   "league": "EPL",
-  "mins_to_kick": 1743,
-  "priced_at": "2026-12-04T09:57:24+00:00",
-  "size": 1030.07
+  "mins_to_kick": 1188,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 3383.87
  },
  "KXEPL1HTOTAL-26DEC05BREMCI-1": {
   "ask": 0.78,
@@ -1223,19 +1371,19 @@
   "game": "Brentford vs Manchester City",
   "kick": "2026-12-05T20:00:00+00:00",
   "league": "EPL",
-  "mins_to_kick": 2043,
-  "priced_at": "2026-12-04T09:57:24+00:00",
-  "size": 771.63
+  "mins_to_kick": 1488,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 1151.67
  },
  "KXEPL1HTOTAL-26DEC05CFCLFC-1": {
-  "ask": 0.79,
-  "bid": 0.77,
+  "ask": 0.78,
+  "bid": 0.76,
   "game": "Chelsea vs Liverpool",
   "kick": "2026-12-05T12:30:00+00:00",
   "league": "EPL",
-  "mins_to_kick": 1593,
-  "priced_at": "2026-12-04T09:57:24+00:00",
-  "size": 12215.72
+  "mins_to_kick": 1038,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 3518.29
  },
  "KXEPL1HTOTAL-26DEC05LEEIPS-1": {
   "ask": 0.75,
@@ -1243,9 +1391,9 @@
   "game": "Leeds United vs Ipswich Town",
   "kick": "2026-12-05T15:00:00+00:00",
   "league": "EPL",
-  "mins_to_kick": 1743,
-  "priced_at": "2026-12-04T09:57:24+00:00",
-  "size": 10518.97
+  "mins_to_kick": 1188,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 10033.34
  },
  "KXEPL1HTOTAL-26DEC05MUNCOV-1": {
   "ask": 0.79,
@@ -1253,9 +1401,9 @@
   "game": "Manchester United vs Coventry",
   "kick": "2026-12-05T15:00:00+00:00",
   "league": "EPL",
-  "mins_to_kick": 1743,
-  "priced_at": "2026-12-04T09:57:24+00:00",
-  "size": 1562.74
+  "mins_to_kick": 1188,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 3382.27
  },
  "KXEPL1HTOTAL-26DEC05NFOBRI-1": {
   "ask": 0.71,
@@ -1263,9 +1411,39 @@
   "game": "Nottingham Forest vs Brighton",
   "kick": "2026-12-05T17:30:00+00:00",
   "league": "EPL",
-  "mins_to_kick": 1893,
-  "priced_at": "2026-12-04T09:57:24+00:00",
-  "size": 847.27
+  "mins_to_kick": 1338,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 851.05
+ },
+ "KXEPL1HTOTAL-26DEC06EVEFUL-1": {
+  "ask": 0.7,
+  "bid": 0.69,
+  "game": "Everton vs Fulham",
+  "kick": "2026-12-06T14:00:00+00:00",
+  "league": "EPL",
+  "mins_to_kick": 2568,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 314.37
+ },
+ "KXEPL1HTOTAL-26DEC06NEWSUN-1": {
+  "ask": 0.71,
+  "bid": 0.7,
+  "game": "Newcastle vs Sunderland",
+  "kick": "2026-12-06T14:00:00+00:00",
+  "league": "EPL",
+  "mins_to_kick": 2568,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 794.64
+ },
+ "KXEPL1HTOTAL-26DEC06TOTARS-1": {
+  "ask": 0.7,
+  "bid": 0.69,
+  "game": "Tottenham vs Arsenal",
+  "kick": "2026-12-06T16:30:00+00:00",
+  "league": "EPL",
+  "mins_to_kick": 2718,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 859.55
  },
  "KXEPL1HTOTAL-26NOV27NFOCFC-1": {
   "ask": 0.7,
@@ -1387,6 +1565,36 @@
   "priced_at": "2026-12-04T09:57:24+00:00",
   "size": 2191.25
  },
+ "KXEREDIVISIE1HTOTAL-26DEC05AZAPSV-1": {
+  "ask": 0.99,
+  "bid": 0.0,
+  "game": "Alkmaar vs Eindhoven",
+  "kick": "2026-12-05T19:00:00+00:00",
+  "league": "EREDIVISIE",
+  "mins_to_kick": 1428,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 637.0
+ },
+ "KXEREDIVISIE1HTOTAL-26DEC05SPANIJ-1": {
+  "ask": 0.81,
+  "bid": 0.78,
+  "game": "Sparta vs Nijmegen",
+  "kick": "2026-12-05T17:45:00+00:00",
+  "league": "EREDIVISIE",
+  "mins_to_kick": 1353,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 1308.98
+ },
+ "KXEREDIVISIE1HTOTAL-26DEC05WILFEY-1": {
+  "ask": 0.81,
+  "bid": 0.79,
+  "game": "Willem II vs Feyenoord",
+  "kick": "2026-12-05T15:30:00+00:00",
+  "league": "EREDIVISIE",
+  "mins_to_kick": 1218,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 500.0
+ },
  "KXEREDIVISIE1HTOTAL-26NOV27GROWIL-1": {
   "ask": 0.8,
   "bid": 0.78,
@@ -1488,14 +1696,14 @@
   "size": 2146.52
  },
  "KXJLEAGUE1HTOTAL-26DEC04JEFKAS-1": {
-  "ask": 0.74,
+  "ask": 0.72,
   "bid": 0.71,
   "game": "United Chiba vs Kashima",
   "kick": "2026-12-05T04:00:00+00:00",
   "league": "JLEAGUE",
-  "mins_to_kick": 1083,
-  "priced_at": "2026-12-04T09:57:24+00:00",
-  "size": 14859.7
+  "mins_to_kick": 528,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 1912.23
  },
  "KXJLEAGUE1HTOTAL-26DEC04TOKKAW-1": {
   "ask": 0.78,
@@ -1505,47 +1713,48 @@
   "league": "JLEAGUE",
   "mins_to_kick": 877,
   "priced_at": "2026-12-03T18:52:49+00:00",
+  "result": "yes",
   "size": 236.91
  },
  "KXJLEAGUE1HTOTAL-26DEC05CERMIT-1": {
-  "ask": 0.73,
+  "ask": 0.72,
   "bid": 0.71,
   "game": "Cerezo vs Mito H",
   "kick": "2026-12-05T06:00:00+00:00",
   "league": "JLEAGUE",
-  "mins_to_kick": 1203,
-  "priced_at": "2026-12-04T09:57:24+00:00",
-  "size": 1194.6
+  "mins_to_kick": 648,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 208.53
  },
  "KXJLEAGUE1HTOTAL-26DEC05URDNGE-1": {
-  "ask": 0.76,
-  "bid": 0.72,
+  "ask": 0.74,
+  "bid": 0.73,
   "game": "Urawa vs Nagoya",
   "kick": "2026-12-05T05:00:00+00:00",
   "league": "JLEAGUE",
-  "mins_to_kick": 1143,
-  "priced_at": "2026-12-04T09:57:24+00:00",
-  "size": 6853.38
+  "mins_to_kick": 588,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 204.87
  },
  "KXJLEAGUE1HTOTAL-26DEC05VERKYO-1": {
-  "ask": 0.66,
-  "bid": 0.63,
+  "ask": 0.65,
+  "bid": 0.64,
   "game": "Tokyo V vs Kyoto Sanga",
   "kick": "2026-12-05T05:00:00+00:00",
   "league": "JLEAGUE",
-  "mins_to_kick": 1143,
-  "priced_at": "2026-12-04T09:57:24+00:00",
-  "size": 1187.84
+  "mins_to_kick": 588,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 700.0
  },
  "KXJLEAGUE1HTOTAL-26DEC05VVNSHI-1": {
-  "ask": 0.69,
-  "bid": 0.66,
+  "ask": 0.67,
+  "bid": 0.65,
   "game": "V-Varen vs Shimizu",
   "kick": "2026-12-05T06:00:00+00:00",
   "league": "JLEAGUE",
-  "mins_to_kick": 1203,
-  "priced_at": "2026-12-04T09:57:24+00:00",
-  "size": 690.12
+  "mins_to_kick": 648,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 2617.33
  },
  "KXJLEAGUE1HTOTAL-26NOV28KASFAG-1": {
   "ask": 0.7,
@@ -1661,33 +1870,33 @@
  },
  "KXKLEAGUE1HTOTAL-26DEC05ANYGWA-1": {
   "ask": 0.73,
-  "bid": 0.69,
+  "bid": 0.71,
   "game": "FC Anyang vs Gwangju",
   "kick": "2026-12-05T05:00:00+00:00",
   "league": "KLEAGUE",
-  "mins_to_kick": 1143,
-  "priced_at": "2026-12-04T09:57:24+00:00",
-  "size": 117.4
+  "mins_to_kick": 588,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 484.37
  },
  "KXKLEAGUE1HTOTAL-26DEC05GISPOH-1": {
-  "ask": 0.7,
-  "bid": 0.65,
+  "ask": 0.69,
+  "bid": 0.67,
   "game": "Gimcheon Sangmu vs Pohang Steelers",
   "kick": "2026-12-05T05:00:00+00:00",
   "league": "KLEAGUE",
-  "mins_to_kick": 1143,
-  "priced_at": "2026-12-04T09:57:24+00:00",
-  "size": 5516.57
+  "mins_to_kick": 588,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 442.04
  },
  "KXKLEAGUE1HTOTAL-26DEC05JEJBUC-1": {
-  "ask": 0.71,
-  "bid": 0.67,
+  "ask": 0.7,
+  "bid": 0.68,
   "game": "Jeju SK vs Bucheon",
   "kick": "2026-12-05T05:00:00+00:00",
   "league": "KLEAGUE",
-  "mins_to_kick": 1143,
-  "priced_at": "2026-12-04T09:57:24+00:00",
-  "size": 5639.1
+  "mins_to_kick": 588,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 439.33
  },
  "KXKLEAGUE1HTOTAL-26NOV28ANYJEJ-1": {
   "ask": 0.71,
@@ -1789,54 +1998,93 @@
   "size": 22067.67
  },
  "KXLALIGA1HTOTAL-26DEC04ALAESP-1": {
-  "ask": 0.66,
-  "bid": 0.65,
+  "ask": 0.67,
+  "bid": 0.66,
+  "edge_ask": 0.33999999999999997,
+  "edge_c": -2.0,
+  "edge_side": "NO",
+  "fair_yes": 0.6597,
   "game": "Alaves vs Espanyol",
   "kick": "2026-12-04T20:00:00+00:00",
+  "lam": 1.078,
   "league": "LALIGA",
-  "mins_to_kick": 603,
-  "priced_at": "2026-12-04T09:57:24+00:00",
-  "size": 1050.0
+  "mins_to_kick": 48,
+  "odds_event": "soccer_spain_la_liga/ae879dadcd548f1a496b6751b4d85bff",
+  "pin_line": 1.0,
+  "pin_over": 2.08,
+  "pin_under": 1.79,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 4564.26
  },
  "KXLALIGA1HTOTAL-26DEC05BARRCC-1": {
-  "ask": 0.86,
+  "ask": 0.85,
   "bid": 0.84,
   "game": "Barcelona vs Celta Vigo",
   "kick": "2026-12-05T20:00:00+00:00",
   "league": "LALIGA",
-  "mins_to_kick": 2043,
-  "priced_at": "2026-12-04T09:57:24+00:00",
-  "size": 6705.7
+  "mins_to_kick": 1488,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 558.77
  },
  "KXLALIGA1HTOTAL-26DEC05RVCLEV-1": {
-  "ask": 0.74,
-  "bid": 0.71,
+  "ask": 0.73,
+  "bid": 0.72,
   "game": "Vallecano vs Levante",
   "kick": "2026-12-05T15:15:00+00:00",
   "league": "LALIGA",
-  "mins_to_kick": 1758,
-  "priced_at": "2026-12-04T09:57:24+00:00",
-  "size": 1370.1
+  "mins_to_kick": 1203,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 2979.79
  },
  "KXLALIGA1HTOTAL-26DEC05SANDEP-1": {
-  "ask": 0.79,
-  "bid": 0.76,
+  "ask": 0.77,
+  "bid": 0.75,
   "game": "Santander vs Deportivo De La Coruna",
   "kick": "2026-12-05T13:00:00+00:00",
   "league": "LALIGA",
-  "mins_to_kick": 1623,
-  "priced_at": "2026-12-04T09:57:24+00:00",
-  "size": 9100.99
+  "mins_to_kick": 1068,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 2460.41
  },
  "KXLALIGA1HTOTAL-26DEC05VILRSO-1": {
-  "ask": 0.81,
-  "bid": 0.79,
+  "ask": 0.8,
+  "bid": 0.78,
   "game": "Villarreal vs Real Sociedad",
   "kick": "2026-12-05T17:30:00+00:00",
   "league": "LALIGA",
-  "mins_to_kick": 1893,
-  "priced_at": "2026-12-04T09:57:24+00:00",
-  "size": 308.34
+  "mins_to_kick": 1338,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 311.16
+ },
+ "KXLALIGA1HTOTAL-26DEC06ATHRMA-1": {
+  "ask": 0.78,
+  "bid": 0.77,
+  "game": "Bilbao vs Real Madrid",
+  "kick": "2026-12-06T15:15:00+00:00",
+  "league": "LALIGA",
+  "mins_to_kick": 2643,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 296.65
+ },
+ "KXLALIGA1HTOTAL-26DEC06GETVCF-1": {
+  "ask": 0.61,
+  "bid": 0.56,
+  "game": "Getafe vs Valencia",
+  "kick": "2026-12-06T17:30:00+00:00",
+  "league": "LALIGA",
+  "mins_to_kick": 2778,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 259.54
+ },
+ "KXLALIGA1HTOTAL-26DEC06OSAELC-1": {
+  "ask": 0.69,
+  "bid": 0.66,
+  "game": "Osasuna vs Elche",
+  "kick": "2026-12-06T13:00:00+00:00",
+  "league": "LALIGA",
+  "mins_to_kick": 2508,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 5740.04
  },
  "KXLALIGA1HTOTAL-26NOV27LEVSAN-1": {
   "ask": 0.8,
@@ -1996,9 +2244,9 @@
   "game": "Cruz Azul vs Toluca",
   "kick": "2026-12-06T03:00:00+00:00",
   "league": "LIGAMX",
-  "mins_to_kick": 2463,
-  "priced_at": "2026-12-04T09:57:24+00:00",
-  "size": 173.37
+  "mins_to_kick": 1908,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 202.49
  },
  "KXLIGAMX1HTOTAL-26NOV25MONAME-1": {
   "ask": 0.7,
@@ -2107,14 +2355,34 @@
   "size": 56.3
  },
  "KXLIGAPORTUGAL1HTOTAL-26DEC04SPOCSM-1": {
-  "ask": 0.79,
-  "bid": 0.77,
+  "ask": 0.8,
+  "bid": 0.79,
   "game": "Sporting CP vs Madeira",
   "kick": "2026-12-04T20:15:00+00:00",
   "league": "LIGAPORTUGAL",
-  "mins_to_kick": 618,
-  "priced_at": "2026-12-04T09:57:24+00:00",
-  "size": 1620.3
+  "mins_to_kick": 63,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 2333.59
+ },
+ "KXLIGAPORTUGAL1HTOTAL-26DEC05CDNBEN-1": {
+  "ask": 0.82,
+  "bid": 0.78,
+  "game": "Nacional vs SL Benfica",
+  "kick": "2026-12-05T15:30:00+00:00",
+  "league": "LIGAPORTUGAL",
+  "mins_to_kick": 1218,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 1349.99
+ },
+ "KXLIGAPORTUGAL1HTOTAL-26DEC05SCLFCP-1": {
+  "ask": 0.7,
+  "bid": 0.66,
+  "game": "Santa Clara Azores vs Porto",
+  "kick": "2026-12-05T18:00:00+00:00",
+  "league": "LIGAPORTUGAL",
+  "mins_to_kick": 1368,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 699.58
  },
  "KXLIGAPORTUGAL1HTOTAL-26NOV27CSMCDN-1": {
   "ask": 0.66,
@@ -2219,32 +2487,41 @@
  "KXLIGUE11HTOTAL-26DEC04TFCPSG-1": {
   "ask": 0.81,
   "bid": 0.8,
+  "edge_ask": 0.19999999999999996,
+  "edge_c": -1.8,
+  "edge_side": "NO",
+  "fair_yes": 0.7983,
   "game": "Toulouse vs PSG",
   "kick": "2026-12-04T19:45:00+00:00",
+  "lam": 1.601,
   "league": "LIGUE1",
-  "mins_to_kick": 588,
-  "priced_at": "2026-12-04T09:57:24+00:00",
-  "size": 7337.26
+  "mins_to_kick": 33,
+  "odds_event": "soccer_france_ligue_one/2d7a5b011f0c4376e6b5ecf66eb23c38",
+  "pin_line": 1.5,
+  "pin_over": 2.02,
+  "pin_under": 1.83,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 4462.36
  },
  "KXLIGUE11HTOTAL-26DEC05ASMANG-1": {
-  "ask": 0.78,
+  "ask": 0.79,
   "bid": 0.76,
   "game": "Monaco vs Angers",
   "kick": "2026-12-05T19:45:00+00:00",
   "league": "LIGUE1",
-  "mins_to_kick": 2028,
-  "priced_at": "2026-12-04T09:57:24+00:00",
-  "size": 218.09
+  "mins_to_kick": 1473,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 725.29
  },
  "KXLIGUE11HTOTAL-26DEC05LILAUX-1": {
-  "ask": 0.73,
-  "bid": 0.69,
+  "ask": 0.72,
+  "bid": 0.7,
   "game": "Lille vs Auxerre",
   "kick": "2026-12-05T16:15:00+00:00",
   "league": "LIGUE1",
-  "mins_to_kick": 1818,
-  "priced_at": "2026-12-04T09:57:24+00:00",
-  "size": 589.72
+  "mins_to_kick": 1263,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 3304.0
  },
  "KXLIGUE11HTOTAL-26DEC05PARMAN-1": {
   "ask": 0.77,
@@ -2252,9 +2529,9 @@
   "game": "Paris FC vs Le Mans",
   "kick": "2026-12-05T19:45:00+00:00",
   "league": "LIGUE1",
-  "mins_to_kick": 2028,
-  "priced_at": "2026-12-04T09:57:24+00:00",
-  "size": 413.05
+  "mins_to_kick": 1473,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 7679.03
  },
  "KXLIGUE11HTOTAL-26DEC05RCLHAC-1": {
   "ask": 0.78,
@@ -2262,19 +2539,39 @@
   "game": "Lens vs Le Havre",
   "kick": "2026-12-05T19:45:00+00:00",
   "league": "LIGUE1",
-  "mins_to_kick": 2028,
-  "priced_at": "2026-12-04T09:57:24+00:00",
-  "size": 706.1
+  "mins_to_kick": 1473,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 722.6
  },
  "KXLIGUE11HTOTAL-26DEC05RCSFCL-1": {
-  "ask": 0.7,
-  "bid": 0.67,
+  "ask": 0.69,
+  "bid": 0.66,
   "game": "Strasbourg Alsace vs Lorient",
   "kick": "2026-12-05T19:45:00+00:00",
   "league": "LIGUE1",
-  "mins_to_kick": 2028,
-  "priced_at": "2026-12-04T09:57:24+00:00",
-  "size": 403.49
+  "mins_to_kick": 1473,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 241.11
+ },
+ "KXLIGUE11HTOTAL-26DEC06ESTOL-1": {
+  "ask": 0.72,
+  "bid": 0.69,
+  "game": "Troyes vs Lyon",
+  "kick": "2026-12-06T14:00:00+00:00",
+  "league": "LIGUE1",
+  "mins_to_kick": 2568,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 403.81
+ },
+ "KXLIGUE11HTOTAL-26DEC06RENSTB-1": {
+  "ask": 0.75,
+  "bid": 0.72,
+  "game": "Stade Rennais vs Stade Brest 29",
+  "kick": "2026-12-06T16:15:00+00:00",
+  "league": "LIGUE1",
+  "mins_to_kick": 2703,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 153.69
  },
  "KXLIGUE11HTOTAL-26NOV27STBPAR-1": {
   "ask": 0.7,
@@ -2419,13 +2716,23 @@
  },
  "KXMLS1HTOTAL-26DEC05NECLB-1": {
   "ask": 0.76,
-  "bid": 0.73,
+  "bid": 0.74,
   "game": "New England vs Columbus",
   "kick": "2026-12-06T00:30:00+00:00",
   "league": "MLS",
-  "mins_to_kick": 2313,
-  "priced_at": "2026-12-04T09:57:24+00:00",
-  "size": 280.51
+  "mins_to_kick": 1758,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 341.27
+ },
+ "KXMLS1HTOTAL-26DEC06CLTCIN-1": {
+  "ask": 0.81,
+  "bid": 0.75,
+  "game": "Charlotte vs Cincinnati",
+  "kick": "2026-12-06T17:00:00+00:00",
+  "league": "MLS",
+  "mins_to_kick": 2748,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 460.31
  },
  "KXMLS1HTOTAL-26NOV27CLBMIA-1": {
   "ask": 0.8,
@@ -2554,6 +2861,7 @@
   "league": "SAUDIPL",
   "mins_to_kick": 318,
   "priced_at": "2026-12-04T09:57:24+00:00",
+  "result": "yes",
   "size": 1396.34
  },
  "KXSAUDIPL1HTOTAL-26DEC04ALNQAD-1": {
@@ -2574,6 +2882,7 @@
   "league": "SAUDIPL",
   "mins_to_kick": 178,
   "priced_at": "2026-12-04T09:57:24+00:00",
+  "result": "yes",
   "size": 1241.62
  },
  "KXSAUDIPL1HTOTAL-26DEC04NEOAKH-1": {
@@ -2584,7 +2893,28 @@
   "league": "SAUDIPL",
   "mins_to_kick": 163,
   "priced_at": "2026-12-04T09:57:24+00:00",
+  "result": "yes",
   "size": 2143.63
+ },
+ "KXSAUDIPL1HTOTAL-26DEC05FAYFAT-1": {
+  "ask": 0.76,
+  "bid": 0.72,
+  "game": "Al-Fayha vs Al-Fateh",
+  "kick": "2026-12-05T12:15:00+00:00",
+  "league": "SAUDIPL",
+  "mins_to_kick": 1023,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 155.25
+ },
+ "KXSAUDIPL1HTOTAL-26DEC05RIYHAZ-1": {
+  "ask": 0.73,
+  "bid": 0.7,
+  "game": "Al-Riyadh vs Al-Hazm",
+  "kick": "2026-12-05T14:40:00+00:00",
+  "league": "SAUDIPL",
+  "mins_to_kick": 1168,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 164.32
  },
  "KXSAUDIPL1HTOTAL-26NOV26FAIDIR-1": {
   "ask": 0.75,
@@ -2721,6 +3051,56 @@
   "result": "yes",
   "size": 1353.51
  },
+ "KXSCOTTISHPREM1HTOTAL-26DEC05ABEDUU-1": {
+  "ask": 0.79,
+  "bid": 0.73,
+  "game": "Aberdeen vs Dundee United",
+  "kick": "2026-12-05T15:00:00+00:00",
+  "league": "SCOTTISHPREM",
+  "mins_to_kick": 1188,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 8258.94
+ },
+ "KXSCOTTISHPREM1HTOTAL-26DEC05CELJOH-1": {
+  "ask": 0.85,
+  "bid": 0.8,
+  "game": "Celtic vs St. Johnstone",
+  "kick": "2026-12-05T15:00:00+00:00",
+  "league": "SCOTTISHPREM",
+  "mins_to_kick": 1188,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 347.99
+ },
+ "KXSCOTTISHPREM1HTOTAL-26DEC05DUNFAL-1": {
+  "ask": 0.74,
+  "bid": 0.69,
+  "game": "Dundee FC vs Falkirk",
+  "kick": "2026-12-05T15:00:00+00:00",
+  "league": "SCOTTISHPREM",
+  "mins_to_kick": 1188,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 143.95
+ },
+ "KXSCOTTISHPREM1HTOTAL-26DEC05MIRHOM-1": {
+  "ask": 0.79,
+  "bid": 0.74,
+  "game": "St. Mirren vs Heart of Midlothian",
+  "kick": "2026-12-05T17:30:00+00:00",
+  "league": "SCOTTISHPREM",
+  "mins_to_kick": 1338,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 277.19
+ },
+ "KXSCOTTISHPREM1HTOTAL-26DEC05MOTKIL-1": {
+  "ask": 0.78,
+  "bid": 0.73,
+  "game": "Motherwell vs Kilmarnock",
+  "kick": "2026-12-05T15:00:00+00:00",
+  "league": "SCOTTISHPREM",
+  "mins_to_kick": 1188,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 244.96
+ },
  "KXSCOTTISHPREM1HTOTAL-26NOV28ABEDUN-1": {
   "ask": 0.76,
   "bid": 0.74,
@@ -2788,14 +3168,23 @@
   "size": 342.63
  },
  "KXSERIEA1HTOTAL-26DEC04BFCROM-1": {
-  "ask": 0.71,
-  "bid": 0.7,
+  "ask": 0.7,
+  "bid": 0.69,
+  "edge_ask": 0.7,
+  "edge_c": -2.2,
+  "edge_side": "YES",
+  "fair_yes": 0.6981,
   "game": "Bologna vs Roma",
   "kick": "2026-12-04T19:45:00+00:00",
+  "lam": 1.198,
   "league": "SERIEA",
-  "mins_to_kick": 588,
-  "priced_at": "2026-12-04T09:57:24+00:00",
-  "size": 1519.68
+  "mins_to_kick": 33,
+  "odds_event": "soccer_italy_serie_a/7a3763ed676aa657abff78f841bb851c",
+  "pin_line": 1.0,
+  "pin_over": 1.83,
+  "pin_under": 2.04,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 2.0
  },
  "KXSERIEA1HTOTAL-26DEC05FROINT-1": {
   "ask": 0.85,
@@ -2803,9 +3192,9 @@
   "game": "Frosinone vs Inter",
   "kick": "2026-12-05T17:00:00+00:00",
   "league": "SERIEA",
-  "mins_to_kick": 1863,
-  "priced_at": "2026-12-04T09:57:24+00:00",
-  "size": 735.43
+  "mins_to_kick": 1308,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 2060.24
  },
  "KXSERIEA1HTOTAL-26DEC05MONCOM-1": {
   "ask": 0.77,
@@ -2813,19 +3202,49 @@
   "game": "Monza vs Como",
   "kick": "2026-12-05T14:00:00+00:00",
   "league": "SERIEA",
-  "mins_to_kick": 1683,
-  "priced_at": "2026-12-04T09:57:24+00:00",
-  "size": 500.0
+  "mins_to_kick": 1128,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 2111.38
  },
  "KXSERIEA1HTOTAL-26DEC05NAPLEC-1": {
-  "ask": 0.77,
+  "ask": 0.76,
   "bid": 0.75,
   "game": "Napoli vs Lecce",
   "kick": "2026-12-05T19:45:00+00:00",
   "league": "SERIEA",
-  "mins_to_kick": 2028,
-  "priced_at": "2026-12-04T09:57:24+00:00",
-  "size": 1045.79
+  "mins_to_kick": 1473,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 822.7
+ },
+ "KXSERIEA1HTOTAL-26DEC06GENTOR-1": {
+  "ask": 0.66,
+  "bid": 0.64,
+  "game": "Genoa vs Torino",
+  "kick": "2026-12-06T11:30:00+00:00",
+  "league": "SERIEA",
+  "mins_to_kick": 2418,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 300.95
+ },
+ "KXSERIEA1HTOTAL-26DEC06JUVUDI-1": {
+  "ask": 0.72,
+  "bid": 0.69,
+  "game": "Juventus vs Udinese",
+  "kick": "2026-12-06T17:00:00+00:00",
+  "league": "SERIEA",
+  "mins_to_kick": 2748,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 236.73
+ },
+ "KXSERIEA1HTOTAL-26DEC06LAZATA-1": {
+  "ask": 0.79,
+  "bid": 0.77,
+  "game": "Lazio vs Atalanta",
+  "kick": "2026-12-06T14:00:00+00:00",
+  "league": "SERIEA",
+  "mins_to_kick": 2568,
+  "priced_at": "2026-12-04T19:11:55+00:00",
+  "size": 696.89
  },
  "KXSERIEA1HTOTAL-26NOV27VENBFC-1": {
   "ask": 0.68,
