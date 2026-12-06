@@ -1,5 +1,5 @@
 {
- "scanned_at_utc": "2026-12-06T21:35:20+00:00",
+ "scanned_at_utc": "2026-12-06T22:10:37+00:00",
  "games": [
   {
    "league": "NFL",
@@ -18,8 +18,8 @@
       "a": 114
      },
      "coolbet": {
-      "b": -122,
-      "a": 113
+      "b": -119,
+      "a": 110
      },
      "fanduel": {
       "b": -124,
@@ -74,12 +74,12 @@
       "a": 110
      },
      "betsson": {
-      "b": -137,
-      "a": 110
+      "b": -133,
+      "a": 107
      },
      "nordicbet": {
-      "b": -137,
-      "a": 110
+      "b": -133,
+      "a": 107
      },
      "marathonbet": {
       "b": -127,
@@ -99,7 +99,7 @@
      },
      "matchbook": {
       "b": -119,
-      "a": 118
+      "a": 116
      },
      "circasports": {
       "b": -130,
@@ -114,11 +114,11 @@
       "a": 117
      },
      "tipico_de": {
-      "b": -133,
-      "a": 105
+      "b": -130,
+      "a": 100
      },
      "betfair_ex_eu": {
-      "b": -119,
+      "b": -118,
       "a": 116
      },
      "everygame": {
@@ -142,8 +142,8 @@
       "point": 2.0
      },
      "coolbet": {
-      "b": -110,
-      "a": -108,
+      "b": -109,
+      "a": -109,
       "point": 2.0
      },
      "fanduel": {
@@ -152,8 +152,8 @@
       "point": 2.5
      },
      "onexbet": {
-      "b": -115,
-      "a": -105,
+      "b": -113,
+      "a": -107,
       "point": 1.5
      },
      "betus": {
@@ -217,9 +217,9 @@
       "point": 2.0
      },
      "betsson": {
-      "b": -106,
-      "a": -116,
-      "point": 2.5
+      "b": -118,
+      "a": -105,
+      "point": 1.5
      },
      "nordicbet": {
       "b": -500,
@@ -284,9 +284,9 @@
       "b": -108
      },
      "coolbet": {
-      "a": -109,
+      "a": -110,
       "point": 36.5,
-      "b": -109
+      "b": -108
      },
      "fanduel": {
       "a": -105,
@@ -349,14 +349,14 @@
       "b": -110
      },
      "betsson": {
-      "a": -111,
+      "a": -114,
       "point": 36.5,
-      "b": -111
+      "b": -109
      },
      "nordicbet": {
-      "a": -111,
+      "a": -114,
       "point": 36.5,
-      "b": -111
+      "b": -109
      },
      "marathonbet": {
       "a": -102,
@@ -369,9 +369,9 @@
       "b": -111
      },
      "matchbook": {
-      "a": -103,
-      "point": 36.0,
-      "b": -103
+      "a": 100,
+      "point": 36.5,
+      "b": -105
      },
      "circasports": {
       "a": -110,
@@ -630,13 +630,13 @@
       "point": -6.5
      },
      "betsson": {
-      "b": -105,
-      "a": -118,
+      "b": -109,
+      "a": -114,
       "point": -6.5
      },
      "nordicbet": {
-      "b": -105,
-      "a": -118,
+      "b": -109,
+      "a": -114,
       "point": -6.5
      },
      "betmgm": {
@@ -650,9 +650,9 @@
       "point": -7.0
      },
      "coolbet": {
-      "b": -114,
-      "a": -103,
-      "point": -7.0
+      "b": -105,
+      "a": -111,
+      "point": -6.5
      },
      "circasports": {
       "b": -115,
@@ -681,7 +681,7 @@
      },
      "matchbook": {
       "b": 106,
-      "a": -110,
+      "a": -109,
       "point": -6.5
      },
      "fanatics": {
@@ -782,9 +782,9 @@
       "b": -104
      },
      "coolbet": {
-      "a": -108,
+      "a": -109,
       "point": 51.5,
-      "b": -110
+      "b": -109
      },
      "circasports": {
       "a": -110,
@@ -814,7 +814,7 @@
      "matchbook": {
       "a": 102,
       "point": 51.5,
-      "b": -103
+      "b": -104
      },
      "fanatics": {
       "a": -110,
@@ -923,9 +923,9 @@
       "b": -120
      },
      "onexbet": {
-      "a": -105,
+      "a": -102,
       "point": -1.5,
-      "b": -115
+      "b": -118
      },
      "nordicbet": {
       "a": -106,
@@ -1035,9 +1035,9 @@
       "b": -111
      },
      "onexbet": {
-      "a": -110,
+      "a": 100,
       "point": 38.5,
-      "b": -110
+      "b": -120
      },
      "nordicbet": {
       "a": -115,
@@ -1256,22 +1256,32 @@
    "markets": {
     "ml": {
      "fanduel": {
-      "a": 122,
-      "b": -146
+      "a": 164,
+      "b": -200
      }
     },
     "FG_spread": {
      "fanduel": {
-      "a": -116,
-      "point": 3.5,
-      "b": -104
+      "a": -110,
+      "point": 6.5,
+      "b": -110
+     },
+     "onexbet": {
+      "a": -120,
+      "point": 6.5,
+      "b": -120
      }
     },
     "FG_total": {
      "fanduel": {
-      "a": -110,
-      "point": 67.5,
-      "b": -110
+      "a": -105,
+      "point": 65.5,
+      "b": -115
+     },
+     "onexbet": {
+      "a": -120,
+      "point": 65.5,
+      "b": -125
      }
     }
    },
@@ -1288,8 +1298,8 @@
    "markets": {
     "ml": {
      "fanduel": {
-      "a": -670,
-      "b": 490
+      "a": -710,
+      "b": 520
      },
      "coolbet": {
       "a": -667,
@@ -1310,9 +1320,9 @@
     },
     "FG_spread": {
      "fanduel": {
-      "a": -110,
+      "a": -116,
       "point": -16.5,
-      "b": -110
+      "b": -104
      },
      "nordicbet": {
       "a": -118,
@@ -1330,9 +1340,9 @@
       "b": -120
      },
      "williamhill_us": {
-      "a": -110,
+      "a": -117,
       "point": -16.5,
-      "b": -110
+      "b": -104
      }
     },
     "FG_total": {
@@ -1382,7 +1392,7 @@
     "ml": {
      "fanduel": {
       "a": 104,
-      "b": -125
+      "b": -126
      },
      "draftkings": {
       "a": 105,
@@ -1409,20 +1419,20 @@
       "b": -127
      },
      "unibet_nl": {
-      "a": 110,
-      "b": -137
+      "a": 102,
+      "b": -127
      },
      "unibet_se": {
-      "a": 110,
-      "b": -137
+      "a": 102,
+      "b": -127
      },
      "leovegas_se": {
-      "a": 110,
-      "b": -139
+      "a": 102,
+      "b": -129
      },
      "betrivers": {
-      "a": 110,
-      "b": -137
+      "a": 102,
+      "b": -127
      },
      "coolbet": {
       "a": 102,
@@ -1464,9 +1474,9 @@
       "b": -115
      },
      "draftkings": {
-      "a": -115,
-      "point": 2.5,
-      "b": -105
+      "a": -108,
+      "point": 1.5,
+      "b": -112
      },
      "betsson": {
       "a": -109,
@@ -1490,28 +1500,28 @@
      },
      "williamhill_us": {
       "a": -108,
-      "point": 2.0,
+      "point": 1.5,
       "b": -112
      },
      "unibet_nl": {
-      "a": -108,
-      "point": 2.5,
-      "b": -115
+      "a": -106,
+      "point": 1.5,
+      "b": -118
      },
      "unibet_se": {
-      "a": -108,
-      "point": 2.5,
-      "b": -115
+      "a": -106,
+      "point": 1.5,
+      "b": -118
      },
      "leovegas_se": {
-      "a": -109,
-      "point": 2.5,
-      "b": -117
+      "a": -107,
+      "point": 1.5,
+      "b": -120
      },
      "betrivers": {
-      "a": -108,
-      "point": 2.5,
-      "b": -115
+      "a": -110,
+      "point": 2.0,
+      "b": -112
      },
      "coolbet": {
       "a": -112,
@@ -1561,14 +1571,14 @@
     },
     "FG_total": {
      "fanduel": {
-      "a": -104,
+      "a": -110,
       "point": 42.5,
-      "b": -116
+      "b": -110
      },
      "draftkings": {
-      "a": -110,
+      "a": -105,
       "point": 43.5,
-      "b": -110
+      "b": -115
      },
      "betsson": {
       "a": -111,
@@ -1591,19 +1601,19 @@
       "b": -114
      },
      "williamhill_us": {
-      "a": -110,
+      "a": -105,
       "point": 43.5,
-      "b": -110
+      "b": -115
      },
      "unibet_nl": {
-      "a": -110,
-      "point": 41.5,
-      "b": -112
+      "a": -107,
+      "point": 43.5,
+      "b": -117
      },
      "betrivers": {
-      "a": -110,
-      "point": 41.5,
-      "b": -112
+      "a": -107,
+      "point": 43.5,
+      "b": -117
      },
      "coolbet": {
       "a": -109,
@@ -1648,7 +1658,7 @@
      "onexbet": {
       "a": -120,
       "point": 42.5,
-      "b": -125
+      "b": -120
      }
     }
    },
@@ -1694,8 +1704,8 @@
       "a": -235
      },
      "draftkings": {
-      "b": 180,
-      "a": -218
+      "b": 195,
+      "a": -238
      },
      "lowvig": {
       "b": 186,
@@ -1765,9 +1775,9 @@
       "point": -5.5
      },
      "draftkings": {
-      "b": -110,
-      "a": -110,
-      "point": -5.5
+      "b": -112,
+      "a": -108,
+      "point": -6.0
      },
      "lowvig": {
       "b": -101,
@@ -1782,7 +1792,7 @@
      "williamhill_us": {
       "b": -110,
       "a": -110,
-      "point": -5.5
+      "point": -6.0
      },
      "unibet_se": {
       "b": -107,
@@ -1857,9 +1867,9 @@
       "b": -114
      },
      "draftkings": {
-      "a": -115,
-      "point": 37.5,
-      "b": -105
+      "a": -120,
+      "point": 36.5,
+      "b": 100
      },
      "lowvig": {
       "a": -103,
@@ -1873,7 +1883,7 @@
      },
      "williamhill_us": {
       "a": -110,
-      "point": 37.5,
+      "point": 37.0,
       "b": -110
      },
      "betrivers": {
@@ -1902,19 +1912,19 @@
       "b": -110
      },
      "nordicbet": {
-      "a": -112,
-      "point": 37.5,
-      "b": -115
+      "a": -115,
+      "point": 37.0,
+      "b": -112
      },
      "coolbet": {
-      "a": -110,
-      "point": 37.5,
-      "b": -110
+      "a": -112,
+      "point": 37.0,
+      "b": -109
      },
      "betsson": {
-      "a": -111,
-      "point": 37.5,
-      "b": -114
+      "a": -114,
+      "point": 37.0,
+      "b": -111
      },
      "betus": {
       "a": -105,
@@ -1975,8 +1985,8 @@
       "a": -2000
      },
      "draftkings": {
-      "b": 950,
-      "a": -1650
+      "b": 850,
+      "a": -1450
      },
      "williamhill_us": {
       "b": 850,
@@ -2015,8 +2025,8 @@
       "a": -2000
      },
      "coolbet": {
-      "b": 950,
-      "a": -2000
+      "b": 850,
+      "a": -1667
      },
      "betsson": {
       "b": 850,
@@ -2035,8 +2045,8 @@
       "a": -1600
      },
      "gtbets": {
-      "b": 910,
-      "a": -1540
+      "b": 890,
+      "a": -1480
      },
      "betus": {
       "b": 850,
@@ -2054,14 +2064,14 @@
       "point": -20.5
      },
      "draftkings": {
-      "b": -110,
-      "a": -110,
-      "point": -21.0
+      "b": -112,
+      "a": -108,
+      "point": -20.5
      },
      "williamhill_us": {
-      "b": -114,
-      "a": -106,
-      "point": -21.0
+      "b": -106,
+      "a": -114,
+      "point": -20.5
      },
      "lowvig": {
       "b": -117,
@@ -2099,8 +2109,8 @@
       "point": -20.5
      },
      "nordicbet": {
-      "b": -122,
-      "a": -106,
+      "b": -120,
+      "a": -108,
       "point": -21.5
      },
      "coolbet": {
@@ -2109,8 +2119,8 @@
       "point": -21.0
      },
      "betsson": {
-      "b": -120,
-      "a": -105,
+      "b": -119,
+      "a": -106,
       "point": -21.5
      },
      "circasports": {
@@ -2131,7 +2141,7 @@
      "gtbets": {
       "b": -109,
       "a": -109,
-      "point": -21.0
+      "point": -20.5
      },
      "betus": {
       "b": -110,
@@ -2156,14 +2166,14 @@
       "b": -110
      },
      "draftkings": {
-      "a": -105,
+      "a": -118,
       "point": 50.5,
-      "b": -115
+      "b": -102
      },
      "williamhill_us": {
-      "a": -110,
+      "a": -115,
       "point": 50.5,
-      "b": -110
+      "b": -105
      },
      "lowvig": {
       "a": -108,
@@ -2191,19 +2201,19 @@
       "b": -105
      },
      "nordicbet": {
-      "a": -114,
-      "point": 51.0,
-      "b": -114
-     },
-     "coolbet": {
-      "a": -110,
-      "point": 51.0,
-      "b": -110
-     },
-     "betsson": {
       "a": -112,
       "point": 51.0,
+      "b": -115
+     },
+     "coolbet": {
+      "a": -109,
+      "point": 51.0,
       "b": -112
+     },
+     "betsson": {
+      "a": -111,
+      "point": 51.0,
+      "b": -114
      },
      "circasports": {
       "a": -110,
@@ -2221,9 +2231,9 @@
       "b": -112
      },
      "gtbets": {
-      "a": -109,
+      "a": -114,
       "point": 50.5,
-      "b": -109
+      "b": -104
      },
      "betus": {
       "a": -110,
@@ -2255,8 +2265,8 @@
    "markets": {
     "ml": {
      "draftkings": {
-      "a": -245,
-      "b": 200
+      "a": -250,
+      "b": 205
      },
      "fanduel": {
       "a": -230,
@@ -2425,9 +2435,9 @@
     },
     "FG_total": {
      "draftkings": {
-      "a": -110,
+      "a": -115,
       "point": 64.5,
-      "b": -110
+      "b": -105
      },
      "fanduel": {
       "a": -115,
@@ -2446,7 +2456,7 @@
      },
      "williamhill_us": {
       "a": -110,
-      "point": 64.5,
+      "point": 65.0,
       "b": -110
      },
      "betrivers": {
@@ -2460,19 +2470,19 @@
       "b": -105
      },
      "nordicbet": {
-      "a": -114,
-      "point": 64.5,
-      "b": -114
+      "a": -112,
+      "point": 65.0,
+      "b": -115
      },
      "betsson": {
-      "a": -112,
-      "point": 64.5,
-      "b": -112
+      "a": -111,
+      "point": 65.0,
+      "b": -114
      },
      "coolbet": {
-      "a": -110,
-      "point": 64.5,
-      "b": -110
+      "a": -109,
+      "point": 65.0,
+      "b": -112
      },
      "betmgm": {
       "a": -110,
@@ -2495,9 +2505,9 @@
       "b": -108
      },
      "gtbets": {
-      "a": -109,
+      "a": -114,
       "point": 64.5,
-      "b": -109
+      "b": -104
      },
      "betus": {
       "a": -110,
@@ -2692,12 +2702,12 @@
     },
     "FG_total": {
      "fanduel": {
-      "a": -110,
+      "a": -115,
       "point": 54.5,
-      "b": -110
+      "b": -105
      },
      "onexbet": {
-      "a": -120,
+      "a": -125,
       "point": 54.5,
       "b": -120
      },
@@ -2717,9 +2727,9 @@
       "b": -112
      },
      "williamhill_us": {
-      "a": -110,
+      "a": -115,
       "point": 54.5,
-      "b": -110
+      "b": -105
      }
     }
    },
@@ -2920,6 +2930,22 @@
      "fanduel": {
       "a": -104,
       "b": -115
+     },
+     "nordicbet": {
+      "a": -108,
+      "b": -120
+     },
+     "betsson": {
+      "a": -105,
+      "b": -118
+     },
+     "williamhill_us": {
+      "a": -104,
+      "b": -114
+     },
+     "coolbet": {
+      "a": -104,
+      "b": -118
      }
     },
     "FG_spread": {
@@ -2932,6 +2958,26 @@
       "a": -120,
       "point": 1.5,
       "b": -120
+     },
+     "nordicbet": {
+      "a": -118,
+      "point": 1.5,
+      "b": -110
+     },
+     "betsson": {
+      "a": -116,
+      "point": 1.5,
+      "b": -109
+     },
+     "williamhill_us": {
+      "a": -110,
+      "point": 1.5,
+      "b": -110
+     },
+     "coolbet": {
+      "a": -110,
+      "point": 1.0,
+      "b": -110
      }
     },
     "FG_total": {
@@ -2954,6 +3000,16 @@
       "a": -114,
       "point": 54.0,
       "b": -111
+     },
+     "williamhill_us": {
+      "a": -110,
+      "point": 54.5,
+      "b": -110
+     },
+     "coolbet": {
+      "a": -112,
+      "point": 54.0,
+      "b": -109
      }
     }
    },
@@ -2995,6 +3051,38 @@
   },
   {
    "league": "CFB",
+   "game": "Stanford Cardinal @ Oregon State Beavers",
+   "home": "Oregon State Beavers",
+   "away": "Stanford Cardinal",
+   "kickoff_utc": "2026-12-24T00:30:00Z",
+   "markets": {
+    "ml": {
+     "fanduel": {
+      "a": -130,
+      "b": 108
+     }
+    },
+    "FG_spread": {
+     "fanduel": {
+      "a": -110,
+      "point": -2.5,
+      "b": -110
+     }
+    },
+    "FG_total": {
+     "fanduel": {
+      "a": -110,
+      "point": 58.5,
+      "b": -110
+     }
+    }
+   },
+   "note": "a = home side (or Over) price, b = away side (or Under) price; points are home/over",
+   "book_value": [],
+   "pinnacle_fair_home_cents": null
+  },
+  {
+   "league": "CFB",
    "game": "Liberty Flames @ New Mexico Lobos",
    "home": "New Mexico Lobos",
    "away": "Liberty Flames",
@@ -3002,18 +3090,18 @@
    "markets": {
     "ml": {
      "fanduel": {
-      "b": -176,
-      "a": 146
+      "b": -188,
+      "a": 158
      }
     },
     "FG_spread": {
      "fanduel": {
-      "b": -110,
-      "a": -110,
+      "b": -114,
+      "a": -106,
       "point": 3.5
      },
      "onexbet": {
-      "b": -120,
+      "b": -125,
       "a": -120,
       "point": 3.5
      }
@@ -3044,20 +3132,20 @@
    "markets": {
     "ml": {
      "fanduel": {
-      "a": 134,
-      "b": -160
+      "a": 162,
+      "b": -194
      }
     },
     "FG_spread": {
      "fanduel": {
-      "a": -115,
-      "point": 3.5,
-      "b": -105
-     },
-     "onexbet": {
-      "a": -125,
+      "a": 100,
       "point": 3.5,
       "b": -120
+     },
+     "onexbet": {
+      "a": -110,
+      "point": 3.5,
+      "b": -137
      }
     },
     "FG_total": {
@@ -3086,8 +3174,8 @@
    "markets": {
     "ml": {
      "fanduel": {
-      "b": 108,
-      "a": -130
+      "b": 106,
+      "a": -128
      }
     },
     "FG_spread": {
@@ -3097,21 +3185,21 @@
       "point": -2.5
      },
      "onexbet": {
-      "b": -125,
+      "b": -120,
       "a": -120,
-      "point": -1.5
+      "point": -2.5
      }
     },
     "FG_total": {
      "fanduel": {
-      "a": -110,
+      "a": -104,
       "point": 52.5,
-      "b": -110
+      "b": -116
      },
      "onexbet": {
       "a": -120,
       "point": 52.5,
-      "b": -120
+      "b": -125
      }
     }
    },
@@ -3139,8 +3227,8 @@
       "b": -105
      },
      "onexbet": {
-      "a": -120,
-      "point": -1.5,
+      "a": -125,
+      "point": 1.5,
       "b": -120
      }
     },
@@ -3170,20 +3258,20 @@
    "markets": {
     "ml": {
      "fanduel": {
-      "b": -142,
-      "a": 120
+      "b": -152,
+      "a": 128
      }
     },
     "FG_spread": {
      "fanduel": {
-      "b": -122,
-      "a": 102,
-      "point": 2.5
+      "b": -104,
+      "a": -116,
+      "point": 3.5
      },
      "onexbet": {
       "b": -120,
-      "a": -120,
-      "point": 1.5
+      "a": -137,
+      "point": 3.5
      }
     },
     "FG_total": {
@@ -3212,18 +3300,18 @@
    "markets": {
     "ml": {
      "fanduel": {
-      "b": 112,
-      "a": -134
+      "b": 104,
+      "a": -125
      }
     },
     "FG_spread": {
      "fanduel": {
-      "b": -110,
-      "a": -110,
+      "b": -115,
+      "a": -105,
       "point": -2.5
      },
      "onexbet": {
-      "b": -120,
+      "b": -125,
       "a": -120,
       "point": -2.5
      }
@@ -3254,15 +3342,20 @@
    "markets": {
     "ml": {
      "fanduel": {
-      "a": 100,
-      "b": -120
+      "a": 110,
+      "b": -132
      }
     },
     "FG_spread": {
      "fanduel": {
-      "a": -115,
+      "a": -105,
       "point": 2.5,
-      "b": -105
+      "b": -115
+     },
+     "onexbet": {
+      "a": -120,
+      "point": 2.5,
+      "b": -125
      }
     },
     "FG_total": {
@@ -3270,6 +3363,53 @@
       "a": -110,
       "point": 50.5,
       "b": -110
+     },
+     "onexbet": {
+      "a": -120,
+      "point": 50.5,
+      "b": -120
+     }
+    }
+   },
+   "note": "a = home side (or Over) price, b = away side (or Under) price; points are home/over",
+   "book_value": [],
+   "pinnacle_fair_home_cents": null
+  },
+  {
+   "league": "CFB",
+   "game": "Minnesota Golden Gophers @ UCF Knights",
+   "home": "UCF Knights",
+   "away": "Minnesota Golden Gophers",
+   "kickoff_utc": "2026-12-27T00:30:00Z",
+   "markets": {
+    "ml": {
+     "fanduel": {
+      "b": -108,
+      "a": -111
+     }
+    },
+    "FG_spread": {
+     "fanduel": {
+      "b": -120,
+      "a": 100,
+      "point": -1.5
+     },
+     "onexbet": {
+      "b": -137,
+      "a": -110,
+      "point": -1.5
+     }
+    },
+    "FG_total": {
+     "fanduel": {
+      "a": -114,
+      "point": 42.5,
+      "b": -106
+     },
+     "onexbet": {
+      "a": -125,
+      "point": 42.5,
+      "b": -120
      }
     }
    },
@@ -3312,6 +3452,80 @@
       "a": -120,
       "point": 50.5,
       "b": -120
+     }
+    }
+   },
+   "note": "a = home side (or Over) price, b = away side (or Under) price; points are home/over",
+   "book_value": [],
+   "pinnacle_fair_home_cents": null
+  },
+  {
+   "league": "CFB",
+   "game": "Duke Blue Devils @ Arizona Wildcats",
+   "home": "Arizona Wildcats",
+   "away": "Duke Blue Devils",
+   "kickoff_utc": "2026-12-28T22:00:00Z",
+   "markets": {
+    "ml": {
+     "fanduel": {
+      "a": -225,
+      "b": 188
+     }
+    },
+    "FG_spread": {
+     "fanduel": {
+      "a": -110,
+      "point": -6.5,
+      "b": -110
+     }
+    },
+    "FG_total": {
+     "fanduel": {
+      "a": -110,
+      "point": 50.5,
+      "b": -110
+     }
+    }
+   },
+   "note": "a = home side (or Over) price, b = away side (or Under) price; points are home/over",
+   "book_value": [],
+   "pinnacle_fair_home_cents": null
+  },
+  {
+   "league": "CFB",
+   "game": "East Carolina Pirates @ South Carolina Gamecocks",
+   "home": "South Carolina Gamecocks",
+   "away": "East Carolina Pirates",
+   "kickoff_utc": "2026-12-29T19:00:00Z",
+   "markets": {
+    "ml": {
+     "fanduel": {
+      "b": 440,
+      "a": -580
+     }
+    },
+    "FG_spread": {
+     "fanduel": {
+      "b": -110,
+      "a": -110,
+      "point": -12.5
+     },
+     "onexbet": {
+      "b": -120,
+      "a": -120,
+      "point": -12.5
+     }
+    },
+    "FG_total": {
+     "fanduel": {
+      "a": -105,
+      "point": 44.5,
+      "b": -115
+     },
+     "onexbet": {
+      "a": -120,
+      "point": 44.5,
+      "b": -125
      }
     }
    },
@@ -3707,6 +3921,132 @@
   },
   {
    "league": "CFB",
+   "game": "SMU Mustangs @ UCLA Bruins",
+   "home": "UCLA Bruins",
+   "away": "SMU Mustangs",
+   "kickoff_utc": "2026-12-31T19:00:00Z",
+   "markets": {
+    "ml": {
+     "fanduel": {
+      "b": 155,
+      "a": -188
+     }
+    },
+    "FG_spread": {
+     "fanduel": {
+      "b": -110,
+      "a": -110,
+      "point": -4.5
+     },
+     "onexbet": {
+      "b": -120,
+      "a": -120,
+      "point": -4.5
+     }
+    },
+    "FG_total": {
+     "fanduel": {
+      "a": -105,
+      "point": 50.5,
+      "b": -115
+     },
+     "onexbet": {
+      "a": -120,
+      "point": 50.5,
+      "b": -125
+     }
+    }
+   },
+   "note": "a = home side (or Over) price, b = away side (or Under) price; points are home/over",
+   "book_value": [],
+   "pinnacle_fair_home_cents": null
+  },
+  {
+   "league": "CFB",
+   "game": "USC Trojans @ Ole Miss Rebels",
+   "home": "Ole Miss Rebels",
+   "away": "USC Trojans",
+   "kickoff_utc": "2026-12-31T20:45:00Z",
+   "markets": {
+    "ml": {
+     "fanduel": {
+      "a": 106,
+      "b": -128
+     }
+    },
+    "FG_spread": {
+     "fanduel": {
+      "a": -110,
+      "point": 2.5,
+      "b": -110
+     },
+     "onexbet": {
+      "a": -120,
+      "point": 2.5,
+      "b": -120
+     }
+    },
+    "FG_total": {
+     "fanduel": {
+      "a": -110,
+      "point": 57.5,
+      "b": -110
+     },
+     "onexbet": {
+      "a": -120,
+      "point": 56.5,
+      "b": -120
+     }
+    }
+   },
+   "note": "a = home side (or Over) price, b = away side (or Under) price; points are home/over",
+   "book_value": [],
+   "pinnacle_fair_home_cents": null
+  },
+  {
+   "league": "CFB",
+   "game": "Baylor Bears @ Missouri Tigers",
+   "home": "Missouri Tigers",
+   "away": "Baylor Bears",
+   "kickoff_utc": "2027-01-01T00:30:00Z",
+   "markets": {
+    "ml": {
+     "fanduel": {
+      "b": 275,
+      "a": -345
+     }
+    },
+    "FG_spread": {
+     "fanduel": {
+      "b": -105,
+      "a": -115,
+      "point": -7.5
+     },
+     "onexbet": {
+      "b": -120,
+      "a": -125,
+      "point": -7.5
+     }
+    },
+    "FG_total": {
+     "fanduel": {
+      "a": -110,
+      "point": 45.5,
+      "b": -110
+     },
+     "onexbet": {
+      "a": -120,
+      "point": 45.5,
+      "b": -120
+     }
+    }
+   },
+   "note": "a = home side (or Over) price, b = away side (or Under) price; points are home/over",
+   "book_value": [],
+   "pinnacle_fair_home_cents": null
+  },
+  {
+   "league": "CFB",
    "game": "Iowa Hawkeyes @ Notre Dame Fighting Irish",
    "home": "Notre Dame Fighting Irish",
    "away": "Iowa Hawkeyes",
@@ -3931,6 +4271,90 @@
      "onexbet": {
       "a": -120,
       "point": 36.5,
+      "b": -120
+     }
+    }
+   },
+   "note": "a = home side (or Over) price, b = away side (or Under) price; points are home/over",
+   "book_value": [],
+   "pinnacle_fair_home_cents": null
+  },
+  {
+   "league": "CFB",
+   "game": "Memphis Tigers @ Louisiana Tech Bulldogs",
+   "home": "Louisiana Tech Bulldogs",
+   "away": "Memphis Tigers",
+   "kickoff_utc": "2027-01-02T20:30:00Z",
+   "markets": {
+    "ml": {
+     "fanduel": {
+      "a": -126,
+      "b": 104
+     }
+    },
+    "FG_spread": {
+     "fanduel": {
+      "a": -110,
+      "point": -2.5,
+      "b": -110
+     },
+     "onexbet": {
+      "a": -120,
+      "point": -2.5,
+      "b": -120
+     }
+    },
+    "FG_total": {
+     "fanduel": {
+      "a": -110,
+      "point": 58.5,
+      "b": -110
+     },
+     "onexbet": {
+      "a": -120,
+      "point": 58.5,
+      "b": -120
+     }
+    }
+   },
+   "note": "a = home side (or Over) price, b = away side (or Under) price; points are home/over",
+   "book_value": [],
+   "pinnacle_fair_home_cents": null
+  },
+  {
+   "league": "CFB",
+   "game": "Ohio Bobcats @ North Dakota State Bison",
+   "home": "North Dakota State Bison",
+   "away": "Ohio Bobcats",
+   "kickoff_utc": "2027-01-02T21:30:00Z",
+   "markets": {
+    "ml": {
+     "fanduel": {
+      "a": -480,
+      "b": 365
+     }
+    },
+    "FG_spread": {
+     "fanduel": {
+      "a": -122,
+      "point": -9.5,
+      "b": 102
+     },
+     "onexbet": {
+      "a": -137,
+      "point": -9.5,
+      "b": -110
+     }
+    },
+    "FG_total": {
+     "fanduel": {
+      "a": -110,
+      "point": 43.5,
+      "b": -110
+     },
+     "onexbet": {
+      "a": -120,
+      "point": 43.5,
       "b": -120
      }
     }
