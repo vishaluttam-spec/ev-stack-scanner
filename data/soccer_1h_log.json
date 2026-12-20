@@ -343,14 +343,14 @@
   "size": 3.0
  },
  "KXALEAGUE1HTOTAL-26DEC21MACCCM-1": {
-  "ask": 0.75,
+  "ask": 0.74,
   "bid": 0.73,
   "game": "Macarthur vs Central Coast",
   "kick": "2026-12-21T08:00:00+00:00",
   "league": "ALEAGUE",
-  "mins_to_kick": 1112,
-  "priced_at": "2026-12-20T13:27:38+00:00",
-  "size": 242.43
+  "mins_to_kick": 809,
+  "priced_at": "2026-12-20T18:31:20+00:00",
+  "size": 1198.0
  },
  "KXALEAGUE1HTOTAL-26NOV27MACMEL-1": {
   "ask": 0.74,
@@ -942,6 +942,7 @@
   "pin_over": 1.99,
   "pin_under": 1.86,
   "priced_at": "2026-12-20T13:27:38+00:00",
+  "result": "yes",
   "size": 7704.4
  },
  "KXBUNDESLIGA1HTOTAL-26DEC20SCHBMG-1": {
@@ -2953,6 +2954,7 @@
   "pin_over": 1.9,
   "pin_under": 1.95,
   "priced_at": "2026-12-20T13:27:38+00:00",
+  "result": "yes",
   "size": 9031.41
  },
  "KXEPL1HTOTAL-26DEC20NFOEVE-1": {
@@ -2972,6 +2974,7 @@
   "pin_over": 2.05,
   "pin_under": 1.81,
   "priced_at": "2026-12-20T13:27:38+00:00",
+  "result": "yes",
   "size": 3423.46
  },
  "KXEPL1HTOTAL-26DEC20SUNCRY-1": {
@@ -2991,6 +2994,7 @@
   "pin_over": 1.71,
   "pin_under": 2.21,
   "priced_at": "2026-12-20T13:27:38+00:00",
+  "result": "yes",
   "size": 10751.11
  },
  "KXEPL1HTOTAL-26DEC21CFCAVL-1": {
@@ -2999,9 +3003,9 @@
   "game": "Chelsea vs Aston Villa",
   "kick": "2026-12-21T20:00:00+00:00",
   "league": "EPL",
-  "mins_to_kick": 1832,
-  "priced_at": "2026-12-20T13:27:38+00:00",
-  "size": 951.26
+  "mins_to_kick": 1529,
+  "priced_at": "2026-12-20T18:31:20+00:00",
+  "size": 1097.0
  },
  "KXEPL1HTOTAL-26NOV27NFOCFC-1": {
   "ask": 0.7,
@@ -3353,6 +3357,7 @@
   "league": "EREDIVISIE",
   "mins_to_kick": 2,
   "priced_at": "2026-12-20T13:27:38+00:00",
+  "result": "no",
   "size": 1607.36
  },
  "KXEREDIVISIE1HTOTAL-26DEC20FEYTWE-1": {
@@ -3363,6 +3368,7 @@
   "league": "EREDIVISIE",
   "mins_to_kick": 2,
   "priced_at": "2026-12-20T13:27:38+00:00",
+  "result": "yes",
   "size": 673.21
  },
  "KXEREDIVISIE1HTOTAL-26DEC20GAEAJA-1": {
@@ -3383,17 +3389,19 @@
   "league": "EREDIVISIE",
   "mins_to_kick": 286,
   "priced_at": "2026-12-20T06:28:47+00:00",
+  "result": "yes",
   "size": 1287.04
  },
  "KXEREDIVISIE1HTOTAL-26DEC20PSVZWO-1": {
-  "ask": 0.87,
+  "ask": 0.88,
   "bid": 0.86,
   "game": "Eindhoven vs Zwolle",
   "kick": "2026-12-20T19:00:00+00:00",
   "league": "EREDIVISIE",
-  "mins_to_kick": 332,
-  "priced_at": "2026-12-20T13:27:38+00:00",
-  "size": 235.93
+  "mins_to_kick": 29,
+  "odds_event": "soccer_netherlands_eredivisie/64ebd69afb820c20cacf734c23e4325e",
+  "priced_at": "2026-12-20T18:31:20+00:00",
+  "size": 7197.04
  },
  "KXEREDIVISIE1HTOTAL-26NOV27GROWIL-1": {
   "ask": 0.8,
@@ -4490,9 +4498,9 @@
   "game": "Deportivo De La Coruna vs Real Madrid",
   "kick": "2026-12-20T20:00:00+00:00",
   "league": "LALIGA",
-  "mins_to_kick": 392,
-  "priced_at": "2026-12-20T13:27:38+00:00",
-  "size": 5690.74
+  "mins_to_kick": 89,
+  "priced_at": "2026-12-20T18:31:20+00:00",
+  "size": 9037.42
  },
  "KXLALIGA1HTOTAL-26DEC20GETLEV-1": {
   "ask": 0.67,
@@ -4512,6 +4520,7 @@
   "league": "LALIGA",
   "mins_to_kick": 107,
   "priced_at": "2026-12-20T13:27:38+00:00",
+  "result": "yes",
   "size": 9803.54
  },
  "KXLALIGA1HTOTAL-26DEC20RVCMCF-1": {
@@ -4522,17 +4531,18 @@
   "league": "LALIGA",
   "mins_to_kick": 391,
   "priced_at": "2026-12-20T06:28:47+00:00",
+  "result": "yes",
   "size": 643.36
  },
  "KXLALIGA1HTOTAL-26DEC21ATHRBB-1": {
   "ask": 0.74,
-  "bid": 0.72,
+  "bid": 0.73,
   "game": "Bilbao vs Real Betis",
   "kick": "2026-12-21T20:00:00+00:00",
   "league": "LALIGA",
-  "mins_to_kick": 1832,
-  "priced_at": "2026-12-20T13:27:38+00:00",
-  "size": 1953.61
+  "mins_to_kick": 1529,
+  "priced_at": "2026-12-20T18:31:20+00:00",
+  "size": 341.58
  },
  "KXLALIGA1HTOTAL-26NOV27LEVSAN-1": {
   "ask": 0.8,
@@ -5077,6 +5087,7 @@
   "league": "LIGAPORTUGAL",
   "mins_to_kick": 122,
   "priced_at": "2026-12-20T13:27:38+00:00",
+  "result": "yes",
   "size": 2976.39
  },
  "KXLIGAPORTUGAL1HTOTAL-26DEC20ESACSM-1": {
@@ -5090,14 +5101,14 @@
   "size": 276.89
  },
  "KXLIGAPORTUGAL1HTOTAL-26DEC20SCLVIT-1": {
-  "ask": 0.65,
-  "bid": 0.64,
+  "ask": 0.66,
+  "bid": 0.65,
   "game": "Santa Clara Azores vs Guimaraes",
   "kick": "2026-12-20T20:30:00+00:00",
   "league": "LIGAPORTUGAL",
-  "mins_to_kick": 422,
-  "priced_at": "2026-12-20T13:27:38+00:00",
-  "size": 2602.28
+  "mins_to_kick": 119,
+  "priced_at": "2026-12-20T18:31:20+00:00",
+  "size": 2719.0
  },
  "KXLIGAPORTUGAL1HTOTAL-26NOV27CSMCDN-1": {
   "ask": 0.66,
@@ -6072,6 +6083,26 @@
   "result": "yes",
   "size": 472.2
  },
+ "KXSAUDIPL1HTOTAL-26DEC21ITJSHA-1": {
+  "ask": 0.79,
+  "bid": 0.77,
+  "game": "Al-Ittihad vs Al-Shabab",
+  "kick": "2026-12-21T17:00:00+00:00",
+  "league": "SAUDIPL",
+  "mins_to_kick": 1349,
+  "priced_at": "2026-12-20T18:31:20+00:00",
+  "size": 660.39
+ },
+ "KXSAUDIPL1HTOTAL-26DEC21RIYHIL-1": {
+  "ask": 0.84,
+  "bid": 0.82,
+  "game": "Al-Riyadh vs Al Hilal",
+  "kick": "2026-12-21T14:45:00+00:00",
+  "league": "SAUDIPL",
+  "mins_to_kick": 1214,
+  "priced_at": "2026-12-20T18:31:20+00:00",
+  "size": 634.95
+ },
  "KXSAUDIPL1HTOTAL-26NOV26FAIDIR-1": {
   "ask": 0.75,
   "bid": 0.74,
@@ -6379,6 +6410,7 @@
   "league": "SCOTTISHPREM",
   "mins_to_kick": 331,
   "priced_at": "2026-12-20T06:28:47+00:00",
+  "result": "yes",
   "size": 8183.83
  },
  "KXSCOTTISHPREM1HTOTAL-26DEC20RFCHOM-1": {
@@ -6390,6 +6422,7 @@
   "mins_to_kick": 62,
   "odds_event": "soccer_spl/73ed939a2476928463f2dbd7c2d133b1",
   "priced_at": "2026-12-20T13:27:38+00:00",
+  "result": "yes",
   "size": 4251.74
  },
  "KXSCOTTISHPREM1HTOTAL-26NOV28ABEDUN-1": {
@@ -6788,14 +6821,23 @@
   "size": 2357.69
  },
  "KXSERIEA1HTOTAL-26DEC20ATANAP-1": {
-  "ask": 0.8,
-  "bid": 0.79,
+  "ask": 0.78,
+  "bid": 0.77,
+  "edge_ask": 0.78,
+  "edge_c": -2.1,
+  "edge_side": "YES",
+  "fair_yes": 0.7792,
   "game": "Atalanta vs Napoli",
   "kick": "2026-12-20T19:45:00+00:00",
+  "lam": 1.511,
   "league": "SERIEA",
-  "mins_to_kick": 377,
-  "priced_at": "2026-12-20T13:27:38+00:00",
-  "size": 2099.47
+  "mins_to_kick": 74,
+  "odds_event": "soccer_italy_serie_a/552b63b2a82982737926242c050629ef",
+  "pin_line": 1.25,
+  "pin_over": 1.8,
+  "pin_under": 2.07,
+  "priced_at": "2026-12-20T18:31:20+00:00",
+  "size": 155.58
  },
  "KXSERIEA1HTOTAL-26DEC20FIOBFC-1": {
   "ask": 0.71,
@@ -6805,6 +6847,7 @@
   "league": "SERIEA",
   "mins_to_kick": 301,
   "priced_at": "2026-12-20T06:28:47+00:00",
+  "result": "yes",
   "size": 4895.17
  },
  "KXSERIEA1HTOTAL-26DEC20GENUDI-1": {
@@ -6834,6 +6877,7 @@
   "pin_over": 2.04,
   "pin_under": 1.83,
   "priced_at": "2026-12-20T13:27:38+00:00",
+  "result": "yes",
   "size": 9911.26
  },
  "KXSERIEA1HTOTAL-26DEC20VENMON-1": {
@@ -6853,6 +6897,7 @@
   "pin_over": 1.8,
   "pin_under": 2.07,
   "priced_at": "2026-12-20T13:27:38+00:00",
+  "result": "yes",
   "size": 5462.0
  },
  "KXSERIEA1HTOTAL-26NOV27VENBFC-1": {
