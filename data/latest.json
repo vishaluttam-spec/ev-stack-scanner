@@ -1,552 +1,6 @@
 {
- "scanned_at_utc": "2026-12-26T23:22:38+00:00",
+ "scanned_at_utc": "2026-12-27T02:49:14+00:00",
  "games": [
-  {
-   "league": "NFL",
-   "game": "Washington Commanders @ Minnesota Vikings",
-   "home": "Minnesota Vikings",
-   "away": "Washington Commanders",
-   "kickoff_utc": "2026-12-27T01:00:00Z",
-   "markets": {
-    "ml": {
-     "draftkings": {
-      "a": -321,
-      "b": 260
-     },
-     "betus": {
-      "a": -325,
-      "b": 265
-     },
-     "williamhill_us": {
-      "a": -325,
-      "b": 265
-     },
-     "nordicbet": {
-      "a": -345,
-      "b": 260
-     },
-     "fanduel": {
-      "a": -375,
-      "b": 300
-     },
-     "betclic_fr": {
-      "a": -370,
-      "b": 250
-     },
-     "gtbets": {
-      "a": -330,
-      "b": 265
-     },
-     "betsson": {
-      "a": -345,
-      "b": 260
-     },
-     "betonlineag": {
-      "a": -330,
-      "b": 267
-     },
-     "lowvig": {
-      "a": -330,
-      "b": 267
-     },
-     "unibet_nl": {
-      "a": -315,
-      "b": 240
-     },
-     "leovegas_se": {
-      "a": -315,
-      "b": 240
-     },
-     "betrivers": {
-      "a": -315,
-      "b": 240
-     },
-     "pmu_fr": {
-      "a": -400,
-      "b": 220
-     },
-     "unibet_se": {
-      "a": -315,
-      "b": 240
-     },
-     "sport888": {
-      "a": -350,
-      "b": 260
-     },
-     "mybookieag": {
-      "a": -340,
-      "b": 275
-     },
-     "codere_it": {
-      "a": -357,
-      "b": 260
-     },
-     "williamhill": {
-      "a": -350,
-      "b": 260
-     },
-     "fanatics": {
-      "a": -330,
-      "b": 260
-     },
-     "betmgm": {
-      "a": -325,
-      "b": 270
-     },
-     "matchbook": {
-      "a": -303,
-      "b": 295
-     },
-     "marathonbet": {
-      "a": -312,
-      "b": 240
-     },
-     "coolbet": {
-      "a": -333,
-      "b": 270
-     },
-     "betfair_ex_eu": {
-      "a": -303,
-      "b": 295
-     },
-     "circasports": {
-      "a": -325,
-      "b": 270
-     },
-     "tipico_de": {
-      "a": -400,
-      "b": 280
-     },
-     "betanysports": {
-      "a": -350,
-      "b": 280
-     },
-     "everygame": {
-      "a": -370,
-      "b": 295
-     },
-     "pinnacle": {
-      "a": -312,
-      "b": 268
-     },
-     "bovada": {
-      "a": -320,
-      "b": 260
-     }
-    },
-    "FG_spread": {
-     "draftkings": {
-      "a": -109,
-      "point": -7.0,
-      "b": -110
-     },
-     "betus": {
-      "a": -115,
-      "point": -7.0,
-      "b": -105
-     },
-     "williamhill_us": {
-      "a": -110,
-      "point": -7.0,
-      "b": -109
-     },
-     "nordicbet": {
-      "a": 100,
-      "point": -7.5,
-      "b": -123
-     },
-     "fanduel": {
-      "a": -114,
-      "point": -7.0,
-      "b": -106
-     },
-     "onexbet": {
-      "a": 101,
-      "point": -7.5,
-      "b": -121
-     },
-     "gtbets": {
-      "a": -109,
-      "point": -7.0,
-      "b": -109
-     },
-     "betsson": {
-      "a": 100,
-      "point": -7.5,
-      "b": -123
-     },
-     "betonlineag": {
-      "a": -110,
-      "point": -7.0,
-      "b": -110
-     },
-     "lowvig": {
-      "a": -105,
-      "point": -7.0,
-      "b": -105
-     },
-     "unibet_nl": {
-      "a": 104,
-      "point": -7.5,
-      "b": -129
-     },
-     "leovegas_se": {
-      "a": 104,
-      "point": -7.5,
-      "b": -129
-     },
-     "betrivers": {
-      "a": -108,
-      "point": -7.0,
-      "b": -114
-     },
-     "pmu_fr": {
-      "a": -125,
-      "point": -7.5,
-      "b": -177
-     },
-     "unibet_se": {
-      "a": 104,
-      "point": -7.5,
-      "b": -129
-     },
-     "sport888": {
-      "a": 100,
-      "point": -7.5,
-      "b": -125
-     },
-     "mybookieag": {
-      "a": -115,
-      "point": -7.0,
-      "b": -105
-     },
-     "fanatics": {
-      "a": -110,
-      "point": -7.0,
-      "b": -110
-     },
-     "betmgm": {
-      "a": -108,
-      "point": -7.0,
-      "b": -110
-     },
-     "matchbook": {
-      "a": 100,
-      "point": -7.0,
-      "b": -104
-     },
-     "marathonbet": {
-      "a": -125,
-      "point": -6.5,
-      "b": -104
-     },
-     "coolbet": {
-      "a": -109,
-      "point": -7.0,
-      "b": -109
-     },
-     "circasports": {
-      "a": -110,
-      "point": -7.0,
-      "b": -110
-     },
-     "tipico_de": {
-      "a": -108,
-      "point": -7.5,
-      "b": -120
-     },
-     "betanysports": {
-      "a": -110,
-      "point": -7.0,
-      "b": -110
-     },
-     "everygame": {
-      "a": -110,
-      "point": -7.0,
-      "b": -110
-     },
-     "pinnacle": {
-      "a": 111,
-      "point": -7.5,
-      "b": -122
-     },
-     "bovada": {
-      "a": -108,
-      "point": -7.0,
-      "b": -112
-     }
-    },
-    "FG_total": {
-     "draftkings": {
-      "a": -111,
-      "point": 41.5,
-      "b": -108
-     },
-     "betus": {
-      "a": -110,
-      "point": 42.0,
-      "b": -110
-     },
-     "williamhill_us": {
-      "a": 100,
-      "point": 42.0,
-      "b": -120
-     },
-     "nordicbet": {
-      "a": -116,
-      "point": 41.5,
-      "b": -106
-     },
-     "fanduel": {
-      "a": -105,
-      "point": 42.5,
-      "b": -115
-     },
-     "onexbet": {
-      "a": -114,
-      "point": 41.5,
-      "b": -106
-     },
-     "gtbets": {
-      "a": -109,
-      "point": 42.0,
-      "b": -109
-     },
-     "betsson": {
-      "a": -116,
-      "point": 41.5,
-      "b": -106
-     },
-     "betonlineag": {
-      "a": -108,
-      "point": 42.0,
-      "b": -112
-     },
-     "lowvig": {
-      "a": -105,
-      "point": 42.0,
-      "b": -109
-     },
-     "unibet_nl": {
-      "a": -114,
-      "point": 41.5,
-      "b": -109
-     },
-     "betrivers": {
-      "a": -114,
-      "point": 41.5,
-      "b": -109
-     },
-     "pmu_fr": {
-      "a": -152,
-      "point": 41.5,
-      "b": -143
-     },
-     "sport888": {
-      "a": -110,
-      "point": 41.5,
-      "b": -110
-     },
-     "mybookieag": {
-      "a": -110,
-      "point": 42.0,
-      "b": -110
-     },
-     "fanatics": {
-      "a": -110,
-      "point": 42.0,
-      "b": -110
-     },
-     "betmgm": {
-      "a": -108,
-      "point": 41.5,
-      "b": -110
-     },
-     "matchbook": {
-      "a": -104,
-      "point": 42.0,
-      "b": -104
-     },
-     "marathonbet": {
-      "a": -114,
-      "point": 41.5,
-      "b": -109
-     },
-     "coolbet": {
-      "a": -109,
-      "point": 42.0,
-      "b": -109
-     },
-     "circasports": {
-      "a": -110,
-      "point": 42.0,
-      "b": -110
-     },
-     "tipico_de": {
-      "a": -115,
-      "point": 42.5,
-      "b": -111
-     },
-     "betanysports": {
-      "a": -110,
-      "point": 42.0,
-      "b": -110
-     },
-     "everygame": {
-      "a": -110,
-      "point": 42.0,
-      "b": -110
-     },
-     "pinnacle": {
-      "a": -104,
-      "point": 42.0,
-      "b": -108
-     },
-     "bovada": {
-      "a": -108,
-      "point": 42.0,
-      "b": -112
-     }
-    },
-    "1H_spread": {
-     "draftkings": {
-      "a": 100,
-      "point": -4.5,
-      "b": -120
-     },
-     "betus": {
-      "a": -110,
-      "point": -4.0,
-      "b": -110
-     },
-     "williamhill_us": {
-      "a": -110,
-      "point": -4.0,
-      "b": -109
-     },
-     "fanduel": {
-      "a": -110,
-      "point": -4.5,
-      "b": -110
-     },
-     "betonlineag": {
-      "a": -110,
-      "point": -4.0,
-      "b": -110
-     },
-     "betrivers": {
-      "a": -104,
-      "point": -4.5,
-      "b": -120
-     },
-     "fanatics": {
-      "a": -125,
-      "point": -3.5,
-      "b": 105
-     },
-     "betmgm": {
-      "a": -102,
-      "point": -4.5,
-      "b": -118
-     },
-     "circasports": {
-      "a": -110,
-      "point": -4.0,
-      "b": -110
-     },
-     "betanysports": {
-      "a": -115,
-      "point": -4.0,
-      "b": -105
-     },
-     "pinnacle": {
-      "a": -105,
-      "point": -4.0,
-      "b": -107
-     },
-     "bovada": {
-      "a": -108,
-      "point": -4.0,
-      "b": -112
-     }
-    },
-    "1H_total": {
-     "draftkings": {
-      "a": -114,
-      "point": 20.5,
-      "b": -106
-     },
-     "betus": {
-      "a": -125,
-      "point": 20.5,
-      "b": 105
-     },
-     "williamhill_us": {
-      "a": -114,
-      "point": 20.5,
-      "b": -106
-     },
-     "fanduel": {
-      "a": -115,
-      "point": 20.5,
-      "b": -105
-     },
-     "betonlineag": {
-      "a": -125,
-      "point": 20.5,
-      "b": 105
-     },
-     "betrivers": {
-      "a": -107,
-      "point": 20.5,
-      "b": -115
-     },
-     "fanatics": {
-      "a": -120,
-      "point": 20.5,
-      "b": -110
-     },
-     "betmgm": {
-      "a": -1100,
-      "point": 11.5,
-      "b": 625
-     },
-     "circasports": {
-      "a": -115,
-      "point": 20.5,
-      "b": -105
-     },
-     "betanysports": {
-      "a": -115,
-      "point": 20.5,
-      "b": -105
-     },
-     "pinnacle": {
-      "a": -117,
-      "point": 20.5,
-      "b": 102
-     },
-     "bovada": {
-      "a": -110,
-      "point": 21.0,
-      "b": -110
-     }
-    }
-   },
-   "note": "a = home side (or Over) price, b = away side (or Under) price; points are home/over",
-   "book_value": [
-    {
-     "period": "1H",
-     "market": "total",
-     "side": "over",
-     "book": "betmgm",
-     "type": "points",
-     "text": "OVER 11.5 at BetMGM (9-pt gap)"
-    }
-   ],
-   "pinnacle_fair_home_cents": 73.6,
-   "kalshi": []
-  },
   {
    "league": "NFL",
    "game": "Arizona Cardinals @ New Orleans Saints",
@@ -556,145 +10,145 @@
    "markets": {
     "ml": {
      "draftkings": {
-      "b": 224,
-      "a": -272
+      "b": 264,
+      "a": -327
      },
      "betus": {
-      "b": 230,
-      "a": -275
+      "b": 245,
+      "a": -295
      },
      "williamhill_us": {
-      "b": 220,
-      "a": -275
+      "b": 240,
+      "a": -295
      },
      "fanduel": {
+      "b": 260,
+      "a": -320
+     },
+     "betclic_fr": {
+      "b": 230,
+      "a": -357
+     },
+     "gtbets": {
+      "b": 255,
+      "a": -315
+     },
+     "betonlineag": {
+      "b": 241,
+      "a": -295
+     },
+     "lowvig": {
+      "b": 241,
+      "a": -295
+     },
+     "pmu_fr": {
+      "b": 205,
+      "a": -375
+     },
+     "betrivers": {
+      "b": 225,
+      "a": -286
+     },
+     "unibet_se": {
+      "b": 225,
+      "a": -286
+     },
+     "unibet_nl": {
+      "b": 225,
+      "a": -286
+     },
+     "leovegas_se": {
+      "b": 225,
+      "a": -286
+     },
+     "sport888": {
+      "b": 250,
+      "a": -333
+     },
+     "mybookieag": {
+      "b": 255,
+      "a": -330
+     },
+     "codere_it": {
+      "b": 245,
+      "a": -333
+     },
+     "betsson": {
+      "b": 245,
+      "a": -323
+     },
+     "nordicbet": {
+      "b": 245,
+      "a": -323
+     },
+     "williamhill": {
+      "b": 250,
+      "a": -333
+     },
+     "fanatics": {
+      "b": 250,
+      "a": -320
+     },
+     "betmgm": {
       "b": 250,
       "a": -300
      },
-     "betclic_fr": {
-      "b": 210,
-      "a": -312
-     },
-     "gtbets": {
-      "b": 225,
-      "a": -275
-     },
-     "betonlineag": {
-      "b": 226,
-      "a": -275
-     },
-     "lowvig": {
-      "b": 226,
-      "a": -275
-     },
-     "pmu_fr": {
-      "b": 188,
-      "a": -315
-     },
-     "betrivers": {
-      "b": 205,
-      "a": -265
-     },
-     "unibet_se": {
-      "b": 205,
-      "a": -265
-     },
-     "unibet_nl": {
-      "b": 205,
-      "a": -265
-     },
-     "leovegas_se": {
-      "b": 205,
-      "a": -265
-     },
-     "sport888": {
-      "b": 230,
-      "a": -300
-     },
-     "mybookieag": {
-      "b": 224,
-      "a": -290
-     },
-     "codere_it": {
-      "b": 220,
-      "a": -294
-     },
-     "betsson": {
-      "b": 226,
-      "a": -294
-     },
-     "nordicbet": {
-      "b": 226,
-      "a": -294
-     },
-     "williamhill": {
-      "b": 230,
-      "a": -300
-     },
-     "fanatics": {
-      "b": 220,
-      "a": -275
-     },
-     "betmgm": {
-      "b": 230,
-      "a": -275
-     },
      "marathonbet": {
-      "b": 205,
-      "a": -263
+      "b": 225,
+      "a": -286
      },
      "circasports": {
-      "b": 230,
-      "a": -270
+      "b": 260,
+      "a": -310
      },
      "pinnacle": {
-      "b": 225,
-      "a": -265
+      "b": 246,
+      "a": -294
      },
      "coolbet": {
-      "b": 230,
-      "a": -278
+      "b": 250,
+      "a": -303
      },
      "bovada": {
-      "b": 220,
-      "a": -270
+      "b": 245,
+      "a": -295
      },
      "betfair_ex_eu": {
-      "b": 255,
-      "a": -256
+      "b": 270,
+      "a": -278
      },
      "betanysports": {
-      "b": 230,
-      "a": -280
+      "b": 255,
+      "a": -325
      },
      "tipico_de": {
-      "b": 230,
-      "a": -312
+      "b": 260,
+      "a": -357
      },
      "everygame": {
-      "b": 230,
-      "a": -270
+      "b": 250,
+      "a": -300
      }
     },
     "FG_spread": {
      "draftkings": {
-      "b": -112,
-      "a": -107,
-      "point": -6.5
+      "b": -111,
+      "a": -108,
+      "point": -7.0
      },
      "betus": {
       "b": -110,
       "a": -110,
-      "point": -6.5
+      "point": -7.0
      },
      "williamhill_us": {
-      "b": -114,
+      "b": -112,
       "a": -107,
-      "point": -6.5
+      "point": -7.0
      },
      "fanduel": {
-      "b": -110,
-      "a": -110,
+      "b": -105,
+      "a": -115,
       "point": -6.5
      },
      "onexbet": {
@@ -705,112 +159,112 @@
      "gtbets": {
       "b": -109,
       "a": -109,
-      "point": -6.5
+      "point": -7.0
      },
      "betonlineag": {
       "b": -110,
       "a": -110,
-      "point": -6.5
+      "point": -7.0
      },
      "lowvig": {
-      "b": -105,
-      "a": -105,
-      "point": -6.5
+      "b": -108,
+      "a": -102,
+      "point": -7.0
      },
      "pmu_fr": {
-      "b": -165,
-      "a": -132,
+      "b": -148,
+      "a": -148,
       "point": -6.5
      },
      "betrivers": {
-      "b": -114,
-      "a": -108,
-      "point": -6.0
+      "b": -112,
+      "a": -112,
+      "point": -6.5
      },
      "unibet_se": {
-      "b": -122,
-      "a": -103,
+      "b": -112,
+      "a": -112,
       "point": -6.5
      },
      "unibet_nl": {
-      "b": -122,
-      "a": -103,
+      "b": -112,
+      "a": -112,
       "point": -6.5
      },
      "leovegas_se": {
-      "b": -122,
-      "a": -103,
+      "b": -112,
+      "a": -112,
       "point": -6.5
      },
      "sport888": {
-      "b": -110,
-      "a": -110,
-      "point": -6.5
+      "b": -138,
+      "a": 110,
+      "point": -7.5
      },
      "mybookieag": {
       "b": -110,
       "a": -110,
-      "point": -6.5
+      "point": -7.0
      },
      "betsson": {
-      "b": -116,
-      "a": -106,
+      "b": -104,
+      "a": -119,
       "point": -6.5
      },
      "nordicbet": {
-      "b": -116,
-      "a": -106,
+      "b": -104,
+      "a": -119,
       "point": -6.5
      },
      "fanatics": {
       "b": -110,
       "a": -110,
-      "point": -6.5
+      "point": -7.0
      },
      "betmgm": {
-      "b": -110,
-      "a": -108,
-      "point": -6.5
+      "b": -115,
+      "a": -105,
+      "point": -7.0
      },
      "marathonbet": {
-      "b": -110,
-      "a": -119,
-      "point": -5.5
+      "b": -111,
+      "a": -111,
+      "point": -6.5
      },
      "circasports": {
       "b": -110,
       "a": -110,
-      "point": -6.5
+      "point": -7.0
      },
      "pinnacle": {
-      "b": -107,
-      "a": -105,
+      "b": 108,
+      "a": -121,
       "point": -6.5
      },
      "coolbet": {
-      "b": -108,
-      "a": -110,
-      "point": -6.0
+      "b": -103,
+      "a": -114,
+      "point": -6.5
      },
      "bovada": {
-      "b": -112,
-      "a": -108,
-      "point": -6.5
+      "b": -108,
+      "a": -112,
+      "point": -7.0
      },
      "betanysports": {
       "b": -110,
       "a": -110,
-      "point": -6.5
+      "point": -7.0
      },
      "tipico_de": {
-      "b": -111,
-      "a": -115,
+      "b": 100,
+      "a": -130,
       "point": -6.5
      },
      "everygame": {
       "b": -110,
       "a": -110,
-      "point": -6.5
+      "point": -7.0
      }
     },
     "FG_total": {
@@ -915,9 +369,9 @@
       "b": 102
      },
      "coolbet": {
-      "a": -109,
+      "a": -108,
       "point": 45.0,
-      "b": -109
+      "b": -110
      },
      "bovada": {
       "a": -110,
@@ -930,20 +384,20 @@
       "b": -110
      },
      "tipico_de": {
-      "a": -108,
+      "a": -111,
       "point": 45.5,
-      "b": -120
+      "b": -115
      },
      "everygame": {
       "a": -110,
-      "point": 44.5,
+      "point": 45.0,
       "b": -110
      }
     }
    },
    "note": "a = home side (or Over) price, b = away side (or Under) price; points are home/over",
    "book_value": [],
-   "pinnacle_fair_home_cents": 70.2,
+   "pinnacle_fair_home_cents": 72.1,
    "kalshi": []
   },
   {
@@ -955,39 +409,39 @@
    "markets": {
     "ml": {
      "draftkings": {
-      "a": 144,
-      "b": -171
+      "a": 149,
+      "b": -177
      },
      "williamhill_us": {
-      "a": 143,
-      "b": -170
+      "a": 148,
+      "b": -176
      },
      "fanduel": {
-      "a": 138,
-      "b": -164
+      "a": 148,
+      "b": -174
      },
      "betclic_fr": {
-      "a": 135,
-      "b": -182
+      "a": 140,
+      "b": -192
      },
      "betus": {
-      "a": 146,
-      "b": -170
+      "a": 159,
+      "b": -185
      },
      "gtbets": {
-      "a": 145,
-      "b": -170
+      "a": 150,
+      "b": -180
      },
      "betonlineag": {
-      "a": 151,
-      "b": -172
+      "a": 161,
+      "b": -185
      },
      "lowvig": {
-      "a": 151,
-      "b": -172
+      "a": 161,
+      "b": -185
      },
      "leovegas_se": {
-      "a": 132,
+      "a": 133,
       "b": -165
      },
      "pmu_fr": {
@@ -995,47 +449,47 @@
       "b": -195
      },
      "betrivers": {
-      "a": 132,
+      "a": 133,
       "b": -165
      },
      "unibet_se": {
-      "a": 132,
+      "a": 133,
       "b": -165
      },
      "unibet_nl": {
-      "a": 132,
+      "a": 133,
       "b": -165
      },
      "nordicbet": {
-      "a": 143,
-      "b": -179
+      "a": 145,
+      "b": -182
      },
      "betsson": {
-      "a": 143,
-      "b": -179
+      "a": 145,
+      "b": -182
      },
      "sport888": {
       "a": 150,
       "b": -188
      },
      "mybookieag": {
-      "a": 142,
-      "b": -175
+      "a": 147,
+      "b": -181
      },
      "codere_it": {
-      "a": 139,
-      "b": -179
+      "a": 144,
+      "b": -185
      },
      "fanatics": {
-      "a": 145,
-      "b": -175
+      "a": 150,
+      "b": -180
      },
      "betmgm": {
-      "a": 145,
-      "b": -175
+      "a": 150,
+      "b": -185
      },
      "marathonbet": {
-      "a": 132,
+      "a": 133,
       "b": -164
      },
      "williamhill": {
@@ -1043,117 +497,117 @@
       "b": -188
      },
      "pinnacle": {
-      "a": 153,
-      "b": -174
+      "a": 160,
+      "b": -183
      },
      "circasports": {
       "a": 150,
       "b": -170
      },
      "betanysports": {
-      "a": 150,
-      "b": -170
+      "a": 160,
+      "b": -185
      },
      "coolbet": {
-      "a": 145,
-      "b": -172
+      "a": 148,
+      "b": -175
      },
      "bovada": {
-      "a": 153,
-      "b": -178
+      "a": 160,
+      "b": -185
      },
      "matchbook": {
-      "a": 156,
-      "b": -159
+      "a": 162,
+      "b": -167
      },
      "betfair_ex_eu": {
-      "a": 156,
-      "b": -159
+      "a": 162,
+      "b": -167
      },
      "tipico_de": {
-      "a": 140,
-      "b": -182
+      "a": 150,
+      "b": -192
      },
      "everygame": {
-      "a": 150,
-      "b": -170
+      "a": 155,
+      "b": -175
      }
     },
     "FG_spread": {
      "draftkings": {
-      "a": -118,
+      "a": -113,
       "point": 3.5,
-      "b": -101
+      "b": -106
      },
      "williamhill_us": {
-      "a": -105,
-      "point": 3.0,
-      "b": -114
+      "a": -120,
+      "point": 3.5,
+      "b": 100
      },
      "fanduel": {
-      "a": -105,
-      "point": 3.0,
-      "b": -115
+      "a": -115,
+      "point": 3.5,
+      "b": -105
      },
      "onexbet": {
-      "a": -126,
+      "a": -118,
+      "point": 3.5,
+      "b": -102
+     },
+     "betus": {
+      "a": -115,
+      "point": 3.5,
+      "b": -105
+     },
+     "gtbets": {
+      "a": -114,
+      "point": 3.5,
+      "b": -104
+     },
+     "betonlineag": {
+      "a": -115,
+      "point": 3.5,
+      "b": -105
+     },
+     "lowvig": {
+      "a": -117,
       "point": 3.5,
       "b": 106
      },
-     "betus": {
-      "a": 100,
-      "point": 3.0,
-      "b": -120
-     },
-     "gtbets": {
-      "a": 101,
-      "point": 3.0,
-      "b": -119
-     },
-     "betonlineag": {
-      "a": 100,
-      "point": 3.0,
-      "b": -120
-     },
-     "lowvig": {
-      "a": 105,
-      "point": 3.0,
-      "b": -116
-     },
      "leovegas_se": {
-      "a": 106,
-      "point": 2.5,
-      "b": -130
+      "a": -132,
+      "point": 3.5,
+      "b": 107
      },
      "pmu_fr": {
-      "a": -122,
-      "point": 2.5,
-      "b": -180
+      "a": -182,
+      "point": 3.5,
+      "b": -121
      },
      "betrivers": {
-      "a": -112,
+      "a": -115,
       "point": 3.0,
-      "b": -110
+      "b": -114
      },
      "unibet_se": {
-      "a": 106,
-      "point": 2.5,
-      "b": -130
+      "a": -132,
+      "point": 3.5,
+      "b": 107
      },
      "unibet_nl": {
-      "a": 106,
-      "point": 2.5,
-      "b": -130
+      "a": -132,
+      "point": 3.5,
+      "b": 107
      },
      "nordicbet": {
-      "a": -128,
+      "a": -120,
       "point": 3.5,
-      "b": 103
+      "b": -102
      },
      "betsson": {
-      "a": -128,
+      "a": -120,
       "point": 3.5,
-      "b": 103
+      "b": -102
      },
      "sport888": {
       "a": -125,
@@ -1166,24 +620,24 @@
       "b": -120
      },
      "fanatics": {
-      "a": -120,
+      "a": -115,
       "point": 3.5,
-      "b": 100
+      "b": -105
      },
      "betmgm": {
-      "a": -102,
-      "point": 3.0,
-      "b": -118
+      "a": -112,
+      "point": 3.5,
+      "b": -105
      },
      "marathonbet": {
-      "a": -135,
-      "point": 3.5,
-      "b": 102
+      "a": 102,
+      "point": 2.5,
+      "b": -133
      },
      "pinnacle": {
-      "a": 103,
-      "point": 3.0,
-      "b": -116
+      "a": -114,
+      "point": 3.5,
+      "b": 101
      },
      "circasports": {
       "a": 100,
@@ -1191,41 +645,41 @@
       "b": -120
      },
      "betanysports": {
-      "a": 100,
-      "point": 3.0,
-      "b": -120
+      "a": -110,
+      "point": 3.5,
+      "b": -110
      },
      "coolbet": {
-      "a": -103,
-      "point": 3.0,
-      "b": -114
-     },
-     "bovada": {
       "a": 100,
       "point": 3.0,
-      "b": -120
+      "b": -118
+     },
+     "bovada": {
+      "a": -117,
+      "point": 3.5,
+      "b": -103
      },
      "matchbook": {
-      "a": 106,
-      "point": 3.0,
-      "b": -109
+      "a": -111,
+      "point": 3.5,
+      "b": 106
      },
      "tipico_de": {
       "a": -120,
       "point": 3.5,
-      "b": -105
+      "b": -108
      },
      "everygame": {
-      "a": 100,
-      "point": 3.0,
-      "b": -120
+      "a": -115,
+      "point": 3.5,
+      "b": -105
      }
     },
     "FG_total": {
      "draftkings": {
-      "a": -105,
-      "point": 41.5,
-      "b": -115
+      "a": -116,
+      "point": 40.5,
+      "b": -103
      },
      "williamhill_us": {
       "a": -109,
@@ -1263,19 +717,19 @@
       "b": -107
      },
      "pmu_fr": {
-      "a": -125,
-      "point": 42.5,
-      "b": -177
+      "a": -139,
+      "point": 41.5,
+      "b": -155
      },
      "betrivers": {
-      "a": -109,
+      "a": -107,
       "point": 41.5,
-      "b": -121
+      "b": -115
      },
      "unibet_nl": {
-      "a": 104,
-      "point": 42.5,
-      "b": -127
+      "a": -107,
+      "point": 41.5,
+      "b": -115
      },
      "nordicbet": {
       "a": -105,
@@ -1303,14 +757,14 @@
       "b": -110
      },
      "betmgm": {
-      "a": -105,
-      "point": 41.5,
-      "b": -112
+      "a": -110,
+      "point": 41.0,
+      "b": -108
      },
      "marathonbet": {
-      "a": -109,
+      "a": -106,
       "point": 41.5,
-      "b": -120
+      "b": -115
      },
      "pinnacle": {
       "a": -106,
@@ -1356,7 +810,7 @@
    },
    "note": "a = home side (or Over) price, b = away side (or Under) price; points are home/over",
    "book_value": [],
-   "pinnacle_fair_home_cents": 38.4,
+   "pinnacle_fair_home_cents": 37.3,
    "kalshi": []
   },
   {
@@ -1368,8 +822,8 @@
    "markets": {
     "ml": {
      "draftkings": {
-      "a": -160,
-      "b": 135
+      "a": -158,
+      "b": 133
      },
      "betus": {
       "a": -160,
@@ -1424,12 +878,12 @@
       "b": 138
      },
      "mybookieag": {
-      "a": -166,
-      "b": 135
+      "a": -164,
+      "b": 133
      },
      "codere_it": {
-      "a": -169,
-      "b": 132
+      "a": -167,
+      "b": 130
      },
      "fanatics": {
       "a": -165,
@@ -1464,8 +918,8 @@
       "b": 146
      },
      "pinnacle": {
-      "a": -162,
-      "b": 143
+      "a": -161,
+      "b": 142
      },
      "coolbet": {
       "a": -159,
@@ -1484,24 +938,24 @@
       "b": 140
      },
      "tipico_de": {
-      "a": -167,
-      "b": 130
+      "a": -161,
+      "b": 125
      },
      "everygame": {
-      "a": -165,
-      "b": 145
+      "a": -160,
+      "b": 140
      }
     },
     "FG_spread": {
      "draftkings": {
-      "a": -112,
-      "point": -3.0,
-      "b": -107
-     },
-     "betus": {
       "a": -110,
       "point": -3.0,
-      "b": -110
+      "b": -109
+     },
+     "betus": {
+      "a": -105,
+      "point": -3.0,
+      "b": -115
      },
      "williamhill_us": {
       "a": -112,
@@ -1514,9 +968,9 @@
       "b": -112
      },
      "onexbet": {
-      "a": 102,
+      "a": 104,
       "point": -3.5,
-      "b": -122
+      "b": -124
      },
      "gtbets": {
       "a": -109,
@@ -1524,9 +978,9 @@
       "b": -109
      },
      "lowvig": {
-      "a": -106,
+      "a": -104,
       "point": -3.0,
-      "b": -104
+      "b": -106
      },
      "betonlineag": {
       "a": -106,
@@ -1534,9 +988,9 @@
       "b": -114
      },
      "betrivers": {
-      "a": -110,
+      "a": -112,
       "point": -3.0,
-      "b": -120
+      "b": -118
      },
      "pmu_fr": {
       "a": -175,
@@ -1544,17 +998,17 @@
       "b": -127
      },
      "unibet_se": {
-      "a": -125,
+      "a": -127,
       "point": -2.5,
       "b": 102
      },
      "unibet_nl": {
-      "a": -125,
+      "a": -127,
       "point": -2.5,
       "b": 102
      },
      "leovegas_se": {
-      "a": -125,
+      "a": -127,
       "point": -2.5,
       "b": 102
      },
@@ -1589,7 +1043,7 @@
       "b": -112
      },
      "marathonbet": {
-      "a": -125,
+      "a": -127,
       "point": -2.5,
       "b": 102
      },
@@ -1599,14 +1053,14 @@
       "b": -110
      },
      "matchbook": {
-      "a": -102,
+      "a": -101,
       "point": -3.0,
-      "b": -103
+      "b": -102
      },
      "pinnacle": {
-      "a": -107,
+      "a": -106,
       "point": -3.0,
-      "b": -105
+      "b": -106
      },
      "coolbet": {
       "a": -108,
@@ -1614,9 +1068,9 @@
       "b": -110
      },
      "bovada": {
-      "a": -112,
+      "a": -110,
       "point": -3.0,
-      "b": -108
+      "b": -110
      },
      "betanysports": {
       "a": -110,
@@ -1636,9 +1090,9 @@
     },
     "FG_total": {
      "draftkings": {
-      "a": -107,
+      "a": -111,
       "point": 41.5,
-      "b": -112
+      "b": -108
      },
      "betus": {
       "a": -110,
@@ -1656,9 +1110,9 @@
       "b": -115
      },
      "onexbet": {
-      "a": -115,
-      "point": 40.5,
-      "b": -108
+      "a": -106,
+      "point": 41.5,
+      "b": -114
      },
      "gtbets": {
       "a": -109,
@@ -1676,19 +1130,19 @@
       "b": -110
      },
      "betrivers": {
-      "a": -115,
+      "a": -122,
       "point": 40.5,
       "b": -108
      },
      "pmu_fr": {
-      "a": -152,
-      "point": 40.5,
-      "b": -141
+      "a": -136,
+      "point": 41.5,
+      "b": -159
      },
      "unibet_nl": {
-      "a": -115,
-      "point": 40.5,
-      "b": -108
+      "a": -104,
+      "point": 41.5,
+      "b": -120
      },
      "sport888": {
       "a": -110,
@@ -1721,7 +1175,7 @@
       "b": -110
      },
      "marathonbet": {
-      "a": -115,
+      "a": -122,
       "point": 40.5,
       "b": -108
      },
@@ -1731,14 +1185,14 @@
       "b": -110
      },
      "matchbook": {
-      "a": -105,
+      "a": -108,
       "point": 41.5,
-      "b": -102
+      "b": 100
      },
      "pinnacle": {
-      "a": -105,
+      "a": -114,
       "point": 41.5,
-      "b": -109
+      "b": -101
      },
      "coolbet": {
       "a": -108,
@@ -1747,7 +1201,7 @@
      },
      "bovada": {
       "a": -108,
-      "point": 41.5,
+      "point": 42.0,
       "b": -112
      },
      "betanysports": {
@@ -1769,7 +1223,7 @@
    },
    "note": "a = home side (or Over) price, b = away side (or Under) price; points are home/over",
    "book_value": [],
-   "pinnacle_fair_home_cents": 60.0,
+   "pinnacle_fair_home_cents": 59.9,
    "kalshi": []
   },
   {
@@ -1845,12 +1299,12 @@
       "a": 125
      },
      "betsson": {
-      "b": -156,
-      "a": 125
+      "b": -154,
+      "a": 124
      },
      "nordicbet": {
-      "b": -156,
-      "a": 125
+      "b": -154,
+      "a": 124
      },
      "fanatics": {
       "b": -155,
@@ -1869,8 +1323,8 @@
       "a": 130
      },
      "pinnacle": {
-      "b": -152,
-      "a": 135
+      "b": -155,
+      "a": 137
      },
      "circasports": {
       "b": -150,
@@ -1885,8 +1339,8 @@
       "a": 130
      },
      "bovada": {
-      "b": -155,
-      "a": 132
+      "b": -160,
+      "a": 135
      },
      "matchbook": {
       "b": -143,
@@ -1932,8 +1386,8 @@
       "point": 2.5
      },
      "betonlineag": {
-      "b": -105,
-      "a": -115,
+      "b": -103,
+      "a": -117,
       "point": 3.0
      },
      "lowvig": {
@@ -1982,13 +1436,13 @@
       "point": 3.0
      },
      "betsson": {
-      "b": -123,
-      "a": 100,
+      "b": -120,
+      "a": -102,
       "point": 2.5
      },
      "nordicbet": {
-      "b": -123,
-      "a": 100,
+      "b": -120,
+      "a": -102,
       "point": 2.5
      },
      "fanatics": {
@@ -1998,7 +1452,7 @@
      },
      "betmgm": {
       "b": -118,
-      "a": 100,
+      "a": -102,
       "point": 2.5
      },
      "marathonbet": {
@@ -2007,8 +1461,8 @@
       "point": 3.5
      },
      "pinnacle": {
-      "b": 104,
-      "a": -116,
+      "b": 102,
+      "a": -115,
       "point": 3.0
      },
      "circasports": {
@@ -2022,8 +1476,8 @@
       "point": 3.0
      },
      "coolbet": {
-      "b": -101,
-      "a": -116,
+      "b": 100,
+      "a": -118,
       "point": 3.0
      },
      "bovada": {
@@ -2032,8 +1486,8 @@
       "point": 3.0
      },
      "matchbook": {
-      "b": 106,
-      "a": -115,
+      "b": 104,
+      "a": -110,
       "point": 3.0
      },
      "tipico_de": {
@@ -2042,8 +1496,8 @@
       "point": 2.5
      },
      "everygame": {
-      "b": -110,
-      "a": -110,
+      "b": -105,
+      "a": -115,
       "point": 3.0
      }
     },
@@ -2114,14 +1568,14 @@
       "b": -110
      },
      "betsson": {
-      "a": -118,
+      "a": -116,
       "point": 42.5,
-      "b": -105
+      "b": -106
      },
      "nordicbet": {
-      "a": -118,
+      "a": -116,
       "point": 42.5,
-      "b": -105
+      "b": -106
      },
      "fanatics": {
       "a": -110,
@@ -2129,7 +1583,7 @@
       "b": -110
      },
      "betmgm": {
-      "a": -108,
+      "a": -105,
       "point": 43.0,
       "b": -112
      },
@@ -2164,7 +1618,7 @@
       "b": -112
      },
      "matchbook": {
-      "a": -110,
+      "a": -109,
       "point": 42.5,
       "b": 102
      },
@@ -2182,36 +1636,8 @@
    },
    "note": "a = home side (or Over) price, b = away side (or Under) price; points are home/over",
    "book_value": [],
-   "pinnacle_fair_home_cents": 41.4,
-   "kalshi": [
-    {
-     "ticker": "KXNFLSPREAD-26DEC27CARPIT-PIT3",
-     "contract": "Pittsburgh wins by over 2.5 points",
-     "fair_yes": 0.393,
-     "yes_ask": 0.36,
-     "no_ask": 0.65,
-     "yes_ask_size": 2.0,
-     "no_ask_size": 3009.0,
-     "edge_yes_c": 1.3,
-     "fee_yes": 0.02,
-     "edge_no_c": -6.3,
-     "fee_no": 0.02,
-     "best_side": "YES",
-     "best_edge_c": 1.3,
-     "best_ask": 0.36,
-     "best_fee": 0.02,
-     "best_size": 2.0,
-     "best_fair": 0.393,
-     "kind": "spread",
-     "period": "FG",
-     "strike": 2.5,
-     "team_side": "home",
-     "pts_from_pinnacle": 5.5,
-     "direction": "home",
-     "confirmed_by": [],
-     "grade": "LOG"
-    }
-   ]
+   "pinnacle_fair_home_cents": 41.0,
+   "kalshi": []
   },
   {
    "league": "NFL",
@@ -2330,12 +1756,12 @@
       "a": 190
      },
      "matchbook": {
-      "b": -204,
-      "a": 200
+      "b": -200,
+      "a": 196
      },
      "betfair_ex_eu": {
-      "b": -204,
-      "a": 200
+      "b": -200,
+      "a": 198
      },
      "tipico_de": {
       "b": -238,
@@ -2373,8 +1799,8 @@
       "point": 4.5
      },
      "betus": {
-      "b": -110,
-      "a": -110,
+      "b": -115,
+      "a": -105,
       "point": 4.0
      },
      "gtbets": {
@@ -2383,13 +1809,13 @@
       "point": 4.0
      },
      "betonlineag": {
-      "b": -112,
-      "a": -108,
+      "b": -113,
+      "a": -107,
       "point": 4.0
      },
      "lowvig": {
-      "b": -107,
-      "a": -103,
+      "b": -108,
+      "a": -102,
       "point": 4.0
      },
      "unibet_nl": {
@@ -2473,8 +1899,8 @@
       "point": 4.0
      },
      "matchbook": {
-      "b": -102,
-      "a": 100,
+      "b": 100,
+      "a": -102,
       "point": 4.0
      },
      "tipico_de": {
@@ -2635,20 +2061,20 @@
    "markets": {
     "ml": {
      "draftkings": {
-      "b": 117,
-      "a": -138
+      "b": 118,
+      "a": -139
      },
      "coolbet": {
-      "b": 125,
-      "a": -147
+      "b": 120,
+      "a": -141
      },
      "williamhill_us": {
       "b": 120,
       "a": -141
      },
      "nordicbet": {
-      "b": 120,
-      "a": -149
+      "b": 118,
+      "a": -147
      },
      "fanduel": {
       "b": 124,
@@ -2659,40 +2085,40 @@
       "a": -154
      },
      "betus": {
-      "b": 120,
-      "a": -140
+      "b": 115,
+      "a": -135
      },
      "gtbets": {
       "b": 120,
       "a": -140
      },
      "lowvig": {
-      "b": 120,
-      "a": -140
+      "b": 117,
+      "a": -137
      },
      "betonlineag": {
-      "b": 120,
-      "a": -140
+      "b": 117,
+      "a": -137
      },
      "unibet_nl": {
-      "b": 116,
-      "a": -143
+      "b": 114,
+      "a": -139
      },
      "leovegas_se": {
-      "b": 116,
-      "a": -143
+      "b": 114,
+      "a": -139
      },
      "pmu_fr": {
-      "b": 105,
-      "a": -165
+      "b": 102,
+      "a": -162
      },
      "betrivers": {
-      "b": 116,
-      "a": -143
+      "b": 114,
+      "a": -139
      },
      "unibet_se": {
-      "b": 116,
-      "a": -143
+      "b": 114,
+      "a": -139
      },
      "sport888": {
       "b": 115,
@@ -2707,8 +2133,8 @@
       "a": -147
      },
      "betsson": {
-      "b": 120,
-      "a": -149
+      "b": 118,
+      "a": -147
      },
      "matchbook": {
       "b": 126,
@@ -2719,12 +2145,12 @@
       "a": -140
      },
      "betmgm": {
-      "b": 120,
-      "a": -145
+      "b": 115,
+      "a": -140
      },
      "marathonbet": {
-      "b": 116,
-      "a": -143
+      "b": 114,
+      "a": -139
      },
      "williamhill": {
       "b": 115,
@@ -2735,8 +2161,8 @@
       "a": -140
      },
      "betanysports": {
-      "b": 120,
-      "a": -140
+      "b": 115,
+      "a": -135
      },
      "betfair_ex_eu": {
       "b": 126,
@@ -2766,8 +2192,8 @@
       "point": -2.5
      },
      "coolbet": {
-      "b": -102,
-      "a": -115,
+      "b": -104,
+      "a": -112,
       "point": -2.5
      },
      "williamhill_us": {
@@ -2776,8 +2202,8 @@
       "point": -2.5
      },
      "nordicbet": {
-      "b": -105,
-      "a": -118,
+      "b": -106,
+      "a": -116,
       "point": -2.5
      },
      "fanduel": {
@@ -2796,44 +2222,44 @@
       "point": -2.0
      },
      "gtbets": {
-      "b": -104,
-      "a": -114,
+      "b": -109,
+      "a": -109,
       "point": -2.5
      },
      "lowvig": {
-      "b": 101,
-      "a": -112,
+      "b": -103,
+      "a": -107,
       "point": -2.5
      },
      "betonlineag": {
-      "b": -104,
-      "a": -116,
+      "b": -110,
+      "a": -110,
       "point": -2.5
      },
      "unibet_nl": {
-      "b": -112,
-      "a": -110,
-      "point": -2.5
+      "b": 100,
+      "a": -124,
+      "point": -1.5
      },
      "leovegas_se": {
-      "b": -112,
-      "a": -110,
-      "point": -2.5
+      "b": 100,
+      "a": -124,
+      "point": -1.5
      },
      "pmu_fr": {
-      "b": -148,
-      "a": -148,
-      "point": -2.5
+      "b": -130,
+      "a": -167,
+      "point": -1.5
      },
      "betrivers": {
-      "b": -112,
-      "a": -110,
+      "b": -118,
+      "a": -112,
       "point": -2.5
      },
      "unibet_se": {
-      "b": -112,
-      "a": -110,
-      "point": -2.5
+      "b": 100,
+      "a": -124,
+      "point": -1.5
      },
      "sport888": {
       "b": 100,
@@ -2846,28 +2272,28 @@
       "point": -2.5
      },
      "betsson": {
-      "b": -105,
-      "a": -118,
+      "b": -106,
+      "a": -116,
       "point": -2.5
      },
      "matchbook": {
       "b": 100,
-      "a": -102,
+      "a": -103,
       "point": -2.5
      },
      "fanatics": {
-      "b": -105,
-      "a": -115,
+      "b": -110,
+      "a": -110,
       "point": -2.5
      },
      "betmgm": {
       "b": -108,
-      "a": -112,
+      "a": -110,
       "point": -2.5
      },
      "marathonbet": {
-      "b": -111,
-      "a": -110,
+      "b": -118,
+      "a": -111,
       "point": -2.5
      },
      "circasports": {
@@ -2876,9 +2302,9 @@
       "point": -2.5
      },
      "betanysports": {
-      "b": -120,
-      "a": 100,
-      "point": -3.0
+      "b": -110,
+      "a": -110,
+      "point": -2.5
      },
      "tipico_de": {
       "b": -108,
@@ -2908,9 +2334,9 @@
       "b": -105
      },
      "coolbet": {
-      "a": -110,
+      "a": -108,
       "point": 41.0,
-      "b": -108
+      "b": -110
      },
      "williamhill_us": {
       "a": -112,
@@ -2918,9 +2344,9 @@
       "b": -109
      },
      "nordicbet": {
-      "a": -106,
-      "point": 41.5,
-      "b": -116
+      "a": -118,
+      "point": 40.5,
+      "b": -105
      },
      "fanduel": {
       "a": -115,
@@ -2953,19 +2379,19 @@
       "b": -110
      },
      "unibet_nl": {
-      "a": -108,
+      "a": -107,
       "point": 41.5,
-      "b": -114
+      "b": -115
      },
      "pmu_fr": {
       "a": -141,
       "point": 41.5,
-      "b": -152
+      "b": -155
      },
      "betrivers": {
-      "a": -108,
+      "a": -107,
       "point": 41.5,
-      "b": -114
+      "b": -115
      },
      "sport888": {
       "a": -125,
@@ -2978,12 +2404,12 @@
       "b": -110
      },
      "betsson": {
-      "a": -106,
-      "point": 41.5,
-      "b": -116
+      "a": -118,
+      "point": 40.5,
+      "b": -105
      },
      "matchbook": {
-      "a": -108,
+      "a": -110,
       "point": 41.0,
       "b": -102
      },
@@ -2998,9 +2424,9 @@
       "b": -110
      },
      "marathonbet": {
-      "a": -108,
+      "a": -106,
       "point": 41.5,
-      "b": -114
+      "b": -115
      },
      "circasports": {
       "a": -110,
@@ -3048,8 +2474,8 @@
    "markets": {
     "ml": {
      "draftkings": {
-      "a": -156,
-      "b": 132
+      "a": -158,
+      "b": 134
      },
      "betus": {
       "a": -155,
@@ -3060,8 +2486,8 @@
       "b": 132
      },
      "fanduel": {
-      "a": -154,
-      "b": 130
+      "a": -152,
+      "b": 128
      },
      "betclic_fr": {
       "a": -172,
@@ -3120,8 +2546,8 @@
       "b": 130
      },
      "fanatics": {
-      "a": -155,
-      "b": 130
+      "a": -165,
+      "b": 135
      },
      "betmgm": {
       "a": -155,
@@ -3157,11 +2583,11 @@
      },
      "matchbook": {
       "a": -149,
-      "b": 144
+      "b": 146
      },
      "betfair_ex_eu": {
       "a": -149,
-      "b": 144
+      "b": 146
      },
      "tipico_de": {
       "a": -167,
@@ -3174,9 +2600,9 @@
     },
     "FG_spread": {
      "draftkings": {
-      "a": -105,
+      "a": -107,
       "point": -3.0,
-      "b": -114
+      "b": -112
      },
      "betus": {
       "a": -105,
@@ -3204,14 +2630,14 @@
       "b": -114
      },
      "lowvig": {
-      "a": -122,
-      "point": -2.5,
-      "b": 111
+      "a": -101,
+      "point": -3.0,
+      "b": -109
      },
      "betonlineag": {
-      "a": -103,
+      "a": -105,
       "point": -3.0,
-      "b": -117
+      "b": -115
      },
      "unibet_nl": {
       "a": -130,
@@ -3331,9 +2757,9 @@
       "b": -107
      },
      "fanduel": {
-      "a": -115,
+      "a": -110,
       "point": 51.5,
-      "b": -105
+      "b": -110
      },
      "onexbet": {
       "a": -111,
@@ -3356,19 +2782,19 @@
       "b": -105
      },
      "unibet_nl": {
-      "a": -107,
+      "a": -103,
       "point": 52.5,
-      "b": -117
+      "b": -121
      },
      "betrivers": {
-      "a": -107,
-      "point": 52.5,
-      "b": -117
+      "a": -118,
+      "point": 51.5,
+      "b": -113
      },
      "pmu_fr": {
-      "a": -139,
+      "a": -134,
       "point": 52.5,
-      "b": -155
+      "b": -165
      },
      "sport888": {
       "a": -110,
@@ -3381,34 +2807,34 @@
       "b": -110
      },
      "nordicbet": {
-      "a": -109,
-      "point": 52.5,
-      "b": -114
+      "a": -114,
+      "point": 51.5,
+      "b": -109
      },
      "betsson": {
-      "a": -109,
-      "point": 52.5,
-      "b": -114
+      "a": -114,
+      "point": 51.5,
+      "b": -109
      },
      "fanatics": {
-      "a": -115,
+      "a": -105,
       "point": 51.5,
-      "b": -105
+      "b": -115
      },
      "betmgm": {
-      "a": -108,
-      "point": 52.0,
-      "b": -110
-     },
-     "marathonbet": {
-      "a": -122,
+      "a": -110,
       "point": 51.5,
       "b": -108
      },
-     "pinnacle": {
-      "a": -110,
+     "marathonbet": {
+      "a": -118,
       "point": 51.5,
-      "b": -104
+      "b": -112
+     },
+     "pinnacle": {
+      "a": -103,
+      "point": 51.5,
+      "b": -112
      },
      "circasports": {
       "a": -110,
@@ -3422,18 +2848,18 @@
      },
      "coolbet": {
       "a": -110,
-      "point": 52.0,
+      "point": 51.5,
       "b": -108
      },
      "bovada": {
-      "a": -112,
-      "point": 51.5,
-      "b": -108
+      "a": -115,
+      "point": 51.0,
+      "b": -105
      },
      "matchbook": {
-      "a": -106,
+      "a": -101,
       "point": 51.5,
-      "b": 100
+      "b": -104
      },
      "tipico_de": {
       "a": -120,
@@ -3461,8 +2887,8 @@
    "markets": {
     "ml": {
      "draftkings": {
-      "a": 131,
-      "b": -155
+      "a": 128,
+      "b": -151
      },
      "betus": {
       "a": 134,
@@ -3489,8 +2915,8 @@
       "b": -155
      },
      "gtbets": {
-      "a": 135,
-      "b": -160
+      "a": 130,
+      "b": -150
      },
      "unibet_se": {
       "a": 136,
@@ -3565,7 +2991,7 @@
       "b": -145
      },
      "matchbook": {
-      "a": 142,
+      "a": 140,
       "b": -145
      },
      "tipico_de": {
@@ -3573,16 +2999,16 @@
       "b": -175
      },
      "bovada": {
-      "a": 135,
-      "b": -160
+      "a": 132,
+      "b": -155
      },
      "everygame": {
       "a": 130,
       "b": -150
      },
      "pinnacle": {
-      "a": 136,
-      "b": -154
+      "a": 133,
+      "b": -150
      }
     },
     "FG_spread": {
@@ -3592,9 +3018,9 @@
       "b": -116
      },
      "betus": {
-      "a": -120,
-      "point": 3.0,
-      "b": 100
+      "a": 100,
+      "point": 2.0,
+      "b": -120
      },
      "williamhill_us": {
       "a": -102,
@@ -3622,9 +3048,9 @@
       "b": -116
      },
      "gtbets": {
-      "a": 101,
+      "a": -104,
       "point": 2.5,
-      "b": -119
+      "b": -114
      },
      "unibet_se": {
       "a": -105,
@@ -3677,9 +3103,9 @@
       "b": -120
      },
      "betmgm": {
-      "a": -118,
-      "point": 3.0,
-      "b": -102
+      "a": 100,
+      "point": 2.5,
+      "b": -118
      },
      "marathonbet": {
       "a": -104,
@@ -3712,9 +3138,9 @@
       "b": 100
      },
      "bovada": {
-      "a": 100,
+      "a": -103,
       "point": 2.5,
-      "b": -120
+      "b": -117
      },
      "everygame": {
       "a": -105,
@@ -3722,9 +3148,9 @@
       "b": -115
      },
      "pinnacle": {
-      "a": -119,
+      "a": -123,
       "point": 3.0,
-      "b": 106
+      "b": 109
      }
     },
     "FG_total": {
@@ -3834,7 +3260,7 @@
       "b": -110
      },
      "matchbook": {
-      "a": -105,
+      "a": -106,
       "point": 47.0,
       "b": -106
      },
@@ -3854,34 +3280,43 @@
       "b": -110
      },
      "pinnacle": {
-      "a": -105,
+      "a": -106,
       "point": 47.0,
-      "b": -109
+      "b": -108
      }
     }
    },
    "note": "a = home side (or Over) price, b = away side (or Under) price; points are home/over",
-   "book_value": [],
-   "pinnacle_fair_home_cents": 41.1,
+   "book_value": [
+    {
+     "period": "FG",
+     "market": "spread",
+     "side": "away",
+     "book": "betus",
+     "type": "points",
+     "text": "San Francisco 49ers -2 at BetUS (1-pt gap)"
+    }
+   ],
+   "pinnacle_fair_home_cents": 41.7,
    "kalshi": [
     {
      "ticker": "KXNFLSPREAD-26DEC27SFKC-KC2",
      "contract": "Kansas City wins by over 1.5 points",
-     "fair_yes": 0.42,
+     "fair_yes": 0.427,
      "yes_ask": 0.38,
      "no_ask": 0.63,
      "yes_ask_size": 19334.45,
      "no_ask_size": 7776.07,
-     "edge_yes_c": 2.0,
+     "edge_yes_c": 2.7,
      "fee_yes": 0.02,
-     "edge_no_c": -7.0,
+     "edge_no_c": -7.7,
      "fee_no": 0.02,
      "best_side": "YES",
-     "best_edge_c": 2.0,
+     "best_edge_c": 2.7,
      "best_ask": 0.38,
      "best_fee": 0.02,
      "best_size": 19334.45,
-     "best_fair": 0.42,
+     "best_fair": 0.427,
      "kind": "spread",
      "period": "FG",
      "strike": 1.5,
@@ -3894,21 +3329,21 @@
     {
      "ticker": "KXNFLSPREAD-26DEC27SFKC-KC3",
      "contract": "Kansas City wins by over 2.5 points",
-     "fair_yes": 0.398,
+     "fair_yes": 0.405,
      "yes_ask": 0.36,
      "no_ask": 0.65,
-     "yes_ask_size": 23699.19,
-     "no_ask_size": 6021.88,
-     "edge_yes_c": 1.8,
+     "yes_ask_size": 23080.73,
+     "no_ask_size": 6272.88,
+     "edge_yes_c": 2.5,
      "fee_yes": 0.02,
-     "edge_no_c": -6.8,
+     "edge_no_c": -7.5,
      "fee_no": 0.02,
      "best_side": "YES",
-     "best_edge_c": 1.8,
+     "best_edge_c": 2.5,
      "best_ask": 0.36,
      "best_fee": 0.02,
-     "best_size": 23699.19,
-     "best_fair": 0.398,
+     "best_size": 23080.73,
+     "best_fair": 0.405,
      "kind": "spread",
      "period": "FG",
      "strike": 2.5,
@@ -3929,44 +3364,44 @@
    "markets": {
     "ml": {
      "draftkings": {
-      "a": 175,
-      "b": -209
+      "a": 151,
+      "b": -179
      },
      "coolbet": {
-      "a": 178,
-      "b": -213
+      "a": 162,
+      "b": -192
      },
      "williamhill_us": {
-      "a": 174,
-      "b": -209
+      "a": 155,
+      "b": -190
      },
      "nordicbet": {
-      "a": 171,
-      "b": -217
+      "a": 156,
+      "b": -196
      },
      "fanduel": {
       "a": 176,
       "b": -210
      },
      "betclic_fr": {
-      "a": 160,
-      "b": -222
+      "a": 145,
+      "b": -200
      },
      "betus": {
-      "a": 175,
-      "b": -205
+      "a": 159,
+      "b": -185
      },
      "gtbets": {
-      "a": 175,
-      "b": -210
+      "a": 160,
+      "b": -190
      },
      "betonlineag": {
-      "a": 177,
-      "b": -205
+      "a": 161,
+      "b": -185
      },
      "lowvig": {
-      "a": 177,
-      "b": -205
+      "a": 161,
+      "b": -185
      },
      "unibet_se": {
       "a": 163,
@@ -3989,282 +3424,282 @@
       "b": -235
      },
      "sport888": {
-      "a": 175,
-      "b": -225
+      "a": 160,
+      "b": -200
      },
      "mybookieag": {
-      "a": 175,
-      "b": -219
+      "a": 157,
+      "b": -194
      },
      "fanatics": {
-      "a": 170,
-      "b": -205
+      "a": 155,
+      "b": -190
      },
      "betsson": {
-      "a": 171,
-      "b": -217
+      "a": 156,
+      "b": -196
      },
      "betmgm": {
-      "a": 175,
-      "b": -210
+      "a": 155,
+      "b": -190
      },
      "marathonbet": {
       "a": 160,
       "b": -192
      },
      "codere_it": {
-      "a": 165,
-      "b": -217
+      "a": 150,
+      "b": -192
      },
      "williamhill": {
-      "a": 175,
-      "b": -225
-     },
-     "pinnacle": {
-      "a": 174,
+      "a": 160,
       "b": -200
      },
+     "pinnacle": {
+      "a": 159,
+      "b": -182
+     },
      "circasports": {
-      "a": 180,
-      "b": -210
+      "a": 160,
+      "b": -185
      },
      "betanysports": {
-      "a": 175,
-      "b": -210
+      "a": 160,
+      "b": -185
      },
      "bovada": {
-      "a": 172,
-      "b": -205
+      "a": 153,
+      "b": -178
      },
      "matchbook": {
-      "a": 186,
-      "b": -189
+      "a": 174,
+      "b": -179
      },
      "tipico_de": {
-      "a": 170,
-      "b": -222
+      "a": 160,
+      "b": -213
      },
      "everygame": {
-      "a": 175,
-      "b": -205
+      "a": 160,
+      "b": -180
      },
      "betfair_ex_eu": {
-      "a": 186,
-      "b": -189
+      "a": 174,
+      "b": -179
      }
     },
     "FG_spread": {
      "draftkings": {
-      "a": -105,
-      "point": 3.5,
-      "b": -114
+      "a": -101,
+      "point": 3.0,
+      "b": -119
      },
      "coolbet": {
+      "a": -116,
+      "point": 3.5,
+      "b": -101
+     },
+     "williamhill_us": {
+      "a": -117,
+      "point": 3.5,
+      "b": -104
+     },
+     "nordicbet": {
+      "a": -119,
+      "point": 3.5,
+      "b": -104
+     },
+     "fanduel": {
       "a": -108,
+      "point": 3.5,
+      "b": -112
+     },
+     "onexbet": {
+      "a": -104,
+      "point": 3.5,
+      "b": -116
+     },
+     "betus": {
+      "a": -115,
+      "point": 3.5,
+      "b": -105
+     },
+     "gtbets": {
+      "a": -114,
+      "point": 3.5,
+      "b": -104
+     },
+     "betonlineag": {
+      "a": -115,
+      "point": 3.5,
+      "b": -105
+     },
+     "lowvig": {
+      "a": -116,
+      "point": 3.5,
+      "b": 105
+     },
+     "unibet_se": {
+      "a": -114,
+      "point": 4.0,
+      "b": -107
+     },
+     "unibet_nl": {
+      "a": -114,
+      "point": 4.0,
+      "b": -107
+     },
+     "betrivers": {
+      "a": -114,
+      "point": 4.0,
+      "b": -107
+     },
+     "leovegas_se": {
+      "a": -114,
+      "point": 4.0,
+      "b": -107
+     },
+     "pmu_fr": {
+      "a": -155,
+      "point": 4.0,
+      "b": -141
+     },
+     "sport888": {
+      "a": -125,
+      "point": 3.5,
+      "b": 100
+     },
+     "mybookieag": {
+      "a": -110,
       "point": 3.5,
       "b": -110
      },
-     "williamhill_us": {
-      "a": -112,
-      "point": 4.0,
-      "b": -108
-     },
-     "nordicbet": {
-      "a": -111,
+     "fanatics": {
+      "a": -115,
       "point": 3.5,
-      "b": -111
+      "b": -105
      },
-     "fanduel": {
-      "a": -105,
+     "betsson": {
+      "a": -119,
       "point": 3.5,
-      "b": -115
+      "b": -104
      },
-     "onexbet": {
+     "betmgm": {
+      "a": -115,
+      "point": 3.5,
+      "b": -105
+     },
+     "marathonbet": {
       "a": -106,
       "point": 3.5,
       "b": -114
      },
-     "betus": {
-      "a": -110,
-      "point": 4.0,
-      "b": -110
-     },
-     "gtbets": {
-      "a": -104,
+     "pinnacle": {
+      "a": -117,
       "point": 3.5,
-      "b": -114
+      "b": 104
      },
-     "betonlineag": {
-      "a": -115,
-      "point": 4.0,
-      "b": -105
-     },
-     "lowvig": {
-      "a": -113,
-      "point": 4.0,
-      "b": 102
-     },
-     "unibet_se": {
-      "a": -112,
-      "point": 4.5,
-      "b": -109
-     },
-     "unibet_nl": {
-      "a": -112,
-      "point": 4.5,
-      "b": -109
-     },
-     "betrivers": {
-      "a": -112,
-      "point": 4.5,
-      "b": -109
-     },
-     "leovegas_se": {
-      "a": -112,
-      "point": 4.5,
-      "b": -109
-     },
-     "pmu_fr": {
-      "a": -150,
-      "point": 4.5,
-      "b": -148
-     },
-     "sport888": {
-      "a": -125,
+     "circasports": {
+      "a": -120,
       "point": 3.5,
       "b": 100
      },
-     "mybookieag": {
-      "a": -110,
-      "point": 4.0,
-      "b": -110
-     },
-     "fanatics": {
-      "a": -105,
-      "point": 3.5,
-      "b": -115
-     },
-     "betsson": {
-      "a": -109,
-      "point": 3.5,
-      "b": -114
-     },
-     "betmgm": {
-      "a": -105,
-      "point": 3.5,
-      "b": -112
-     },
-     "marathonbet": {
-      "a": -111,
-      "point": 4.5,
-      "b": -109
-     },
-     "pinnacle": {
-      "a": -104,
-      "point": 3.5,
-      "b": -108
-     },
-     "circasports": {
-      "a": -110,
-      "point": 4.0,
-      "b": -110
-     },
      "betanysports": {
-      "a": -110,
-      "point": 4.0,
-      "b": -110
+      "a": -120,
+      "point": 3.5,
+      "b": 100
      },
      "bovada": {
-      "a": -108,
-      "point": 3.5,
-      "b": -112
+      "a": -103,
+      "point": 3.0,
+      "b": -117
      },
      "matchbook": {
-      "a": 100,
+      "a": -111,
       "point": 3.5,
-      "b": -102
+      "b": 106
      },
      "tipico_de": {
       "a": -108,
-      "point": 4.5,
-      "b": -118
+      "point": 3.5,
+      "b": -120
      },
      "everygame": {
-      "a": -115,
-      "point": 4.0,
-      "b": -105
+      "a": -110,
+      "point": 3.5,
+      "b": -110
      }
     },
     "FG_total": {
      "draftkings": {
-      "a": -102,
-      "point": 55.5,
-      "b": -118
+      "a": -111,
+      "point": 54.5,
+      "b": -108
      },
      "coolbet": {
-      "a": -109,
-      "point": 55.0,
-      "b": -109
+      "a": -110,
+      "point": 54.5,
+      "b": -108
      },
      "williamhill_us": {
-      "a": -110,
-      "point": 55.0,
-      "b": -109
+      "a": -114,
+      "point": 54.5,
+      "b": -106
      },
      "nordicbet": {
-      "a": -118,
+      "a": -114,
       "point": 54.5,
-      "b": -105
+      "b": -109
      },
      "fanduel": {
-      "a": -105,
-      "point": 55.5,
-      "b": -115
+      "a": -114,
+      "point": 54.5,
+      "b": -106
      },
      "onexbet": {
-      "a": -105,
-      "point": 55.5,
-      "b": -125
+      "a": -121,
+      "point": 54.5,
+      "b": 101
      },
      "betus": {
-      "a": -115,
+      "a": -110,
       "point": 55.0,
-      "b": -105
+      "b": -110
      },
      "gtbets": {
       "a": -109,
-      "point": 55.0,
+      "point": 54.5,
       "b": -109
      },
      "betonlineag": {
-      "a": -113,
+      "a": -106,
       "point": 55.0,
-      "b": -107
+      "b": -114
      },
      "lowvig": {
-      "a": -110,
+      "a": -103,
       "point": 55.0,
-      "b": -104
+      "b": -112
      },
      "unibet_nl": {
-      "a": -110,
+      "a": -112,
       "point": 54.5,
-      "b": -110
+      "b": -109
      },
      "betrivers": {
-      "a": -110,
+      "a": -112,
       "point": 54.5,
-      "b": -110
+      "b": -109
      },
      "pmu_fr": {
-      "a": -148,
+      "a": -150,
       "point": 54.5,
       "b": -148
      },
      "sport888": {
-      "a": -125,
+      "a": -110,
       "point": 54.5,
-      "b": 100
+      "b": -110
      },
      "mybookieag": {
       "a": -110,
@@ -4273,28 +3708,28 @@
      },
      "fanatics": {
       "a": -110,
-      "point": 55.0,
+      "point": 54.5,
       "b": -110
      },
      "betsson": {
-      "a": -118,
+      "a": -114,
       "point": 54.5,
-      "b": -105
+      "b": -109
      },
      "betmgm": {
-      "a": -108,
-      "point": 55.0,
-      "b": -110
-     },
-     "marathonbet": {
       "a": -110,
       "point": 54.5,
-      "b": -110
+      "b": -108
+     },
+     "marathonbet": {
+      "a": -111,
+      "point": 54.5,
+      "b": -109
      },
      "pinnacle": {
-      "a": -108,
-      "point": 55.0,
-      "b": -106
+      "a": -110,
+      "point": 54.0,
+      "b": -104
      },
      "circasports": {
       "a": -110,
@@ -4308,13 +3743,13 @@
      },
      "bovada": {
       "a": -112,
-      "point": 55.0,
+      "point": 54.0,
       "b": -108
      },
      "matchbook": {
-      "a": 102,
-      "point": 55.5,
-      "b": -109
+      "a": -104,
+      "point": 54.5,
+      "b": -101
      },
      "tipico_de": {
       "a": -120,
@@ -4322,34 +3757,34 @@
       "b": -108
      },
      "everygame": {
-      "a": -110,
-      "point": 55.0,
-      "b": -110
+      "a": -115,
+      "point": 54.5,
+      "b": -105
      }
     }
    },
    "note": "a = home side (or Over) price, b = away side (or Under) price; points are home/over",
    "book_value": [],
-   "pinnacle_fair_home_cents": 35.4,
+   "pinnacle_fair_home_cents": 37.4,
    "kalshi": [
     {
      "ticker": "KXNFLSPREAD-26DEC27JACDAL-DAL2",
      "contract": "Dallas wins by over 1.5 points",
-     "fair_yes": 0.353,
-     "yes_ask": 0.32,
-     "no_ask": 0.69,
-     "yes_ask_size": 311.0,
-     "no_ask_size": 1018.59,
-     "edge_yes_c": 1.3,
+     "fair_yes": 0.38,
+     "yes_ask": 0.33,
+     "no_ask": 0.68,
+     "yes_ask_size": 711.0,
+     "no_ask_size": 15.0,
+     "edge_yes_c": 3.0,
      "fee_yes": 0.02,
-     "edge_no_c": -6.3,
+     "edge_no_c": -8.0,
      "fee_no": 0.02,
      "best_side": "YES",
-     "best_edge_c": 1.3,
-     "best_ask": 0.32,
+     "best_edge_c": 3.0,
+     "best_ask": 0.33,
      "best_fee": 0.02,
-     "best_size": 311.0,
-     "best_fair": 0.353,
+     "best_size": 711.0,
+     "best_fair": 0.38,
      "kind": "spread",
      "period": "FG",
      "strike": 1.5,
@@ -4362,21 +3797,21 @@
     {
      "ticker": "KXNFLSPREAD-26DEC27JACDAL-DAL3",
      "contract": "Dallas wins by over 2.5 points",
-     "fair_yes": 0.333,
-     "yes_ask": 0.3,
-     "no_ask": 0.71,
-     "yes_ask_size": 1825.0,
-     "no_ask_size": 1083.0,
-     "edge_yes_c": 1.3,
+     "fair_yes": 0.359,
+     "yes_ask": 0.31,
+     "no_ask": 0.7,
+     "yes_ask_size": 401.0,
+     "no_ask_size": 1023.0,
+     "edge_yes_c": 2.9,
      "fee_yes": 0.02,
-     "edge_no_c": -6.3,
+     "edge_no_c": -7.9,
      "fee_no": 0.02,
      "best_side": "YES",
-     "best_edge_c": 1.3,
-     "best_ask": 0.3,
+     "best_edge_c": 2.9,
+     "best_ask": 0.31,
      "best_fee": 0.02,
-     "best_size": 1825.0,
-     "best_fair": 0.333,
+     "best_size": 401.0,
+     "best_fair": 0.359,
      "kind": "spread",
      "period": "FG",
      "strike": 2.5,
@@ -4513,7 +3948,7 @@
       "b": 220
      },
      "betfair_ex_eu": {
-      "a": -244,
+      "a": -250,
       "b": 240
      }
     },
@@ -4564,9 +3999,9 @@
       "b": -109
      },
      "lowvig": {
-      "a": -101,
+      "a": -102,
       "point": -6.0,
-      "b": -109
+      "b": -108
      },
      "unibet_se": {
       "a": -112,
@@ -4666,9 +4101,9 @@
       "b": -110
      },
      "coolbet": {
-      "a": -105,
-      "point": 50.5,
-      "b": -111
+      "a": -111,
+      "point": 50.0,
+      "b": -105
      },
      "nordicbet": {
       "a": -109,
@@ -4789,214 +4224,155 @@
   },
   {
    "league": "NFL",
-   "game": "Washington Commanders @ Jacksonville Jaguars",
-   "home": "Jacksonville Jaguars",
-   "away": "Washington Commanders",
-   "kickoff_utc": "2027-01-02T21:30:00Z",
+   "game": "Baltimore Ravens @ Cincinnati Bengals",
+   "home": "Cincinnati Bengals",
+   "away": "Baltimore Ravens",
+   "kickoff_utc": "2027-01-01T01:15:00Z",
    "markets": {
     "ml": {
      "draftkings": {
-      "a": -435,
-      "b": 340
+      "b": 271,
+      "a": -336
      },
      "williamhill_us": {
-      "a": -420,
-      "b": 325
+      "b": 255,
+      "a": -325
      },
      "fanduel": {
-      "a": -460,
-      "b": 360
-     },
-     "betclic_fr": {
-      "a": -455,
-      "b": 290
-     },
-     "nordicbet": {
-      "a": -455,
-      "b": 330
+      "b": 280,
+      "a": -350
      },
      "betsson": {
-      "a": -455,
-      "b": 330
+      "b": 260,
+      "a": -345
      },
-     "gtbets": {
-      "a": -445,
-      "b": 345
+     "nordicbet": {
+      "b": 260,
+      "a": -345
      },
      "unibet_nl": {
-      "a": -455,
-      "b": 350
+      "b": 265,
+      "a": -335
      },
      "pmu_fr": {
-      "a": -625,
-      "b": 300
+      "b": 235,
+      "a": -420
      },
      "unibet_se": {
-      "a": -455,
-      "b": 350
+      "b": 265,
+      "a": -335
      },
      "betrivers": {
-      "a": -455,
-      "b": 350
+      "b": 265,
+      "a": -335
      },
-     "marathonbet": {
-      "a": -455,
-      "b": 350
-     },
-     "mybookieag": {
-      "a": -424,
-      "b": 321
-     },
-     "sport888": {
-      "a": -450,
-      "b": 320
-     },
-     "williamhill": {
-      "a": -450,
-      "b": 320
-     },
-     "codere_it": {
-      "a": -435,
-      "b": 300
+     "matchbook": {
+      "b": 265,
+      "a": -333
      }
     },
     "FG_spread": {
      "draftkings": {
-      "a": -114,
-      "point": -7.5,
-      "b": -105
+      "b": -115,
+      "a": -104,
+      "point": -7.0
      },
      "williamhill_us": {
-      "a": -114,
-      "point": -7.5,
-      "b": -105
+      "b": -115,
+      "a": -105,
+      "point": -7.0
      },
      "fanduel": {
-      "a": -115,
-      "point": -7.5,
-      "b": -105
-     },
-     "onexbet": {
-      "a": -115,
-      "point": -7.5,
-      "b": -105
-     },
-     "nordicbet": {
-      "a": -109,
-      "point": -8.5,
-      "b": -114
+      "b": -110,
+      "a": -110,
+      "point": -7.0
      },
      "betsson": {
-      "a": -109,
-      "point": -8.5,
-      "b": -114
+      "b": -104,
+      "a": -119,
+      "point": -6.5
      },
-     "gtbets": {
-      "a": -114,
-      "point": -7.5,
-      "b": -104
+     "nordicbet": {
+      "b": -104,
+      "a": -119,
+      "point": -6.5
      },
      "unibet_nl": {
-      "a": -114,
-      "point": -7.5,
-      "b": -107
+      "b": -117,
+      "a": -105,
+      "point": -7.0
      },
      "pmu_fr": {
-      "a": -152,
-      "point": -7.5,
-      "b": -141
+      "b": -157,
+      "a": -137,
+      "point": -7.0
      },
      "unibet_se": {
-      "a": -114,
-      "point": -7.5,
-      "b": -107
+      "b": -117,
+      "a": -105,
+      "point": -7.0
      },
      "betrivers": {
-      "a": -114,
-      "point": -7.5,
-      "b": -107
+      "b": -117,
+      "a": -105,
+      "point": -7.0
      },
-     "marathonbet": {
-      "a": -114,
-      "point": -7.5,
-      "b": -106
-     },
-     "mybookieag": {
-      "a": -110,
-      "point": -7.5,
-      "b": -110
-     },
-     "sport888": {
-      "a": -110,
-      "point": -8.5,
-      "b": -110
+     "matchbook": {
+      "b": -109,
+      "a": -111,
+      "point": -7.0
      }
     },
     "FG_total": {
      "draftkings": {
       "a": -109,
-      "point": 46.5,
+      "point": 50.5,
       "b": -110
      },
      "williamhill_us": {
       "a": -110,
-      "point": 46.5,
+      "point": 50.5,
       "b": -110
      },
      "fanduel": {
       "a": -110,
-      "point": 46.5,
+      "point": 50.5,
       "b": -110
+     },
+     "betsson": {
+      "a": -116,
+      "point": 50.5,
+      "b": -106
      },
      "onexbet": {
       "a": -110,
-      "point": 46.5,
+      "point": 50.5,
       "b": -110
      },
      "nordicbet": {
-      "a": -111,
-      "point": 46.5,
-      "b": -111
-     },
-     "betsson": {
-      "a": -111,
-      "point": 46.5,
-      "b": -111
-     },
-     "gtbets": {
-      "a": -109,
-      "point": 46.5,
-      "b": -109
+      "a": -116,
+      "point": 50.5,
+      "b": -106
      },
      "unibet_nl": {
-      "a": -105,
-      "point": 46.5,
-      "b": -115
+      "a": -117,
+      "point": 50.5,
+      "b": -105
      },
      "pmu_fr": {
-      "a": -139,
-      "point": 46.5,
-      "b": -157
+      "a": -157,
+      "point": 50.5,
+      "b": -137
      },
      "betrivers": {
-      "a": -105,
-      "point": 46.5,
-      "b": -115
+      "a": -117,
+      "point": 50.5,
+      "b": -105
      },
-     "marathonbet": {
-      "a": -104,
-      "point": 46.5,
-      "b": -115
-     },
-     "mybookieag": {
-      "a": -110,
-      "point": 46.5,
-      "b": -110
-     },
-     "sport888": {
-      "a": -110,
-      "point": 46.5,
-      "b": -110
+     "matchbook": {
+      "a": -112,
+      "point": 50.5,
+      "b": -108
      }
     }
    },
@@ -5238,7 +4614,7 @@
      },
      "mybookieag": {
       "a": -110,
-      "point": 45.5,
+      "point": 46.0,
       "b": -110
      },
      "sport888": {
@@ -5500,7 +4876,7 @@
    "markets": {
     "ml": {
      "draftkings": {
-      "b": -1580,
+      "b": -1560,
       "a": 900
      },
      "williamhill_us": {
@@ -5776,6 +5152,14 @@
      "codere_it": {
       "a": 155,
       "b": -204
+     },
+     "nordicbet": {
+      "a": 160,
+      "b": -200
+     },
+     "betsson": {
+      "a": 160,
+      "b": -200
      }
     },
     "FG_spread": {
@@ -5838,6 +5222,16 @@
       "a": -110,
       "point": 3.5,
       "b": -110
+     },
+     "nordicbet": {
+      "a": -114,
+      "point": 3.5,
+      "b": -109
+     },
+     "betsson": {
+      "a": -114,
+      "point": 3.5,
+      "b": -109
      }
     },
     "FG_total": {
@@ -5895,6 +5289,138 @@
       "a": -125,
       "point": 45.5,
       "b": 100
+     },
+     "nordicbet": {
+      "a": -109,
+      "point": 46.5,
+      "b": -114
+     },
+     "betsson": {
+      "a": -109,
+      "point": 46.5,
+      "b": -114
+     }
+    }
+   },
+   "note": "a = home side (or Over) price, b = away side (or Under) price; points are home/over",
+   "book_value": [],
+   "pinnacle_fair_home_cents": null,
+   "kalshi": []
+  },
+  {
+   "league": "NFL",
+   "game": "Indianapolis Colts @ Cleveland Browns",
+   "home": "Cleveland Browns",
+   "away": "Indianapolis Colts",
+   "kickoff_utc": "2027-01-03T18:00:00Z",
+   "markets": {
+    "ml": {
+     "draftkings": {
+      "a": -292,
+      "b": 238
+     },
+     "williamhill_us": {
+      "a": -295,
+      "b": 235
+     },
+     "fanduel": {
+      "a": -310,
+      "b": 250
+     },
+     "betrivers": {
+      "a": -305,
+      "b": 235
+     },
+     "unibet_nl": {
+      "a": -305,
+      "b": 235
+     },
+     "unibet_se": {
+      "a": -305,
+      "b": 235
+     },
+     "pmu_fr": {
+      "a": -375,
+      "b": 210
+     }
+    },
+    "FG_spread": {
+     "draftkings": {
+      "a": -110,
+      "point": -6.5,
+      "b": -110
+     },
+     "williamhill_us": {
+      "a": -107,
+      "point": -6.5,
+      "b": -113
+     },
+     "fanduel": {
+      "a": -110,
+      "point": -6.5,
+      "b": -110
+     },
+     "onexbet": {
+      "a": -110,
+      "point": -6.5,
+      "b": -110
+     },
+     "betrivers": {
+      "a": -109,
+      "point": -6.5,
+      "b": -112
+     },
+     "unibet_nl": {
+      "a": -109,
+      "point": -6.5,
+      "b": -112
+     },
+     "unibet_se": {
+      "a": -109,
+      "point": -6.5,
+      "b": -112
+     },
+     "pmu_fr": {
+      "a": -143,
+      "point": -6.5,
+      "b": -150
+     }
+    },
+    "FG_total": {
+     "draftkings": {
+      "a": -110,
+      "point": 40.5,
+      "b": -110
+     },
+     "williamhill_us": {
+      "a": -106,
+      "point": 40.5,
+      "b": -114
+     },
+     "fanduel": {
+      "a": 100,
+      "point": 40.5,
+      "b": -120
+     },
+     "onexbet": {
+      "a": -105,
+      "point": 40.5,
+      "b": -115
+     },
+     "betrivers": {
+      "a": -110,
+      "point": 40.5,
+      "b": -110
+     },
+     "unibet_nl": {
+      "a": -110,
+      "point": 40.5,
+      "b": -110
+     },
+     "pmu_fr": {
+      "a": -148,
+      "point": 40.5,
+      "b": -148
      }
     }
    },
@@ -5970,6 +5496,10 @@
      "codere_it": {
       "a": -143,
       "b": 113
+     },
+     "williamhill": {
+      "a": -143,
+      "b": 115
      }
     },
     "FG_spread": {
@@ -6361,224 +5891,6 @@
   },
   {
    "league": "NFL",
-   "game": "Minnesota Vikings @ New York Jets",
-   "home": "New York Jets",
-   "away": "Minnesota Vikings",
-   "kickoff_utc": "2027-01-03T18:00:00Z",
-   "markets": {
-    "ml": {
-     "draftkings": {
-      "b": -204,
-      "a": 171
-     },
-     "williamhill_us": {
-      "b": -197,
-      "a": 164
-     },
-     "nordicbet": {
-      "b": -200,
-      "a": 160
-     },
-     "fanduel": {
-      "b": -190,
-      "a": 160
-     },
-     "betclic_fr": {
-      "b": -222,
-      "a": 150
-     },
-     "gtbets": {
-      "b": -200,
-      "a": 170
-     },
-     "betrivers": {
-      "b": -200,
-      "a": 163
-     },
-     "unibet_nl": {
-      "b": -200,
-      "a": 163
-     },
-     "unibet_se": {
-      "b": -200,
-      "a": 163
-     },
-     "pmu_fr": {
-      "b": -240,
-      "a": 145
-     },
-     "marathonbet": {
-      "b": -200,
-      "a": 163
-     },
-     "mybookieag": {
-      "b": -202,
-      "a": 162
-     },
-     "sport888": {
-      "b": -200,
-      "a": 160
-     },
-     "williamhill": {
-      "b": -200,
-      "a": 160
-     },
-     "betsson": {
-      "b": -200,
-      "a": 160
-     },
-     "codere_it": {
-      "b": -208,
-      "a": 160
-     }
-    },
-    "FG_spread": {
-     "draftkings": {
-      "b": -114,
-      "a": -105,
-      "point": 3.5
-     },
-     "williamhill_us": {
-      "b": -109,
-      "a": -109,
-      "point": 3.5
-     },
-     "nordicbet": {
-      "b": -111,
-      "a": -111,
-      "point": 3.5
-     },
-     "fanduel": {
-      "b": -110,
-      "a": -110,
-      "point": 3.5
-     },
-     "onexbet": {
-      "b": -113,
-      "a": -107,
-      "point": 3.5
-     },
-     "gtbets": {
-      "b": -114,
-      "a": -104,
-      "point": 3.5
-     },
-     "betrivers": {
-      "b": -113,
-      "a": -108,
-      "point": 3.5
-     },
-     "unibet_nl": {
-      "b": -113,
-      "a": -108,
-      "point": 3.5
-     },
-     "unibet_se": {
-      "b": -113,
-      "a": -108,
-      "point": 3.5
-     },
-     "pmu_fr": {
-      "b": -150,
-      "a": -143,
-      "point": 3.5
-     },
-     "marathonbet": {
-      "b": -112,
-      "a": -108,
-      "point": 3.5
-     },
-     "mybookieag": {
-      "b": -110,
-      "a": -110,
-      "point": 3.5
-     },
-     "sport888": {
-      "b": -110,
-      "a": -110,
-      "point": 3.5
-     },
-     "betsson": {
-      "b": -111,
-      "a": -111,
-      "point": 3.5
-     }
-    },
-    "FG_total": {
-     "draftkings": {
-      "a": -110,
-      "point": 42.5,
-      "b": -110
-     },
-     "williamhill_us": {
-      "a": -110,
-      "point": 42.5,
-      "b": -110
-     },
-     "nordicbet": {
-      "a": -116,
-      "point": 41.5,
-      "b": -106
-     },
-     "fanduel": {
-      "a": -115,
-      "point": 41.5,
-      "b": -105
-     },
-     "onexbet": {
-      "a": -110,
-      "point": 42.5,
-      "b": -110
-     },
-     "gtbets": {
-      "a": -109,
-      "point": 42.5,
-      "b": -109
-     },
-     "betrivers": {
-      "a": -109,
-      "point": 42.5,
-      "b": -112
-     },
-     "unibet_nl": {
-      "a": -109,
-      "point": 42.5,
-      "b": -112
-     },
-     "pmu_fr": {
-      "a": -148,
-      "point": 42.5,
-      "b": -148
-     },
-     "marathonbet": {
-      "a": -109,
-      "point": 42.5,
-      "b": -111
-     },
-     "mybookieag": {
-      "a": -110,
-      "point": 42.5,
-      "b": -110
-     },
-     "sport888": {
-      "a": -110,
-      "point": 42.5,
-      "b": -110
-     },
-     "betsson": {
-      "a": -116,
-      "point": 41.5,
-      "b": -106
-     }
-    }
-   },
-   "note": "a = home side (or Over) price, b = away side (or Under) price; points are home/over",
-   "book_value": [],
-   "pinnacle_fair_home_cents": null,
-   "kalshi": []
-  },
-  {
-   "league": "NFL",
    "game": "Pittsburgh Steelers @ Tennessee Titans",
    "home": "Tennessee Titans",
    "away": "Pittsburgh Steelers",
@@ -6880,6 +6192,14 @@
      "codere_it": {
       "a": 135,
       "b": -172
+     },
+     "nordicbet": {
+      "a": 138,
+      "b": -172
+     },
+     "betsson": {
+      "a": 138,
+      "b": -172
      }
     },
     "FG_spread": {
@@ -6957,6 +6277,16 @@
       "a": -125,
       "point": 3.5,
       "b": 100
+     },
+     "nordicbet": {
+      "a": -130,
+      "point": 3.5,
+      "b": 105
+     },
+     "betsson": {
+      "a": -130,
+      "point": 3.5,
+      "b": 105
      }
     },
     "FG_total": {
@@ -7029,6 +6359,16 @@
       "a": -110,
       "point": 45.5,
       "b": -110
+     },
+     "nordicbet": {
+      "a": -109,
+      "point": 46.5,
+      "b": -114
+     },
+     "betsson": {
+      "a": -109,
+      "point": 46.5,
+      "b": -114
      }
     }
    },
@@ -7615,7 +6955,8 @@
    },
    "note": "a = home side (or Over) price, b = away side (or Under) price; points are home/over",
    "book_value": [],
-   "pinnacle_fair_home_cents": null
+   "pinnacle_fair_home_cents": null,
+   "kalshi": []
   },
   {
    "league": "NFL",
@@ -7672,6 +7013,10 @@
      "mybookieag": {
       "a": -222,
       "b": 177
+     },
+     "sport888": {
+      "a": -225,
+      "b": 175
      }
     },
     "FG_spread": {
@@ -7734,6 +7079,11 @@
       "a": -110,
       "point": -4.5,
       "b": -110
+     },
+     "sport888": {
+      "a": -110,
+      "point": -4.5,
+      "b": -110
      }
     },
     "FG_total": {
@@ -7791,375 +7141,17 @@
       "a": -110,
       "point": 46.5,
       "b": -110
+     },
+     "sport888": {
+      "a": -110,
+      "point": 46.5,
+      "b": -110
      }
     }
    },
    "note": "a = home side (or Over) price, b = away side (or Under) price; points are home/over",
    "book_value": [],
    "pinnacle_fair_home_cents": null
-  },
-  {
-   "league": "CFB",
-   "game": "Minnesota Golden Gophers @ UCF Knights",
-   "home": "UCF Knights",
-   "away": "Minnesota Golden Gophers",
-   "kickoff_utc": "2026-12-27T00:30:00Z",
-   "markets": {
-    "ml": {
-     "fanduel": {
-      "b": 130,
-      "a": -156
-     },
-     "williamhill_us": {
-      "b": 140,
-      "a": -170
-     },
-     "coolbet": {
-      "b": 137,
-      "a": -169
-     },
-     "lowvig": {
-      "b": 140,
-      "a": -160
-     },
-     "betonlineag": {
-      "b": 140,
-      "a": -160
-     },
-     "gtbets": {
-      "b": 140,
-      "a": -165
-     },
-     "betus": {
-      "b": 146,
-      "a": -170
-     },
-     "pinnacle": {
-      "b": 142,
-      "a": -158
-     },
-     "bovada": {
-      "b": 135,
-      "a": -160
-     },
-     "circasports": {
-      "b": 145,
-      "a": -165
-     },
-     "betanysports": {
-      "b": 140,
-      "a": -160
-     },
-     "draftkings": {
-      "b": 140,
-      "a": -166
-     },
-     "betrivers": {
-      "b": 145,
-      "a": -182
-     },
-     "leovegas_se": {
-      "b": 145,
-      "a": -186
-     },
-     "unibet_se": {
-      "b": 145,
-      "a": -182
-     },
-     "unibet_nl": {
-      "b": 145,
-      "a": -182
-     },
-     "marathonbet": {
-      "b": 145,
-      "a": -182
-     },
-     "betmgm": {
-      "b": 135,
-      "a": -160
-     },
-     "everygame": {
-      "b": 140,
-      "a": -160
-     },
-     "fanatics": {
-      "b": 135,
-      "a": -160
-     },
-     "nordicbet": {
-      "b": 134,
-      "a": -175
-     },
-     "betsson": {
-      "b": 136,
-      "a": -169
-     },
-     "williamhill": {
-      "b": 130,
-      "a": -175
-     },
-     "betfair_ex_eu": {
-      "b": 154,
-      "a": -156
-     }
-    },
-    "FG_spread": {
-     "fanduel": {
-      "b": -120,
-      "a": 100,
-      "point": -3.5
-     },
-     "onexbet": {
-      "b": -119,
-      "a": -101,
-      "point": -3.5
-     },
-     "williamhill_us": {
-      "b": -103,
-      "a": -118,
-      "point": -3.0
-     },
-     "coolbet": {
-      "b": -115,
-      "a": -105,
-      "point": -3.5
-     },
-     "lowvig": {
-      "b": -102,
-      "a": -110,
-      "point": -3.0
-     },
-     "betonlineag": {
-      "b": -104,
-      "a": -116,
-      "point": -3.0
-     },
-     "gtbets": {
-      "b": -109,
-      "a": -109,
-      "point": -3.0
-     },
-     "betus": {
-      "b": -110,
-      "a": -110,
-      "point": -3.0
-     },
-     "pinnacle": {
-      "b": -103,
-      "a": -109,
-      "point": -3.0
-     },
-     "bovada": {
-      "b": -112,
-      "a": -108,
-      "point": -3.0
-     },
-     "circasports": {
-      "b": -110,
-      "a": -110,
-      "point": -3.0
-     },
-     "betanysports": {
-      "b": -110,
-      "a": -110,
-      "point": -3.0
-     },
-     "draftkings": {
-      "b": -105,
-      "a": -115,
-      "point": -3.0
-     },
-     "betrivers": {
-      "b": -115,
-      "a": -108,
-      "point": -3.5
-     },
-     "leovegas_se": {
-      "b": 102,
-      "a": -127,
-      "point": -3.0
-     },
-     "unibet_se": {
-      "b": 102,
-      "a": -125,
-      "point": -3.0
-     },
-     "unibet_nl": {
-      "b": 102,
-      "a": -125,
-      "point": -3.0
-     },
-     "marathonbet": {
-      "b": -115,
-      "a": -108,
-      "point": -3.5
-     },
-     "betmgm": {
-      "b": -102,
-      "a": -118,
-      "point": -3.0
-     },
-     "everygame": {
-      "b": -105,
-      "a": -115,
-      "point": -3.0
-     },
-     "fanatics": {
-      "b": -105,
-      "a": -115,
-      "point": -3.0
-     },
-     "nordicbet": {
-      "b": -119,
-      "a": -109,
-      "point": -3.5
-     },
-     "betsson": {
-      "b": -118,
-      "a": -108,
-      "point": -3.5
-     }
-    },
-    "FG_total": {
-     "fanduel": {
-      "a": -112,
-      "point": 41.5,
-      "b": -108
-     },
-     "onexbet": {
-      "a": -110,
-      "point": 41.5,
-      "b": -110
-     },
-     "williamhill_us": {
-      "a": -110,
-      "point": 41.5,
-      "b": -110
-     },
-     "coolbet": {
-      "a": -110,
-      "point": 41.5,
-      "b": -110
-     },
-     "lowvig": {
-      "a": -114,
-      "point": 41.5,
-      "b": -103
-     },
-     "betonlineag": {
-      "a": -115,
-      "point": 41.5,
-      "b": -105
-     },
-     "gtbets": {
-      "a": -109,
-      "point": 41.5,
-      "b": -109
-     },
-     "betus": {
-      "a": -115,
-      "point": 41.5,
-      "b": -105
-     },
-     "pinnacle": {
-      "a": -111,
-      "point": 41.5,
-      "b": -105
-     },
-     "bovada": {
-      "a": -108,
-      "point": 42.0,
-      "b": -112
-     },
-     "circasports": {
-      "a": -110,
-      "point": 41.5,
-      "b": -110
-     },
-     "betanysports": {
-      "a": -110,
-      "point": 41.5,
-      "b": -110
-     },
-     "draftkings": {
-      "a": -112,
-      "point": 41.5,
-      "b": -108
-     },
-     "betrivers": {
-      "a": -109,
-      "point": 41.5,
-      "b": -114
-     },
-     "unibet_nl": {
-      "a": -109,
-      "point": 41.5,
-      "b": -114
-     },
-     "marathonbet": {
-      "a": -109,
-      "point": 41.5,
-      "b": -114
-     },
-     "betmgm": {
-      "a": -110,
-      "point": 41.5,
-      "b": -108
-     },
-     "everygame": {
-      "a": -110,
-      "point": 41.5,
-      "b": -110
-     },
-     "fanatics": {
-      "a": -110,
-      "point": 42.0,
-      "b": -110
-     },
-     "nordicbet": {
-      "a": -115,
-      "point": 41.5,
-      "b": -112
-     },
-     "betsson": {
-      "a": -114,
-      "point": 41.5,
-      "b": -111
-     }
-    }
-   },
-   "note": "a = home side (or Over) price, b = away side (or Under) price; points are home/over",
-   "book_value": [],
-   "pinnacle_fair_home_cents": 59.7,
-   "kalshi": [
-    {
-     "ticker": "KXNCAAFSPREAD-26DEC26MINNUCF-UCF8",
-     "contract": "UCF wins by over 7.5 points",
-     "fair_yes": 0.383,
-     "yes_ask": 0.34,
-     "no_ask": 0.67,
-     "yes_ask_size": 8390.14,
-     "no_ask_size": 982.0,
-     "edge_yes_c": 2.3,
-     "fee_yes": 0.02,
-     "edge_no_c": -7.3,
-     "fee_no": 0.02,
-     "best_side": "YES",
-     "best_edge_c": 2.3,
-     "best_ask": 0.34,
-     "best_fee": 0.02,
-     "best_size": 8390.14,
-     "best_fair": 0.383,
-     "kind": "spread",
-     "period": "FG",
-     "strike": 7.5,
-     "team_side": "home",
-     "pts_from_pinnacle": 4.5,
-     "direction": "home",
-     "confirmed_by": [],
-     "grade": "LOG"
-    }
-   ]
   },
   {
    "league": "CFB",
@@ -8170,20 +7162,20 @@
    "markets": {
     "ml": {
      "fanduel": {
-      "b": 106,
-      "a": -128
+      "b": 105,
+      "a": -126
      },
      "williamhill_us": {
-      "b": 106,
-      "a": -124
+      "b": 102,
+      "a": -120
      },
      "lowvig": {
-      "b": 102,
-      "a": -122
+      "b": 100,
+      "a": -120
      },
      "betonlineag": {
-      "b": 102,
-      "a": -122
+      "b": 100,
+      "a": -120
      },
      "gtbets": {
       "b": 100,
@@ -8214,56 +7206,56 @@
       "a": -124
      },
      "coolbet": {
-      "b": 102,
-      "a": -125
+      "b": 100,
+      "a": -122
      },
      "marathonbet": {
-      "b": 105,
-      "a": -119
+      "b": 103,
+      "a": -116
      },
      "betmgm": {
-      "b": 100,
-      "a": -120
+      "b": -102,
+      "a": -118
      },
      "bovada": {
-      "b": 102,
-      "a": -122
+      "b": 100,
+      "a": -120
      },
      "betanysports": {
       "b": 100,
       "a": -120
      },
      "everygame": {
-      "b": 105,
-      "a": -125
+      "b": 102,
+      "a": -122
      },
      "circasports": {
       "b": 100,
       "a": -120
      },
      "pinnacle": {
-      "b": 105,
-      "a": -118
+      "b": 103,
+      "a": -116
      },
      "fanatics": {
-      "b": 105,
-      "a": -125
+      "b": 100,
+      "a": -120
      },
      "betsson": {
-      "b": 102,
-      "a": -125
+      "b": 100,
+      "a": -123
      },
      "nordicbet": {
-      "b": 100,
-      "a": -128
+      "b": -102,
+      "a": -127
      },
      "williamhill": {
       "b": 100,
       "a": -138
      },
      "betfair_ex_eu": {
-      "b": 102,
-      "a": -106
+      "b": 100,
+      "a": -108
      }
     },
     "FG_spread": {
@@ -8273,8 +7265,8 @@
       "point": -1.5
      },
      "onexbet": {
-      "b": -107,
-      "a": -113,
+      "b": -109,
+      "a": -111,
       "point": -1.5
      },
      "williamhill_us": {
@@ -8283,13 +7275,13 @@
       "point": -1.5
      },
      "lowvig": {
-      "b": -103,
-      "a": -109,
+      "b": -111,
+      "a": -101,
       "point": -1.5
      },
      "betonlineag": {
-      "b": -107,
-      "a": -113,
+      "b": -115,
+      "a": -105,
       "point": -1.5
      },
      "gtbets": {
@@ -8328,24 +7320,24 @@
       "point": -1.5
      },
      "coolbet": {
-      "b": -109,
-      "a": -112,
-      "point": -1.5
-     },
-     "marathonbet": {
-      "b": -109,
-      "a": -106,
-      "point": -1.5
-     },
-     "betmgm": {
-      "b": -108,
+      "b": -110,
       "a": -110,
       "point": -1.5
      },
-     "bovada": {
-      "b": -112,
+     "marathonbet": {
+      "b": -111,
+      "a": -103,
+      "point": -1.5
+     },
+     "betmgm": {
+      "b": -110,
       "a": -108,
       "point": -1.5
+     },
+     "bovada": {
+      "b": -108,
+      "a": -112,
+      "point": -1.0
      },
      "betanysports": {
       "b": -110,
@@ -8363,31 +7355,31 @@
       "point": -1.5
      },
      "pinnacle": {
-      "b": -108,
-      "a": -106,
+      "b": -111,
+      "a": -103,
       "point": -1.5
      },
      "fanatics": {
       "b": -110,
       "a": -110,
-      "point": -1.5
+      "point": -1.0
      },
      "betsson": {
-      "b": -109,
-      "a": -116,
+      "b": -112,
+      "a": -112,
       "point": -1.5
      },
      "nordicbet": {
-      "b": -110,
-      "a": -118,
+      "b": -114,
+      "a": -114,
       "point": -1.5
      }
     },
     "FG_total": {
      "fanduel": {
-      "a": -110,
+      "a": -105,
       "point": 46.5,
-      "b": -110
+      "b": -115
      },
      "onexbet": {
       "a": -109,
@@ -8435,9 +7427,9 @@
       "b": -110
      },
      "coolbet": {
-      "a": -109,
-      "point": 46.5,
-      "b": -112
+      "a": -112,
+      "point": 46.0,
+      "b": -109
      },
      "marathonbet": {
       "a": -108,
@@ -8470,9 +7462,9 @@
       "b": -110
      },
      "pinnacle": {
-      "a": -108,
+      "a": -109,
       "point": 46.0,
-      "b": -108
+      "b": -107
      },
      "fanatics": {
       "a": -110,
@@ -8493,80 +7485,26 @@
    },
    "note": "a = home side (or Over) price, b = away side (or Under) price; points are home/over",
    "book_value": [],
-   "pinnacle_fair_home_cents": 52.6,
+   "pinnacle_fair_home_cents": 52.2,
    "kalshi": [
-    {
-     "ticker": "KXNCAAFSPREAD-26DEC28ARMYVT-VT4",
-     "contract": "Virginia Tech wins by over 3.5 points",
-     "fair_yes": 0.434,
-     "yes_ask": 0.4,
-     "no_ask": 0.61,
-     "yes_ask_size": 747.0,
-     "no_ask_size": 132.1,
-     "edge_yes_c": 1.4,
-     "fee_yes": 0.02,
-     "edge_no_c": -6.4,
-     "fee_no": 0.02,
-     "best_side": "YES",
-     "best_edge_c": 1.4,
-     "best_ask": 0.4,
-     "best_fee": 0.02,
-     "best_size": 747.0,
-     "best_fair": 0.434,
-     "kind": "spread",
-     "period": "FG",
-     "strike": 3.5,
-     "team_side": "home",
-     "pts_from_pinnacle": 2.0,
-     "direction": "home",
-     "confirmed_by": [],
-     "grade": "LOG"
-    },
-    {
-     "ticker": "KXNCAAFSPREAD-26DEC28ARMYVT-VT5",
-     "contract": "Virginia Tech wins by over 4.5 points",
-     "fair_yes": 0.412,
-     "yes_ask": 0.38,
-     "no_ask": 0.63,
-     "yes_ask_size": 460.37,
-     "no_ask_size": 1013.0,
-     "edge_yes_c": 1.2,
-     "fee_yes": 0.02,
-     "edge_no_c": -6.2,
-     "fee_no": 0.02,
-     "best_side": "YES",
-     "best_edge_c": 1.2,
-     "best_ask": 0.38,
-     "best_fee": 0.02,
-     "best_size": 460.37,
-     "best_fair": 0.412,
-     "kind": "spread",
-     "period": "FG",
-     "strike": 4.5,
-     "team_side": "home",
-     "pts_from_pinnacle": 3.0,
-     "direction": "home",
-     "confirmed_by": [],
-     "grade": "LOG"
-    },
     {
      "ticker": "KXNCAAFSPREAD-26DEC28ARMYVT-VT6",
      "contract": "Virginia Tech wins by over 5.5 points",
-     "fair_yes": 0.39,
-     "yes_ask": 0.36,
+     "fair_yes": 0.384,
+     "yes_ask": 0.35,
      "no_ask": 0.67,
-     "yes_ask_size": 256.91,
-     "no_ask_size": 1001.0,
-     "edge_yes_c": 1.0,
+     "yes_ask_size": 531.85,
+     "no_ask_size": 331.0,
+     "edge_yes_c": 1.4,
      "fee_yes": 0.02,
-     "edge_no_c": -8.0,
+     "edge_no_c": -7.4,
      "fee_no": 0.02,
      "best_side": "YES",
-     "best_edge_c": 1.0,
-     "best_ask": 0.36,
+     "best_edge_c": 1.4,
+     "best_ask": 0.35,
      "best_fee": 0.02,
-     "best_size": 256.91,
-     "best_fair": 0.39,
+     "best_size": 531.85,
+     "best_fair": 0.384,
      "kind": "spread",
      "period": "FG",
      "strike": 5.5,
@@ -8591,12 +7529,12 @@
       "b": 190
      },
      "williamhill_us": {
-      "a": -225,
-      "b": 185
+      "a": -235,
+      "b": 194
      },
      "coolbet": {
-      "a": -233,
-      "b": 185
+      "a": -244,
+      "b": 193
      },
      "lowvig": {
       "a": -242,
@@ -8607,32 +7545,32 @@
       "b": 201
      },
      "gtbets": {
-      "a": -245,
-      "b": 195
+      "a": -255,
+      "b": 205
      },
      "betus": {
       "a": -242,
       "b": 205
      },
      "pinnacle": {
-      "a": -242,
-      "b": 202
+      "a": -257,
+      "b": 214
      },
      "bovada": {
-      "a": -240,
-      "b": 200
+      "a": -260,
+      "b": 215
      },
      "circasports": {
-      "a": -240,
-      "b": 205
+      "a": -265,
+      "b": 225
      },
      "betanysports": {
-      "a": -240,
-      "b": 200
+      "a": -250,
+      "b": 210
      },
      "draftkings": {
-      "a": -230,
-      "b": 190
+      "a": -238,
+      "b": 195
      },
      "betrivers": {
       "a": -230,
@@ -8651,16 +7589,16 @@
       "b": 180
      },
      "marathonbet": {
-      "a": -244,
-      "b": 202
+      "a": -256,
+      "b": 214
      },
      "betmgm": {
       "a": -235,
-      "b": 195
+      "b": 200
      },
      "everygame": {
-      "a": -220,
-      "b": 180
+      "a": -240,
+      "b": 200
      },
      "betsson": {
       "a": -238,
@@ -8675,12 +7613,12 @@
       "b": 184
      },
      "williamhill": {
-      "a": -250,
-      "b": 175
+      "a": -275,
+      "b": 200
      },
      "betfair_ex_eu": {
-      "a": -227,
-      "b": 210
+      "a": -244,
+      "b": 225
      }
     },
     "FG_spread": {
@@ -8715,28 +7653,28 @@
       "b": -105
      },
      "gtbets": {
-      "a": -109,
+      "a": -114,
       "point": -6.5,
-      "b": -109
+      "b": -104
      },
      "betus": {
-      "a": -110,
+      "a": -115,
       "point": -6.5,
-      "b": -110
+      "b": -105
      },
      "pinnacle": {
-      "a": -110,
+      "a": -117,
       "point": -6.5,
-      "b": -106
+      "b": 101
      },
      "bovada": {
-      "a": -112,
-      "point": -6.5,
-      "b": -108
+      "a": -105,
+      "point": -7.0,
+      "b": -115
      },
      "circasports": {
       "a": -110,
-      "point": -6.5,
+      "point": -7.0,
       "b": -110
      },
      "betanysports": {
@@ -8745,9 +7683,9 @@
       "b": -110
      },
      "draftkings": {
-      "a": -110,
+      "a": -115,
       "point": -6.5,
-      "b": -110
+      "b": -105
      },
      "betrivers": {
       "a": -112,
@@ -8770,34 +7708,34 @@
       "b": -110
      },
      "marathonbet": {
-      "a": -110,
+      "a": -118,
       "point": -6.5,
-      "b": -106
+      "b": 101
      },
      "betmgm": {
-      "a": -110,
-      "point": -6.5,
-      "b": -108
-     },
-     "everygame": {
-      "a": -110,
-      "point": -6.5,
-      "b": -110
-     },
-     "betsson": {
       "a": -112,
       "point": -6.5,
-      "b": -112
+      "b": -105
      },
-     "fanatics": {
-      "a": -110,
+     "everygame": {
+      "a": -115,
       "point": -6.5,
-      "b": -110
+      "b": -105
      },
-     "nordicbet": {
-      "a": -114,
+     "betsson": {
+      "a": -111,
       "point": -6.5,
       "b": -114
+     },
+     "fanatics": {
+      "a": -115,
+      "point": -6.5,
+      "b": -105
+     },
+     "nordicbet": {
+      "a": -112,
+      "point": -6.5,
+      "b": -115
      }
     },
     "FG_total": {
@@ -8817,9 +7755,9 @@
       "b": -114
      },
      "coolbet": {
-      "a": -112,
-      "point": 51.0,
-      "b": -109
+      "a": -110,
+      "point": 51.5,
+      "b": -110
      },
      "lowvig": {
       "a": -108,
@@ -8842,7 +7780,7 @@
       "b": -110
      },
      "pinnacle": {
-      "a": -117,
+      "a": -116,
       "point": 51.0,
       "b": -104
      },
@@ -8892,9 +7830,9 @@
       "b": -110
      },
      "betsson": {
-      "a": -114,
-      "point": 51.0,
-      "b": -111
+      "a": -112,
+      "point": 51.5,
+      "b": -112
      },
      "fanatics": {
       "a": -110,
@@ -8902,15 +7840,15 @@
       "b": -110
      },
      "nordicbet": {
-      "a": -115,
-      "point": 51.0,
-      "b": -112
+      "a": -114,
+      "point": 51.5,
+      "b": -114
      }
     }
    },
    "note": "a = home side (or Over) price, b = away side (or Under) price; points are home/over",
    "book_value": [],
-   "pinnacle_fair_home_cents": 68.1,
+   "pinnacle_fair_home_cents": 69.3,
    "kalshi": []
   },
   {
@@ -8942,8 +7880,8 @@
       "a": -655
      },
      "gtbets": {
-      "b": 475,
-      "a": -650
+      "b": 480,
+      "a": -660
      },
      "betus": {
       "b": 480,
@@ -8966,8 +7904,8 @@
       "a": -700
      },
      "draftkings": {
-      "b": 470,
-      "a": -650
+      "b": 490,
+      "a": -675
      },
      "unibet_se": {
       "b": 540,
@@ -8986,8 +7924,8 @@
       "a": -910
      },
      "marathonbet": {
-      "b": 460,
-      "a": -644
+      "b": 465,
+      "a": -654
      },
      "betmgm": {
       "b": 500,
@@ -9032,7 +7970,7 @@
      "coolbet": {
       "b": -110,
       "a": -110,
-      "point": -15.5
+      "point": -14.5
      },
      "williamhill_us": {
       "b": -113,
@@ -9105,8 +8043,8 @@
       "point": -14.5
      },
      "marathonbet": {
-      "b": -111,
-      "a": -109,
+      "b": -110,
+      "a": -110,
       "point": -14.5
      },
      "betmgm": {
@@ -9122,12 +8060,12 @@
      "betsson": {
       "b": -114,
       "a": -111,
-      "point": -15.5
+      "point": -14.5
      },
      "nordicbet": {
       "b": -115,
       "a": -112,
-      "point": -15.5
+      "point": -14.5
      },
      "fanatics": {
       "b": -110,
@@ -9152,9 +8090,9 @@
       "b": -109
      },
      "williamhill_us": {
-      "a": -110,
-      "point": 46.5,
-      "b": -110
+      "a": -106,
+      "point": 47.5,
+      "b": -114
      },
      "betonlineag": {
       "a": -110,
@@ -9197,9 +8135,9 @@
       "b": -110
      },
      "draftkings": {
-      "a": -112,
+      "a": -118,
       "point": 46.5,
-      "b": -108
+      "b": -102
      },
      "unibet_nl": {
       "a": -114,
@@ -9227,14 +8165,14 @@
       "b": -110
      },
      "betsson": {
-      "a": -116,
+      "a": -114,
       "point": 47.0,
-      "b": -109
+      "b": -111
      },
      "nordicbet": {
-      "a": -118,
+      "a": -115,
       "point": 47.0,
-      "b": -110
+      "b": -112
      },
      "fanatics": {
       "a": -110,
@@ -9391,7 +8329,7 @@
      },
      "betfair_ex_eu": {
       "a": -130,
-      "b": 122
+      "b": 120
      }
     },
     "FG_spread": {
@@ -9406,9 +8344,9 @@
       "b": -112
      },
      "coolbet": {
-      "a": -112,
+      "a": -110,
       "point": -2.5,
-      "b": -109
+      "b": -110
      },
      "betsson": {
       "a": -114,
@@ -9518,19 +8456,19 @@
       "b": -115
      },
      "nordicbet": {
-      "a": -115,
+      "a": -112,
+      "point": 51.5,
+      "b": -115
+     },
+     "coolbet": {
+      "a": -109,
       "point": 51.5,
       "b": -112
      },
-     "coolbet": {
-      "a": -110,
-      "point": 51.5,
-      "b": -110
-     },
      "betsson": {
-      "a": -114,
+      "a": -111,
       "point": 51.5,
-      "b": -111
+      "b": -114
      },
      "onexbet": {
       "a": -107,
@@ -9544,12 +8482,12 @@
      },
      "betonlineag": {
       "a": -110,
-      "point": 52.0,
+      "point": 51.5,
       "b": -110
      },
      "lowvig": {
       "a": -108,
-      "point": 52.0,
+      "point": 51.5,
       "b": -108
      },
      "gtbets": {
@@ -9559,7 +8497,7 @@
      },
      "betus": {
       "a": -110,
-      "point": 52.0,
+      "point": 51.5,
       "b": -110
      },
      "pinnacle": {
@@ -9669,28 +8607,28 @@
       "a": -165
      },
      "pinnacle": {
-      "b": 144,
-      "a": -168
+      "b": 146,
+      "a": -170
      },
      "unibet_nl": {
-      "b": 138,
-      "a": -175
+      "b": 135,
+      "a": -167
      },
      "leovegas_se": {
-      "b": 135,
+      "b": 133,
       "a": -175
      },
      "unibet_se": {
-      "b": 138,
-      "a": -175
+      "b": 135,
+      "a": -167
      },
      "betrivers": {
-      "b": 138,
-      "a": -175
+      "b": 135,
+      "a": -167
      },
      "bovada": {
-      "b": 143,
-      "a": -168
+      "b": 145,
+      "a": -170
      },
      "circasports": {
       "b": 135,
@@ -9705,12 +8643,12 @@
       "a": -166
      },
      "marathonbet": {
-      "b": 144,
+      "b": 146,
       "a": -169
      },
      "betmgm": {
-      "b": 135,
-      "a": -160
+      "b": 138,
+      "a": -165
      },
      "everygame": {
       "b": 135,
@@ -9725,7 +8663,7 @@
       "a": -167
      },
      "betfair_ex_eu": {
-      "b": 148,
+      "b": 150,
       "a": -161
      }
     },
@@ -9781,34 +8719,34 @@
       "point": -3.0
      },
      "pinnacle": {
-      "b": -101,
-      "a": -115,
+      "b": 100,
+      "a": -117,
       "point": -3.0
      },
      "unibet_nl": {
-      "b": -125,
-      "a": 100,
+      "b": -130,
+      "a": 105,
       "point": -3.5
      },
      "leovegas_se": {
-      "b": -127,
-      "a": 100,
+      "b": -132,
+      "a": 104,
       "point": -3.5
      },
      "unibet_se": {
-      "b": -125,
-      "a": 100,
+      "b": -130,
+      "a": 105,
       "point": -3.5
      },
      "betrivers": {
-      "b": -107,
-      "a": -117,
+      "b": -109,
+      "a": -113,
       "point": -3.0
      },
      "bovada": {
-      "b": -103,
-      "a": -117,
-      "point": -3.0
+      "b": -117,
+      "a": -103,
+      "point": -3.5
      },
      "circasports": {
       "b": -105,
@@ -9821,19 +8759,19 @@
       "point": -3.0
      },
      "draftkings": {
-      "b": -105,
-      "a": -115,
+      "b": -102,
+      "a": -118,
       "point": -3.0
      },
      "marathonbet": {
-      "b": -120,
-      "a": 100,
+      "b": -119,
+      "a": -102,
       "point": -3.5
      },
      "betmgm": {
-      "b": -105,
-      "a": -115,
-      "point": -3.0
+      "b": -118,
+      "a": -102,
+      "point": -3.5
      },
      "everygame": {
       "b": -105,
@@ -9868,13 +8806,13 @@
       "b": -112
      },
      "onexbet": {
-      "a": -109,
-      "point": 58.5,
-      "b": -111
+      "a": -115,
+      "point": 59.5,
+      "b": -105
      },
      "williamhill_us": {
       "a": -109,
-      "point": 60.0,
+      "point": 59.5,
       "b": -110
      },
      "betonlineag": {
@@ -9898,24 +8836,24 @@
       "b": -110
      },
      "pinnacle": {
-      "a": -110,
+      "a": -109,
       "point": 60.0,
-      "b": -110
+      "b": -111
      },
      "unibet_nl": {
-      "a": -124,
-      "point": 57.5,
-      "b": 100
+      "a": -115,
+      "point": 59.5,
+      "b": -108
      },
      "betrivers": {
-      "a": -124,
-      "point": 57.5,
-      "b": 100
+      "a": -115,
+      "point": 59.5,
+      "b": -108
      },
      "bovada": {
-      "a": -110,
+      "a": -108,
       "point": 60.0,
-      "b": -110
+      "b": -112
      },
      "circasports": {
       "a": -110,
@@ -9928,9 +8866,9 @@
       "b": -110
      },
      "draftkings": {
-      "a": -115,
-      "point": 59.5,
-      "b": -105
+      "a": -108,
+      "point": 60.5,
+      "b": -112
      },
      "marathonbet": {
       "a": -116,
@@ -9944,7 +8882,7 @@
      },
      "everygame": {
       "a": -110,
-      "point": 60.0,
+      "point": 60.5,
       "b": -110
      },
      "fanatics": {
@@ -9956,7 +8894,7 @@
    },
    "note": "a = home side (or Over) price, b = away side (or Under) price; points are home/over",
    "book_value": [],
-   "pinnacle_fair_home_cents": 60.5,
+   "pinnacle_fair_home_cents": 60.8,
    "kalshi": []
   },
   {
@@ -10012,11 +8950,11 @@
       "b": 215
      },
      "circasports": {
-      "a": -280,
-      "b": 235
+      "a": -300,
+      "b": 250
      },
      "betanysports": {
-      "a": -275,
+      "a": -280,
       "b": 230
      },
      "draftkings": {
@@ -10080,9 +9018,9 @@
       "b": -106
      },
      "gtbets": {
-      "a": -109,
+      "a": -104,
       "point": -7.5,
-      "b": -109
+      "b": -114
      },
      "betus": {
       "a": -110,
@@ -10111,7 +9049,7 @@
      },
      "circasports": {
       "a": -110,
-      "point": -7.5,
+      "point": -8.0,
       "b": -110
      },
      "betanysports": {
@@ -10135,9 +9073,9 @@
       "b": -110
      },
      "fanatics": {
-      "a": -110,
+      "a": -105,
       "point": -7.5,
-      "b": -110
+      "b": -115
      },
      "betsson": {
       "a": -109,
@@ -10167,9 +9105,9 @@
       "b": -110
      },
      "coolbet": {
-      "a": -109,
-      "point": 50.0,
-      "b": -112
+      "a": -112,
+      "point": 49.5,
+      "b": -109
      },
      "betonlineag": {
       "a": -115,
@@ -10217,9 +9155,9 @@
       "b": -115
      },
      "betmgm": {
-      "a": -110,
+      "a": -112,
       "point": 49.5,
-      "b": -108
+      "b": -105
      },
      "everygame": {
       "a": -110,
@@ -10232,14 +9170,14 @@
       "b": -110
      },
      "betsson": {
-      "a": -111,
-      "point": 50.0,
-      "b": -114
+      "a": -114,
+      "point": 49.5,
+      "b": -111
      },
      "nordicbet": {
-      "a": -112,
-      "point": 50.0,
-      "b": -115
+      "a": -115,
+      "point": 49.5,
+      "b": -112
      }
     }
    },
@@ -10265,8 +9203,8 @@
       "b": 136
      },
      "coolbet": {
-      "a": -167,
-      "b": 135
+      "a": -164,
+      "b": 133
      },
      "betonlineag": {
       "a": -165,
@@ -10325,20 +9263,20 @@
       "b": 135
      },
      "everygame": {
-      "a": -160,
-      "b": 140
+      "a": -165,
+      "b": 145
      },
      "fanatics": {
       "a": -170,
       "b": 140
      },
      "betsson": {
-      "a": -167,
-      "b": 134
+      "a": -164,
+      "b": 132
      },
      "nordicbet": {
-      "a": -172,
-      "b": 132
+      "a": -169,
+      "b": 129
      },
      "williamhill": {
       "a": -167,
@@ -10362,9 +9300,9 @@
       "b": -115
      },
      "coolbet": {
-      "a": -105,
+      "a": -104,
       "point": -3.5,
-      "b": -115
+      "b": -118
      },
      "betonlineag": {
       "a": -105,
@@ -10432,9 +9370,9 @@
       "b": -112
      },
      "betmgm": {
-      "a": -102,
+      "a": -105,
       "point": -3.5,
-      "b": -115
+      "b": -112
      },
      "everygame": {
       "a": -105,
@@ -10447,14 +9385,14 @@
       "b": -115
      },
      "betsson": {
-      "a": -109,
+      "a": -106,
       "point": -3.5,
-      "b": -116
+      "b": -119
      },
      "nordicbet": {
-      "a": -110,
+      "a": -108,
       "point": -3.5,
-      "b": -118
+      "b": -120
      }
     },
     "FG_total": {
@@ -10474,9 +9412,9 @@
       "b": -108
      },
      "coolbet": {
-      "a": -109,
+      "a": -112,
       "point": 45.0,
-      "b": -112
+      "b": -109
      },
      "betonlineag": {
       "a": -110,
@@ -10549,14 +9487,14 @@
       "b": -110
      },
      "betsson": {
-      "a": -111,
+      "a": -114,
       "point": 45.0,
-      "b": -114
+      "b": -111
      },
      "nordicbet": {
-      "a": -112,
+      "a": -115,
       "point": 45.0,
-      "b": -115
+      "b": -112
      }
     }
    },
@@ -10582,8 +9520,8 @@
       "a": -104
      },
      "fanduel": {
-      "b": -118,
-      "a": -102
+      "b": -120,
+      "a": 100
      },
      "bovada": {
       "b": -120,
@@ -10807,9 +9745,9 @@
       "b": -109
      },
      "coolbet": {
-      "a": -109,
+      "a": -110,
       "point": 59.5,
-      "b": -112
+      "b": -110
      },
      "betus": {
       "a": -110,
@@ -10842,14 +9780,14 @@
       "b": -115
      },
      "betsson": {
-      "a": -111,
-      "point": 59.5,
-      "b": -114
-     },
-     "nordicbet": {
       "a": -112,
       "point": 59.5,
-      "b": -115
+      "b": -112
+     },
+     "nordicbet": {
+      "a": -114,
+      "point": 59.5,
+      "b": -114
      }
     }
    },
@@ -10863,7 +9801,7 @@
      "fair_yes": 0.607,
      "yes_ask": 0.66,
      "no_ask": 0.35,
-     "yes_ask_size": 533.0,
+     "yes_ask_size": 19.0,
      "no_ask_size": 8.0,
      "edge_yes_c": -7.3,
      "fee_yes": 0.02,
@@ -11294,8 +10232,8 @@
       "a": -235
      },
      "everygame": {
-      "b": 180,
-      "a": -220
+      "b": 185,
+      "a": -225
      },
      "fanatics": {
       "b": 190,
@@ -11408,7 +10346,7 @@
      "everygame": {
       "b": -110,
       "a": -110,
-      "point": -5.0
+      "point": -6.0
      },
      "fanatics": {
       "b": -110,
@@ -11509,7 +10447,7 @@
      },
      "everygame": {
       "a": -110,
-      "point": 49.0,
+      "point": 49.5,
       "b": -110
      },
      "fanatics": {
@@ -11589,6 +10527,10 @@
      "betmgm": {
       "a": -102,
       "b": -118
+     },
+     "everygame": {
+      "a": 100,
+      "b": -120
      },
      "fanatics": {
       "a": 100,
@@ -12439,8 +11381,8 @@
       "a": -1250
      },
      "williamhill_us": {
-      "b": 550,
-      "a": -850
+      "b": 625,
+      "a": -950
      },
      "betmgm": {
       "b": 625,
@@ -12463,8 +11405,8 @@
       "a": -940
      },
      "coolbet": {
-      "b": 570,
-      "a": -909
+      "b": 610,
+      "a": -1000
      },
      "betanysports": {
       "b": 600,
@@ -12479,12 +11421,12 @@
       "a": -950
      },
      "betsson": {
-      "b": 535,
-      "a": -833
+      "b": 570,
+      "a": -909
      },
      "nordicbet": {
-      "b": 529,
-      "a": -909
+      "b": 564,
+      "a": -1000
      },
      "williamhill": {
       "b": 550,
@@ -12563,9 +11505,9 @@
       "point": -17.5
      },
      "coolbet": {
-      "b": -109,
-      "a": -112,
-      "point": -17.0
+      "b": -112,
+      "a": -109,
+      "point": -17.5
      },
      "betanysports": {
       "b": -110,
@@ -12690,14 +11632,14 @@
       "b": -110
      },
      "betsson": {
-      "a": -114,
-      "point": 50.0,
-      "b": -111
-     },
-     "nordicbet": {
-      "a": -115,
+      "a": -112,
       "point": 50.0,
       "b": -112
+     },
+     "nordicbet": {
+      "a": -114,
+      "point": 50.0,
+      "b": -114
      }
     }
    },
@@ -12881,8 +11823,8 @@
       "point": 3.0
      },
      "coolbet": {
-      "b": -105,
-      "a": -115,
+      "b": -104,
+      "a": -118,
       "point": 3.5
      },
      "marathonbet": {
@@ -12896,13 +11838,13 @@
       "point": 3.5
      },
      "betsson": {
-      "b": -108,
-      "a": -118,
+      "b": -106,
+      "a": -119,
       "point": 3.5
      },
      "nordicbet": {
-      "b": -109,
-      "a": -119,
+      "b": -108,
+      "a": -120,
       "point": 3.5
      }
     },
@@ -12928,19 +11870,19 @@
       "b": -114
      },
      "bovada": {
-      "a": -105,
-      "point": 51.0,
-      "b": -115
+      "a": -108,
+      "point": 50.5,
+      "b": -112
      },
      "unibet_nl": {
-      "a": -106,
+      "a": 102,
       "point": 51.5,
-      "b": -118
+      "b": -127
      },
      "betrivers": {
-      "a": -106,
-      "point": 51.5,
-      "b": -118
+      "a": -115,
+      "point": 50.5,
+      "b": -107
      },
      "williamhill_us": {
       "a": -113,
@@ -12963,9 +11905,9 @@
       "b": -108
      },
      "pinnacle": {
-      "a": -106,
-      "point": 51.0,
-      "b": -114
+      "a": -109,
+      "point": 50.5,
+      "b": -111
      },
      "onexbet": {
       "a": -110,
@@ -12983,29 +11925,29 @@
       "b": -110
      },
      "coolbet": {
+      "a": -112,
+      "point": 50.5,
+      "b": -109
+     },
+     "marathonbet": {
+      "a": -115,
+      "point": 50.5,
+      "b": -106
+     },
+     "fanatics": {
       "a": -110,
       "point": 50.5,
       "b": -110
      },
-     "marathonbet": {
-      "a": -105,
-      "point": 51.5,
-      "b": -118
-     },
-     "fanatics": {
-      "a": -115,
-      "point": 50.5,
-      "b": -105
-     },
      "betsson": {
-      "a": -112,
-      "point": 50.5,
-      "b": -112
-     },
-     "nordicbet": {
       "a": -114,
       "point": 50.5,
-      "b": -114
+      "b": -111
+     },
+     "nordicbet": {
+      "a": -115,
+      "point": 50.5,
+      "b": -112
      }
     }
    },
@@ -13013,33 +11955,6 @@
    "book_value": [],
    "pinnacle_fair_home_cents": 39.5,
    "kalshi": [
-    {
-     "ticker": "KXNCAAFSPREAD-27JAN01TEXWAKE-TEX3",
-     "contract": "Texas wins by over 2.5 points",
-     "fair_yes": 0.535,
-     "yes_ask": 0.58,
-     "no_ask": 0.43,
-     "yes_ask_size": 7834.0,
-     "no_ask_size": 11.0,
-     "edge_yes_c": -6.5,
-     "fee_yes": 0.02,
-     "edge_no_c": 1.5,
-     "fee_no": 0.02,
-     "best_side": "NO",
-     "best_edge_c": 1.5,
-     "best_ask": 0.43,
-     "best_fee": 0.02,
-     "best_size": 11.0,
-     "best_fair": 0.465,
-     "kind": "spread",
-     "period": "FG",
-     "strike": 2.5,
-     "team_side": "away",
-     "pts_from_pinnacle": 0.5,
-     "direction": "home",
-     "confirmed_by": [],
-     "grade": "LOG"
-    },
     {
      "ticker": "KXNCAAFSPREAD-27JAN01TEXWAKE-TEX8",
      "contract": "Texas wins by over 7.5 points",
@@ -13064,33 +11979,6 @@
      "team_side": "away",
      "pts_from_pinnacle": 4.5,
      "direction": "away",
-     "confirmed_by": [],
-     "grade": "LOG"
-    },
-    {
-     "ticker": "KXNCAAFTOTAL-27JAN01TEXWAKE-52",
-     "contract": "Over 51.5 points",
-     "fair_yes": 0.48,
-     "yes_ask": 0.45,
-     "no_ask": 0.56,
-     "yes_ask_size": 378.45,
-     "no_ask_size": 2959.0,
-     "edge_yes_c": 1.0,
-     "fee_yes": 0.02,
-     "edge_no_c": -6.0,
-     "fee_no": 0.02,
-     "best_side": "YES",
-     "best_edge_c": 1.0,
-     "best_ask": 0.45,
-     "best_fee": 0.02,
-     "best_size": 378.45,
-     "best_fair": 0.48,
-     "kind": "total",
-     "period": "FG",
-     "strike": 51.5,
-     "team_side": null,
-     "pts_from_pinnacle": 0.5,
-     "direction": "over",
      "confirmed_by": [],
      "grade": "LOG"
     }
@@ -13186,6 +12074,10 @@
      },
      "nordicbet": {
       "b": -164,
+      "a": 125
+     },
+     "williamhill": {
+      "b": -167,
       "a": 125
      }
     },
@@ -13505,6 +12397,10 @@
      "nordicbet": {
       "a": 249,
       "b": -345
+     },
+     "williamhill": {
+      "a": 250,
+      "b": -350
      }
     },
     "FG_spread": {
@@ -13807,6 +12703,14 @@
      "betsson": {
       "a": -417,
       "b": 300
+     },
+     "nordicbet": {
+      "a": -435,
+      "b": 296
+     },
+     "williamhill": {
+      "a": -450,
+      "b": 300
      }
     },
     "FG_spread": {
@@ -13896,7 +12800,12 @@
       "b": -105
      },
      "betsson": {
-      "a": -108,
+      "a": -109,
+      "point": -10.5,
+      "b": -116
+     },
+     "nordicbet": {
+      "a": -110,
       "point": -10.5,
       "b": -118
      }
@@ -13983,9 +12892,14 @@
       "b": -110
      },
      "betsson": {
-      "a": -116,
+      "a": -114,
       "point": 44.5,
-      "b": -109
+      "b": -111
+     },
+     "nordicbet": {
+      "a": -115,
+      "point": 44.5,
+      "b": -112
      }
     }
    },
@@ -14077,6 +12991,10 @@
      "betsson": {
       "b": 215,
       "a": -278
+     },
+     "nordicbet": {
+      "b": 213,
+      "a": -294
      }
     },
     "FG_spread": {
@@ -14179,6 +13097,11 @@
       "b": -128,
       "a": 100,
       "point": -7.5
+     },
+     "nordicbet": {
+      "b": -128,
+      "a": 100,
+      "point": -7.5
      }
     },
     "FG_total": {
@@ -14276,6 +13199,11 @@
       "a": -114,
       "point": 52.0,
       "b": -111
+     },
+     "nordicbet": {
+      "a": -115,
+      "point": 52.0,
+      "b": -112
      }
     }
    },
